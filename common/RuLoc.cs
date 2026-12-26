@@ -30,6 +30,9 @@ public static class RuLoc
         try
         {
             if (language == null) language = File.Exists(LanguageFile) ? File.ReadAllText(LanguageFile).Trim() : "uk";
+            int known = 0;
+            while (known < Languages.GetLength(0) && Languages[known, 0] != language) known++;
+            if (known == Languages.GetLength(0)) language = "uk";
             root = Path.Combine(Folder, language); // "en" has no folder: nothing is found and everything stays as it is in the game
             Load("code.tsv", code);
             Load("names.tsv", code);
@@ -96,6 +99,8 @@ public static class RuLoc
             apply = applyButton;
             const float Added = 82;
             var window = (RectTransform)settings.transform;
+            var display = window.Find("Display");
+            if (display == null) return;
             var tops = new List<float>();
             foreach (Transform child in window) tops.Add(window.rect.yMax - child.localPosition.y);
             float bottom = window.rect.height;
@@ -107,7 +112,6 @@ public static class RuLoc
                 child.localPosition = new Vector3(child.localPosition.x, window.rect.yMax - tops[i], child.localPosition.z);
             }
 
-            var display = window.Find("Display");
             Copy(display, "Display Panel", window, 15, bottom + 8, window.rect.width - 30, 62);
             var title = Copy(display, "Display Title", window, 27, bottom - 4, 300, 22).GetComponent<TMP_Text>();
             title.text = "Мова / Язык / Language";
@@ -148,6 +152,8 @@ public static class RuLoc
     {
         var copy = (RectTransform)UnityEngine.Object.Instantiate(from.Find(name), window, false);
         copy.name = "Language " + name;
+        var text = copy.GetComponent<TMP_Text>();
+        if (text != null) originals.Remove(text); // not the caption it was copied from: Set must not give it that size back
         copy.anchorMin = copy.anchorMax = copy.pivot = new Vector2(0, 1);
         copy.sizeDelta = new Vector2(width, height);
         copy.anchoredPosition = new Vector2(x, -y);

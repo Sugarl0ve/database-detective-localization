@@ -112,7 +112,6 @@ public static class Patcher
         Prepend(method, il.Create(OpCodes.Ldarg, p), il.Create(OpCodes.Call, hook), il.Create(OpCodes.Starg, p));
     }
 
-    // this.field = hook(this.field)
     static void Append(MethodDefinition method, params Instruction[] added)
     {
         var il = method.Body.GetILProcessor();
@@ -123,6 +122,7 @@ public static class Patcher
         il.Append(il.Create(OpCodes.Ret));
     }
 
+    // this.field = hook(this.field)
     static void ReplaceField(MethodDefinition method, FieldReference field, MethodReference hook)
     {
         var il = method.Body.GetILProcessor();

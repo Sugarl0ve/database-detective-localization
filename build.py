@@ -101,10 +101,11 @@ def dll(language):
     PATCHED.mkdir(exist_ok=True)
     compile_cs("common/RuLoc.cs", MOD / "RuLoc.dll", UNITY)
     compile_cs("common/Patch.cs", MOD / "Patcher.dll", CECIL)
-    # test: patch the original DLLs with this language
+    # test: patch the original DLLs; the patch is the same for every language
     compile_cs("tests/PatchTest.cs", MOD / "PatchTest.exe", [CECIL[0], MOD / "Patcher.dll"])
-    (MOD / language).mkdir(exist_ok=True)
-    shutil.copy(ROOT / "lang" / language / "data/code.tsv", MOD / language)
+    for folder in (ROOT / "lang").iterdir():
+        (MOD / folder.name).mkdir(exist_ok=True)
+        shutil.copy(folder / "data/code.tsv", MOD / folder.name)
     run_exe(MOD / "PatchTest.exe", MANAGED, PATCHED)
 
 
