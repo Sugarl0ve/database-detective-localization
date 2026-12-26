@@ -1,0 +1,245 @@
+Yes|Да
+No|Нет
+No...|Нет...
+Okay|Хорошо
+Cancel|Отмена
+Skip|Пропустить
+Next|Далее
+Thanks|Спасибо
+Error|Ошибка
+Warning|Внимание
+Success|Успех
+Open|Открыть
+Transcript|Текст
+ Transcript|: текст
+Query History|История запросов
+Hotkeys|Горячие клавиши
+Internet History|История браузера
+Today's Paper|Свежая газета
+Welcome recruit!|Привет, новобранец!
+Catching a litterbug|Ловим мусорящего гада
+TOP SECRET MESSAGE|СЕКРЕТНОЕ СООБЩЕНИЕ
+a landlord needs us!|мы нужны арендодателю!
+WAR CRIMINAL ON THE LOOSE|ВОЕННЫЙ ПРЕСТУПНИК!
+Our country needs you|Ты нужен стране
+A MURDER!!!|УБИЙСТВО!!!
+trouble in LZU|проблемы в LZU
+a last case if you want|последнее дело, если хочешь
+Here's the plan|План такой
+Thank you.|Спасибо.
+HORRIBLE JOB|УЖАСНАЯ РАБОТА
+Welcome again!|С возвращением!
+This is not a joke|Это не шутка
+WHAT ARE YOU DOING|ТЫ ЧТО ТВОРИШЬ
+Leaving early|Уходишь пораньше
+Very funny|Очень смешно
+Goodbye|Прощай
+Goodbye Again|Снова прощай
+Good game|Хорошая игра
+Bad game|Плохая игра
+Publish the truth|Опубликуй правду
+WE NEED TO TALK|НАДО ПОГОВОРИТЬ
+Fail|Провал
+I need their REAL name|Мне нужно НАСТОЯЩЕЕ имя
+Case #1 (Vandalism)|Дело №1 (Вандализм)
+Case #2 (Littering)|Дело №2 (Мусор)
+Case #3 (Petty Theft)|Дело №3 (Мелкая кража)
+Case #4 (Trespassing)|Дело №4 (Вторжение)
+Case #5 (War Crimes)|Дело №5 (Преступник войны)
+Case #6 (Libel)|Дело №6 (Клевета)
+Case #7 (Virtual Murder)|Дело №7 (Убийство в игре)
+Case #8 (Public Disturbance)|Дело №8 (Дебош)
+Case #9 (Financial Fraud)|Дело №9 (Афера)
+Case #10 (Final Case)|Дело №10 (Последнее)
+Are you sure you want to skip the tour? This is the only time I'll show you around!|Точно пропустить экскурсию? Второй раз я её проводить не буду!
+Here's a quick tip!\nIf you want to save your tables for later, make sure to hit the <b>Save Table</b> checkbox in the <i>Search Tables</i> window!|Небольшой совет!\nЕсли хочешь сохранить таблицу на потом, поставь галочку <b>Сохранить</b> в окне <i>Поиск по таблицам</i>!
+Hello detective!|Привет, детектив!
+I haven't seen you around before!\nI'm an intern from the moleman department, here to help out!|Раньше я тебя тут не видел!\nЯ стажёр из отдела людей-кротов, пришёл помогать!
+Want me to show you around?|Хочешь, всё тебе покажу?
+Awesome! You should start by checking your messages if you haven't already. It's always a good idea to listen to authority figures!|Супер! Для начала проверь сообщения, если ещё не проверял. Слушать начальство всегда полезно!
+Once you got the debrief, you should go through the pieces of evidence we've collected for you.|Когда получишь вводную, изучи улики, которые мы для тебя собрали.
+Most of the time, you should also be provided some data related to your case. Think of this data as another important piece of evidence!|Обычно к делу прилагаются ещё и данные. Считай их такой же важной уликой!
+There's usually a lot of data to go through. Use this application to write a <i>SQL query</i> to fetch the specific data you want! You probably won't need this for your current case though.|Данных обычно очень много. В этой программе можно написать <i>SQL-запрос</i> и достать только то, что нужно! Правда, для текущего дела она вряд ли понадобится.
+Not sure what a <i>SQL query</i> is? No worries! Just read through this helpful textbook to learn more!|Не знаешь, что такое <i>SQL-запрос</i>? Не беда! Прочитай этот полезный учебник!
+Once you're confident about who the perpetrator is, just fill out the arrest warrant using this icon to finish the case!|Когда будешь уверен, кто преступник, открой этот значок и заполни ордер на арест, чтобы закрыть дело!
+That's all for now!\nIf you need any help, don't hesitate to ask!|Пока всё!\nЕсли понадобится помощь, не стесняйся спрашивать!
+Hello again, detective!\nWelcome to the <i>Custom Crimes Division!</i>|И снова привет, детектив!\nДобро пожаловать в <i>Отдел особых преступлений!</i>
+Here you'll be able to solve cases submitted by citizens across the city.|Здесь можно раскрывать дела, которые присылают жители всего города.
+Just click on this icon to get started!|Чтобы начать, щёлкни по этому значку!
+Let me think...|Дай подумать...
+Hmm...|Хмм...
+Are you sure you want to travel in time to this case? Don't worry, your tables for this case will be saved!|Точно перенестись во времени к этому делу? Не волнуйся, твои таблицы по нему сохранятся!
+My personal problems.|Мои личные проблемы.
+Writing SQL queries.|С SQL-запросами.
+Figuring out the case.|С расследованием.
+Time travel.|Путешествие во времени.
+Nothing.|Ничего.
+Nevermind.|Забудь.
+Hey there detective!\nWhat do you need help with?|Привет, детектив!\nС чем тебе помочь?
+Which case would like to go to?|К какому делу хочешь перенестись?
+Feeling a lack of purpose.|Не вижу смысла.
+Are you not working hard enough? Lazy bums who don't work hard tend to feel this way!|Может, ты мало работаешь? Лентяи, которые не напрягаются, часто так себя чувствуют!
+Heartbreak.|Разбитое сердце.
+Couldn't be me!|Со мной такого не бывает!
+Health problems.|Проблемы со здоровьем.
+The most important part of your health is your mental health! Did you know the best way to improve mental health is spending more time at work?|Самое важное в здоровье - психика! А знаешь, как лучше всего её укрепить? Проводить больше времени на работе!
+Financial problems.|Проблемы с деньгами.
+You should work harder! That way, you'll get more experience, which is more valuable than money!|Работай усерднее! Так ты получишь больше опыта, а он ценнее денег!
+I'm ugly.|Я некрасивый.
+You should spend more time at work so less people see your ugly face!|Проводи больше времени на работе, тогда твоё лицо увидит меньше людей!
+I'm bad at video games.|Я плохо играю в игры.
+That's not a problem at all! You should spend more time here at work instead of playing games anyways!|Это вообще не проблема! Всё равно лучше сидеть на работе, а не играть!
+What personal problems are you struggling with?|И что у тебя за личные проблемы?
+That's the spirit! That wasn't the real icon you should click on though, it should be somewhere else on your desktop.|Вот это настрой! Только это был не настоящий значок: настоящий где-то на твоём рабочем столе.
+Did you not hear me? That was just an example of what the icon looks like. The real icon should be somewhere else on your desktop.|Ты меня не слышал? Это просто пример, как выглядит значок. Настоящий где-то на твоём рабочем столе.
+If you need more help\njust let me know!|Если нужна\nпомощь, зови!
+I brought you back in time\nso you can try again!|Я вернул тебя назад.\nПопробуй ещё раз!
+Want to try again?|Попробуешь ещё?
+I got nothin'!|У меня ничего нет!
+Have you read the new chapter available in the instructions manual? There's some useful information there!|Ты уже прочитал новую главу в учебнике? Там есть полезная информация!
+Have you tried writing a query yourself first? If you want some examples, there are some in the instructions manual!|А сам уже пробовал написать запрос? Если нужны примеры, они есть в учебнике!
+Have you tried looking at the evidence first?|А улики ты уже посмотрел?
+What do you need help with?|С чем тебе помочь?
+ is not in our list of suspects being considered for the current case. Are you sure you wrote down the right person?| - такого человека нет в списке подозреваемых по этому делу. Ты точно правильно написал имя?
+ has already been arrested!| уже под арестом!
+You got the correct culprit!|Ты поймал настоящего преступника!
+Try Again|Попробуй ещё раз
+That wasn't the correct culprit!|Это был не тот человек!
+Temporary Leave|Временный отпуск
+Enjoying time off|Наслаждаемся отдыхом
+Relaxing in the pool|Отдыхаем в бассейне
+Thinking about nothing|Ни о чём не думаем
+Please Hold|Подожди
+Coming up with a plan|Придумываем план
+Remembering where we put the suspect|Вспоминаем, куда его дели
+Walking toward suspect|Идём к подозреваемому
+Apprehending suspect|Задерживаем подозреваемого
+Finding handcuffs|Ищем наручники
+Speeding toward suspect location|Мчимся к подозреваемому
+Violently tackling suspect|Жёстко валим подозреваемого
+Finishing our coffee|Допиваем кофе
+Scoping out the office kitchen|Осматриваем офисную кухню
+Running toward traitor|Бежим к предателю
+Identifying suspect|Устанавливаем личность
+Locating suspect|Ищем подозреваемого
+Approaching suspect location|Приближаемся к подозреваемому
+{0} {1}s{2}|{0} {1}{2}
+second|сек
+day|дн
+Less than 1 |Меньше 1 
+Are you sure you would like to reload the current case?|Точно перезапустить текущее дело?
+Reload Level|Перезапустить дело
+Cases are randomized and suspect details might change.|Дела генерируются случайно, данные подозреваемого могут измениться.
+Are you sure you would like to delete your current save and restart your progress?|Точно удалить сохранение и начать всё заново?
+Reset Progress|Сбросить прогресс
+Reloading current case|Перезапускаем дело
+Reloading Case|Перезапуск дела
+Destroying everything|Уничтожаем всё
+Are you sure?|Точно?
+Like, really really sure?|Прям точно-точно?
+You know you can't undo this right? I'll give you one more chance to back out.|Ты же знаешь, что это не отменить? Даю ещё один шанс передумать.
+Two more chances to back out.|Ещё два шанса передумать.
+Ok, fine. I wasn't honest with you previously but I <b>WILL</b> delete your save this time!|Ладно. Раньше я тебе врал, но в этот раз я <b>ТОЧНО</b> удалю сохранение!
+WAIT!|СТОЙ!
+Rename table|Переименовать
+Restore query|Вернуть запрос
+Delete table|Удалить таблицу
+Delete tables|Удалить таблицы
+Refresh cases|Обновить дела
+Minimize all|Свернуть всё
+Close window|Закрыть окно
+Your taskbar is full.\nPlease close some windows.|Панель задач заполнена.\nЗакрой пару окон.
+Having more than {0} web browsers\nat once is against the law!|Держать открытыми больше {0} браузеров\nзаконом запрещено!
+</b> cannot be used as a table name. Please choose another.|</b> нельзя использовать как имя таблицы. Выбери другое.
+Table name already used. Please choose another.|Такая таблица уже есть. Выбери другое имя.
+Table names cannot start with a number.|Имя таблицы не может начинаться с цифры.
+Search results cannot fit in your window. Please select less columns or shorten the length of column names.|Результат не помещается в окно. Выбери меньше колонок или сократи их названия.
+Too many rows selected. Try to limit the amount of query results.|Выбрано слишком много строк. Попробуй ограничить результат запроса.
+Nothing was found in the database using your query.|По твоему запросу в базе ничего не нашлось.
+No Results Found|Ничего не найдено
+There are too many tables. Please delete {0} {1}.|Слишком много таблиц. Удали лишние: {0}.
+Illegal word detected! The word |Обнаружено запрещённое слово! Слово 
+ cannot be used in your query.| нельзя использовать в запросе.
+There are too many icons on your desktop. Please clean up your icons before adding more tables.|На рабочем столе слишком много значков. Убери лишние, прежде чем добавлять таблицы.
+Search results timed out. Try to limit results in the WHERE or FROM clause.|Запрос выполнялся слишком долго. Попробуй ограничить результат в WHERE или FROM.
+All queries must start with SELECT|Любой запрос должен начинаться с SELECT
+You must specify something to SELECT.|После SELECT нужно что-то указать.
+ORDER BY cannot appear in the SELECT statement <b>before</b> the |ORDER BY не может стоять в SELECT <b>перед</b> оператором 
+LIMIT cannot appear in the SELECT statement <b>before</b> the |LIMIT не может стоять в SELECT <b>перед</b> оператором 
+When using the special character '*' to select everything from a table, you must specify the table names using the FROM keyword.|Если выбираешь всё через '*', укажи имя таблицы с помощью FROM.
+When using the special character '*' to select everything from a table, you must specify the table names using the FROM keyword directly after the SELECT statement.|Если выбираешь всё через '*', сразу после SELECT укажи имя таблицы с помощью FROM.
+The special character: "*" cannot be given an alias.|Символу "*" нельзя дать псевдоним.
+<b>{0}</b> cannot be placed right next to the special character '*'. |<b>{0}</b> не может стоять сразу рядом с символом '*'. 
+If you would like to add <b>{0}</b> as a seperate column, add a comma after '*'.|Если <b>{0}</b> - отдельная колонка, поставь запятую после '*'.
+An alias must be given after the AS keyword.|После AS нужно указать псевдоним.
+Column alias |Псевдоним колонки 
+Table alias |Псевдоним таблицы 
+ already exists. There cannot be two conflicting alias names.| уже существует. Двух одинаковых псевдонимов быть не может.
+'{0}' cannot be placed right next to a column name. |'{0}' не может стоять сразу после имени колонки. 
+'{0}' cannot be placed right next to a table name. |'{0}' не может стоять сразу после имени таблицы. 
+Column aliases cannot start with numbers or special characters.|Псевдонимы колонок не могут начинаться с цифр или спецсимволов.
+Table aliases cannot start with numbers or special characters.|Псевдонимы таблиц не могут начинаться с цифр или спецсимволов.
+All queries that are selecting columns must have the FROM statement directly after the SELECT statement containing the tables to select from.|Если выбираешь колонки, сразу после SELECT должен идти FROM с именем таблицы.
+The FROM statement cannot be empty.|После FROM нужно указать таблицу.
+The WHERE statement cannot be empty.|После WHERE нужно указать условие.
+There should not be a comma in the beginning of the WHERE statement|В начале WHERE не должно быть запятой
+The WHERE statement should not contain commas. If you want to combine multiple conditions, use the AND or OR operators instead.|В WHERE не должно быть запятых. Чтобы объединить условия, используй AND или OR.
+Aggregate functions such as |Агрегатные функции вроде 
+ cannot appear in the WHERE statement. Aggregate functions should only appear in the SELECT and HAVING statements.| нельзя использовать в WHERE. Они работают только в SELECT и HAVING.
+The GROUP keyword must be followed by the BY keyword|После GROUP должно идти BY
+The GROUP BY statement cannot be empty.|После GROUP BY нужно указать колонку.
+HAVING statements require a GROUP BY statement beforehand.|Перед HAVING должен идти GROUP BY.
+The HAVING statement cannot be empty.|После HAVING нужно указать условие.
+The ORDER keyword must be followed by the BY keyword|После ORDER должно идти BY
+The ORDER BY statement cannot be empty.|После ORDER BY нужно указать колонку.
+The LIMIT keyword must be followed by a number or an expression.|После LIMIT должно идти число или выражение.
+FULL OUTER JOINS are not supported in CopOS.|FULL OUTER JOIN в CopOS не поддерживается.
+A table must be specified after the JOIN keyword.|После JOIN нужно указать таблицу.
+A table name must be provided in the JOIN statement before the ON keyword.|В JOIN перед ON должно стоять имя таблицы.
+A JOIN condition must be provided after the ON keyword.|После ON нужно указать условие соединения.
+Empty parentheses are not allowed.|Пустые скобки использовать нельзя.
+All expressions that start with an opening parenthesis must be closed with a closing parenthesis.|Каждую открытую скобку нужно закрыть.
+ cannot be selected. Table names cannot start with numbers or special characters.| нельзя выбрать. Имена таблиц не могут начинаться с цифр или спецсимволов.
+The keyword: |Ключевое слово 
+ cannot be placed directly after | не может стоять сразу после: 
+The binary operators: <b>{0}</b> and <b>{1}</b> cannot be used next to each other.|Операторы <b>{0}</b> и <b>{1}</b> не могут стоять рядом.
+Cannot use the binary operator: <b>{0}</b> on <b>{1}</b>|Нельзя применить оператор <b>{0}</b> к <b>{1}</b>
+The operator: {0} must be followed by a value.|После оператора {0} должно идти значение.
+The CASE keyword is not supported.|CASE не поддерживается.
+The CAST keyword is not supported.|CAST не поддерживается.
+Aggregate functions must be followed by parentheses.|После агрегатной функции должны идти скобки.
+SQL functions must be followed by parentheses.|После функции SQL должны идти скобки.
+Queries cannot end with a period (".") character.|Запрос не может заканчиваться точкой (".").
+Queries cannot end with a comma (",").|Запрос не может заканчиваться запятой (",").
+The list of columns in the query cannot end with a comma.|Список колонок не может заканчиваться запятой.
+The SELECT statement cannot be empty.|После SELECT нужно что-то указать.
+Expressions between the AND or OR operators cannot solely contain bare numbers, strings, or identifiers. For example, instead of this condition:\n<i>c1 = 1 AND 2 AND 3</i>\nwrite this instead:\n<i>c1 = 1 AND c1 = 2 AND c1 = 3</i>|Между AND и OR не могут стоять просто числа, строки или имена. Например, вместо:\n<i>c1 = 1 AND 2 AND 3</i>\nнапиши:\n<i>c1 = 1 AND c1 = 2 AND c1 = 3</i>
+The WHERE statement must be placed directly after the FROM statement and before the GROUP BY and HAVING statements.|WHERE должен стоять сразу после FROM и перед GROUP BY и HAVING.
+The WHERE statement cannot be placed before the FROM and JOIN statements.|WHERE не может стоять перед FROM и JOIN.
+The JOIN statement must be placed directly after the FROM statement.|JOIN должен стоять сразу после FROM.
+There is an extra opening parenthesis somewhere in your query.|Где-то в запросе лишняя открывающая скобка.
+There is an extra closing parenthesis somewhere in your query.|Где-то в запросе лишняя закрывающая скобка.
+Cannot find table named: |Нет такой таблицы: 
+. Are you sure this is the right table name?|. Имя таблицы точно правильное?
+ Are you sure this is the right table name?|. Имя таблицы точно правильное?
+Cannot find a column named: |Нет такой колонки: 
+ in the tables mentioned in the FROM statement. Are you sure this is the right column name?|. Её нет в таблицах из FROM. Имя колонки точно правильное?
+Column named: |Колонка 
+ exists in multiple tables. Please specify which table this column is from by adding the table name/alias and a period before the column name.| есть в нескольких таблицах. Уточни, из какой она: поставь перед ней имя таблицы (или псевдоним) и точку.
+Cannot find column named: |Нет такой колонки: 
+ in the table | в таблице 
+. Are you sure this is the right column name?|. Имя колонки точно правильное?
+Unexpected keyword '|Неожиданное слово '
+' spotted right after '|' сразу после '
+' - is this keyword in the right place?|'. Оно точно на своём месте?
+The end of the SELECT query was expected, but found '|Запрос должен был закончиться, но дальше стоит '
+' instead.|'.
+String that starts with: {0} is not closed.|Текст, который начинается с {0}, не закрыт кавычкой.
+Column identifier that starts with: {0} is not closed.|Имя колонки, которое начинается с {0}, не закрыто.
+Invalid character not supported: |Недопустимый символ: 
+The '!' character must be followed by a '=' sign to create a NOT EQUALS operator.|После '!' должен идти знак '=', чтобы получилось «не равно».
+The '{0}' character is not supported. Do you mean to use the 'AND' operator?|Символ '{0}' не поддерживается. Может, ты имел в виду AND?
+Numbers can only have one decimal character.|В числе может быть только одна точка.
+Numerical values cannot contain the '{0}' character.|В числе не может быть символа '{0}'.
+Finished downloading <i>|Загружена таблица <i>
+</i> has already been downloaded.|</i> уже загружена.

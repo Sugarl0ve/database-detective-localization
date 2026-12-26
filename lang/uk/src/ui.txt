@@ -1,0 +1,141 @@
+Minor Crimes Division|Дрібні злочини
+Custom Crimes Division|Особливі злочини
+View Hotkeys|Гарячі клавіші
+No|Ні
+Yes|Так
+Next|Далі
+Skip|Пропустити
+Thanks!|Дякую!
+General|Загальні
+Operating System|Операційна система
+New chapters will be available after you solve more cases!|Нові розділи\nчекай після\nнових справ!
+Backgrounds|Шпалери
+Switch\nWindows|Змінити\nвікно
+Enter table name...|Ім’я таблиці...
+Close\nWindow|Закрити\nвікно
+Sound Effect Volume|Ефекти
+Reset Progress|Скинути прогрес
+Redo|Повторити
+Undo|Скасувати
+Indent\nSelection|Додати\nвідступ
+Unindent\nSelection|Прибрати\nвідступ
+Text Selection|Виділений текст
+web browser|браузер
+exit|вихід
+search|пошук
+manual|підручник
+arrest|арешт
+notepad|нотатник
+music player|музика
+clues|докази
+custom cases|особливі справи
+messages|пошта
+settings|налаштування
+Copy Text|Копіювати
+Cut Text|Вирізати
+Paste Text|Вставити
+bad|погана
+good|гарна
+Strong|Сильно
+Medium|Середньо
+Light|Слабко
+None|Ні
+There's no queries in your history! Why don't you submit some queries to see them here?|Історія порожня! Надішли кілька запитів, і вони з’являться тут.
+Windowed Mode|У вікні
+Fullscreen|На весь екран
+Save Table|Зберегти
+Search Tables|Пошук по таблицях
+Search Tables & Notepad|Пошук і нотатник
+From the moleman department!|З відділу людей-кротів!
+ENTER FULL NAME HERE...|ІМ’Я ТА ПРІЗВИЩЕ (ENG)...
+Submit Query|Надіслати\nзапит
+Submit|Виконати
+View History|Історія
+Apply|Застосувати
+Scan Line Intensity|Рядки розгортки
+Disable Assistant|Без помічника
+Enable CRT Filter|Увімкнути
+CRT Filter|ЕПТ-фільтр
+Chromatic Aberration|Кольорові спотворення
+Log Off|До меню
+Shut Down|Вихід
+Enter query...|Введи запит...
+Master Volume|Загальна
+HOLY MOLEY!\nYou unlocked\nall chapters!!!|СВЯТИЙ КРІТ!\nВідкрито\nвсі розділи!!!
+Display|Екран
+Audio|Звук
+If you need any help,\njust click on my face!|Потрібна допомога?\nКлацни на мене!
+Settings|Налаштування
+Chapter Select|Вибір розділу
+Cover|Обкладинка
+Reload Level|Почати справу заново
+Clue Explorer|Провідник доказів
+Hotkeys|Гарячі клавіші
+Royalty Free Music Player|Безкоштовна музика
+Submit Arrest|Оформити арешт
+Instruction Manual|Підручник
+Notepad|Нотатник
+Incoming Messages|Вхідні повідомлення
+Custom Cases|Особливі справи
+Query History|Історія запитів
+Transcript|Текст
+Exit|Вихід
+You just provided someone a\nlifetime of food and shelter!|Тепер хтось має їжу\nй дах на все життя!
+Thank You!|Дякую!
+Cancel|Скасувати
+What would you like to do?\nYour progress is saved automatically.|Що хочеш зробити?\nПрогрес зберігається сам.
+You don't have any cases! You can head to the Steam Workshop to assign yourself new cases.|У тебе немає справ! Нові справи можна взяти в Майстерні Steam.
+Search Database|Пошук по базі даних
+Delete From History|Видалити
+Restore Query|Повернути
+You haven't\nvisited any\nwebsites yet!|Ти ще не\nзаходив на\nжоден сайт!
+Destroying everything...|Знищуємо все...
+Are you sure this is who you want to arrest?\nThis will end the current case.|Точно заарештувати цю людину?\nПоточну справу буде закрито.
+You have one new voice message.|Нове голосове повідомлення.
+Remembering where we put the suspect...|Згадуємо, куди його поділи...
+Reported By:|Заявник:
+Update Case|Оновити
+enter website...|адреса сайту...
+Web Browser|Браузер
+Resetting Progress|Скидання прогресу
+Confirm Arrest|Підтверди арешт
+New Message...|Нове повідомлення...
+Error|Помилка
+Estimated time left:|Залишилось:
+Arrest|Заарештувати
+Open|Відкрити
+Close|Закрити
+Uploading to Steam Workshop|Завантаження в Steam
+Arresting Suspect...|Арешт підозрюваного...
+Difficulty:|Рівень:
+Concepts:|Теми:
+[LIVE] EVIL CRIMINAL CAPTURED|[ЕФІР] ЛИХОДІЯ СПІЙМАНО
+Upload Case|Завантажити
+Load Case|Відкрити справу
+Audio Player|Аудіоплеєр
+Important Message|Важливе повідомлення
+My memories no\nlonger contain\nyour past.|У моїй пам’яті\nбільше немає\nтвого минулого.
+Want me to forget\nyour internet history? Just click on my face!|Хочеш, я забуду\nтвою історію браузера? Клацни мене по обличчю!
+There was nothing to forget.|Забувати не було чого.
+start browsing here!|почни звідси!
+Chapter 1|Розділ 1
+Page 1|Стор. 1
+Chapter 2|Розділ 2
+Page 2|Стор. 2
+Chapter 3|Розділ 3
+Page 3|Стор. 3
+Chapter 4|Розділ 4
+Page 4|Стор. 4
+Chapter 5|Розділ 5
+Page 5|Стор. 5
+Chapter 6|Розділ 6
+Page 6|Стор. 6
+Chapter 7|Розділ 7
+Page 7|Стор. 7
+Chapter 8|Розділ 8
+Page 8|Стор. 8
+Tab 1|№ 1
+Tab 2|№ 2
+Tab 3|№ 3
+Tab 4|№ 4
+Tab 5|№ 5

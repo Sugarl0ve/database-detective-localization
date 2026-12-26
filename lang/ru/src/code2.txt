@@ -1,0 +1,205 @@
+Please hold...|Подожди...
+Question 1|Вопрос 1
+Question 2|Вопрос 2
+Question 3|Вопрос 3
+Which <i>selectyourstar</i> response are you trying to figure out?|Какой ответ на <i>selectyourstar</i> ты пытаешься узнать?
+Economics Homework|Домашка по экономике
+Science Homework|Домашка по науке
+Philosophy Homework|Домашка по философии
+Finding Suspect Name|Имя подозреваемого
+What they eat.|Что они едят.
+What they do.|Чем занимаются.
+Which question would you like help with?|С каким вопросом помочь?
+Locating suspect's phone number|Ищем телефон подозреваемого
+Dialing suspect|Звоним подозреваемому
+Approaching tracked location|Подъезжаем к месту сигнала
+Grabbing weapons and armor|Берём оружие и броню
+Preparing armed vehicles|Готовим бронемашины
+Breaching suspect domicile|Штурмуем жильё подозреваемого
+Tracking suspect's IP address|Отслеживаем IP подозреваемого
+Racing toward suspect|Несёмся к подозреваемому
+Intercepting suspect|Перехватываем подозреваемого
+Suspect located|Подозреваемый найден
+Fighter jets flying overhead|Истребители уже в небе
+Officers parachuting towards suspect|Полицейские прыгают с парашютом
+Entering LZU campus|Заходим в кампус LZU
+Finding correct classroom|Ищем нужную аудиторию
+Sprinting towards suspect|Мчимся к подозреваемому
+Getting out of bed|Встаём с кровати
+Looking at arrest warrant|Смотрим на ордер
+Mentally processing arrest warrant|Осмысливаем ордер
+Looking up the suspect|Гуглим подозреваемого
+Downloading their game|Скачиваем его игру
+Looking at the reviews|Читаем отзывы
+Table |Таблица 
+ cannot be found.| не найдена.
+Our servers are currently incinerated.\nPlease come back soon.|Наши серверы сейчас сожжены дотла.\nЗаходите позже.
+Download complete.\nGo and find your star!|Загрузка завершена.\nВперёд, найди свою звезду!
+Slow down there!\nYou've already downloaded the stars!|Полегче!\nТы уже скачал звёзд!
+Download failed.\nPlease try again soon to find your star!|Не удалось скачать.\nПопробуй позже и найди свою звезду!
+The Los Zorangeles University servers are currently down.\nPlease let computer technician Alan Douglas know ASAP!!!\nThank you for your patience (this will not excuse late submissions).|Серверы университета Лос-Зоранхелеса не работают.\nСрочно сообщите технику Alan Douglas!!!\nСпасибо за терпение (сдавать работы всё равно надо вовремя).
+guildsfornewhampshire.com\nis not currently available.|guildsfornewhampshire.com\nсейчас недоступен.
+Guild members for |Список участников 
+\nhas already been downloaded.|\nуже загружен.
+Our servers for payup are down.\nPlease try again soon!|Серверы payup не работают.\nПопробуй позже!
+Transaction history for |История платежей 
+Sorry, our servers are down!\nPlease come back later.\nDon't forget to tip your landlord!|Извините, серверы не работают!\nЗаходите позже.\nИ не забудьте дать арендодателю на чай!
+You want to rent a place that badly?\nrentals has already been downloaded!|Так сильно хочешь снять жильё?\nТаблица rentals уже загружена!
+Good luck finding a place!\nDon't forget to tip your landlord!|Удачи в поисках жилья!\nИ не забудь дать арендодателю на чай!
+Our servers are clowning around!\nCome back again later!|Наши серверы валяют дурака!\nЗаходи позже!
+Our servers might be under siege.\nPlease come back later to\nappreciate our supporters.|Возможно, наши серверы в осаде.\nЗаходите позже,\nчтобы поблагодарить жертвователей.
+Thank you for appreciating\nour supporters.|Спасибо, что цените\nнаших жертвователей.
+SOMEONE DOESNT WANT YOU TO BE HEALTHY!!!\nOUR SERVERS ARE DOWN!!!!|КТО-ТО НЕ ХОЧЕТ ЧТОБЫ ТЫ БЫЛ ЗДОРОВ!!!\nНАШИ СЕРВЕРЫ НЕ РАБОТАЮТ!!!!
+Whoops, sorry about that.\nCan't seem to fetch your order.|Упс, прости.\nНе получается найти твой заказ.
+Your order has already been downloaded.|Твой заказ уже загружен.
+No packages found for |Нет посылок на имя 
+Your order information has\nsuccessfully downloaded.|Данные твоего заказа\nуспешно загружены.
+Our servers are down right now.\nPlease try again later.|Наши серверы сейчас не работают.\nПопробуй позже.
+It is not the time for that yet.|Для этого ещё не время.
+Our servers might be under siege.\nPlease come back later.|Возможно, наши серверы в осаде.\nЗаходите позже.
+Our servers are down.\nYou can visit your local\ndealership in the meantime!|Наши серверы не работают.\nА пока загляните\nв ближайший автосалон!
+</i>.\nCurrency values converted to Calizoranian dollars.|</i>.\nСуммы переведены в кализоранские доллары.
+Please fill out your name.|Укажи своё имя.
+Please enter a valid donation amount.|Укажи верную сумму.
+Please enter your credit card number.|Введи номер карты.
+Please enter a valid credit card number.|Введи верный номер карты.
+No FROG BLOG member found with\nthe given username or password.|Участник FROG BLOG с таким\nименем или паролем не найден.
+You have just applied to be a member of my\n<b><i>FROG BLOG!!!!</b></i> Come back in one week to\nsee if I accepted your application|Ты подал заявку в мой\n<b><i>FROG BLOG!!!!</b></i> Зайди через неделю\nи узнаешь, принял ли я тебя
+Application Submitted|Заявка отправлена
+Login Failed|Не удалось войти
+Invalid account name or password.\nAre you a registered trader?\nSee our FAQ for more info.|Неверное имя или пароль.\nТы зарегистрированный трейдер?\nПодробнее в разделе FAQ.
+<i>None provided</i>|<i>Не указан</i>
+Please provide a name.|Введи имя.
+Please fill in your order.|Напиши, что привезти.
+Please enter your address.|Введи свой адрес.
+Invalid guild password.|Неверный пароль гильдии.
+Player account not found.|Аккаунт игрока не найден.
+Test Failed|Тест не пройден
+Not everyone can be an expert!\nYou got {0}/5 questions correct.|Не всем быть экспертами!\nВерных ответов: {0} из 5.
+Welcome to the Lore Lovin' Merchants!\nLeave a reply on our forum to be a member.\nPassword: <b>newshirecity</b>|Добро пожаловать в Lore Lovin' Merchants!\nЧтобы вступить, ответь на нашем форуме.\nПароль: <b>newshirecity</b>
+Flight #{0}|Рейс №{0}
+Please enter a valid flight number.|Введи верный номер рейса.
+Cannot find flight with flight number: {0}|Нет рейса с номером {0}
+Invalid headline.\nDid you spell everything correctly?|Такой заголовок не подходит.\nНет ли ошибок? Пиши по-английски.
+Confirm Publish|Подтверди публикацию
+Are you ready to publish this to the world?\nAll changes will be made final.|Готов показать это всему миру?\nИзменить потом будет нельзя.
+Thank you for your application.\nResponses will be sent in 3-5 business years.|Спасибо за заявление.\nОтвет придёт в течение 3-5 рабочих лет.
+Your application has been successful!\nWelcome to the 1999 class of Los Zorangeles University!\nWe will send you more information shortly.|Твоё заявление принято!\nДобро пожаловать в университет Лос-Зоранхелеса, выпуск 1999!\nСкоро пришлём подробности.
+Invalid password.|Неверный пароль.
+Invalid username or password.|Неверное имя или пароль.
+User's reviews has already been downloaded.|Отзывы этого пользователя уже загружены.
+User's reviews have been downloaded!|Отзывы пользователя загружены!
+Player not found.|Игрок не найден.
+Invalid account name or password.|Неверное имя аккаунта или пароль.
+You must be starving!\nYou've already downloaded our orders!|Ты, наверное, умираешь с голоду!\nТы уже скачал наши заказы!
+War crimes have caused\nthis table to be unavailable.|Из-за военных преступлений\nэта таблица недоступна.
+Here's a tip:\nThis table is already downloaded!|Вот тебе на чай совет:\nэта таблица уже загружена!
+Thanks for submitting your positive review! \nWe'll take a close look at what you wrote.|Спасибо за хороший отзыв!\nМы внимательно изучим, что ты написал.
+Thank You!|Спасибо!
+Name not found.|Имя не найдено.
+Invalid password.\nYou can reset your password below.|Неверный пароль.\nНиже его можно сбросить.
+Invalid Name|Неверное имя
+Passwords can only be reset\nfor registered SSS members.|Сбросить пароль могут только\nзарегистрированные члены SSS.
+Incorrect Answers|Неверные ответы
+Your answers are not correct.|Ответы неверные.
+Password reset.|Пароль сброшен.
+Passwords do not match.|Пароли не совпадают.
+Password must be longer than 4 characters.|Пароль должен быть длиннее 4 символов.
+Should I forget your internet history?|Забыть твою историю браузера?
+Clear Internet History|Очистить историю
+Should I forget your bookmarks too?|И закладки тоже забыть?
+The SELECT queries between the |У запросов SELECT по обе стороны оператора 
+ operator must have the same number of columns selected.| должно быть одинаковое число колонок.
+ operator.|.
+The list of values in the GROUP BY cannot end with a comma.|Список в GROUP BY не может заканчиваться запятой.
+A comma cannot directly follow another comma in the GROUP BY statement.|В GROUP BY не могут идти две запятые подряд.
+There should not be a comma in the beginning of the HAVING statement|В начале HAVING не должно быть запятой
+The HAVING statement should not contain commas. If you want to combine multiple conditions, use the AND or OR operators instead.|В HAVING не должно быть запятых. Чтобы объединить условия, используй AND или OR.
+HAVING filters out rows based on the results of aggregate functions and the alias <i>|HAVING отбирает строки по результатам агрегатных функций, а в псевдониме <i>
+</i> contains a column that is not in a aggregate function.|</i> есть колонка без агрегатной функции.
+HAVING filters out rows based on the results of aggregate functions. The column: <i>|HAVING отбирает строки по результатам агрегатных функций. Колонка <i>
+</i> is not in an aggregate function and might belong in the WHERE statement instead.|</i> не в агрегатной функции. Возможно, ей место в WHERE.
+The list of values in the ORDER BY cannot end with a comma.|Список в ORDER BY не может заканчиваться запятой.
+There must be a value specified before each comma in the ORDER BY statement.|В ORDER BY перед каждой запятой должно быть значение.
+The LIMIT statement cannot end with a comma.|LIMIT не может заканчиваться запятой.
+There must be a value specified before each comma in the LIMIT statement.|В LIMIT перед каждой запятой должно быть значение.
+The LIMIT statement cannot have both a comma and the OFFSET keyword.|В LIMIT нельзя использовать запятую и OFFSET вместе.
+The LIMIT statement cannot take more than two arguments.|У LIMIT может быть не больше двух значений.
+There must be a value specified after OFFSET in the LIMIT statement.|В LIMIT после OFFSET должно идти значение.
+There cannot be a comma after the OFFSET keyword.|После OFFSET не может быть запятой.
+The keyword JOIN must be written after {0}!|После {0} должно идти JOIN!
+There should not be a comma in the beginning of the JOIN ON statement|В начале JOIN ON не должно быть запятой
+At least one of the tables joined through the USING condition cannot be found.|Одна из таблиц в USING не найдена.
+Column names must be specified after USING|После USING нужно указать имена колонок
+Column names must be enclosed by parentheses in USING.|В USING имена колонок пишут в скобках.
+There is an unclosed parentheses within the USING statement.|В USING не закрыта скобка.
+The USING clause cannot be empty.|USING не может быть пустым.
+An unexpected value of "{0}" was found inside the USING statement.|В USING попало лишнее значение "{0}".
+Tables in the FROM statement cannot be joined with USING as they do not share the column: |Таблицы из FROM нельзя соединить через USING: у них нет общей колонки 
+Commas are not allowed within parenthesis in statements.|Внутри скобок запятые использовать нельзя.
+"{0}" should not be inside the parenthesis in your query.|"{0}" не должно быть внутри скобок.
+The RAISE keyword is not supported.|RAISE не поддерживается.
+You must provide a column name or value for the aggregate function: |Укажи колонку или значение для агрегатной функции: 
+The aggregate function: |Агрегатная функция 
+ does not have a closing parenthesis.|: не закрыта скобка.
+The special character: * cannot be given to the aggregate function: |Символ * нельзя использовать в агрегатной функции: 
+Aggregate functions cannot contain other aggregate functions inside their parentheses.|В скобках агрегатной функции не может быть другой агрегатной функции.
+ cannot include commas inside their parentheses.| не могут содержать запятые в скобках.
+You must provide a column name or value for the function: |Укажи колонку или значение для функции: 
+The function: |Функция 
+ does  not have a closing parenthesis.|: не закрыта скобка.
+DISTINCT cannot be used in non-aggregate functions.|DISTINCT можно использовать только в агрегатных функциях.
+The special character: * cannot be given to the function: |Символ * нельзя использовать в функции: 
+ function cannot end with a comma.|: функция не может заканчиваться запятой.
+The POW function must be given 2 arguments. For example, POW(2, 3) corresponds to 2^3.|Функции POW нужно 2 значения. Например, POW(2, 3) - это 2^3.
+The POW function must be have exactly 2 arguments.|У функции POW должно быть ровно 2 значения.
+ function can only be given one argument.|: функция принимает только одно значение.
+Commas cannot be used to access a column name from a table. Use a period instead! You should be writing <i>|Между таблицей и колонкой ставят точку, а не запятую! Напиши <i>
+</i> instead of <i>|</i> вместо <i>
+The NOT keyword must be followed by the IN or LIKE keywords.|После NOT должно идти IN или LIKE.
+The value: "{0}" cannot come after the NOT keyword.|После NOT не может идти "{0}".
+To set more than two columns equal to each other, use the AND keyword. For example, if you wanted to join on a column named <i>col</i> across three tables, you should do this instead: <i>t1.col = t2.col AND t2.col = t3.col</i>|Чтобы приравнять больше двух колонок, используй AND. Например, если нужно соединить три таблицы по колонке <i>col</i>, напиши: <i>t1.col = t2.col AND t2.col = t3.col</i>
+The IS NOT operator must be followed by a value.|После IS NOT должно идти значение.
+ after the |, что стоит после 
+ statement is in an unexpected place.|, не на своём месте.
+The LIMIT statement cannot be placed before the ORDER BY statement.|LIMIT не может стоять перед ORDER BY.
+The table: |Таблица 
+ is not joined with another table in your query. You can join tables by adding an equals expression in the ON statement of your JOIN. For example, add the expression: <i>table1.column = table2.column</i> to join table1 with table2.| не соединена с другой таблицей. Чтобы соединить их, добавь равенство в ON после JOIN. Например: <i>table1.column = table2.column</i> соединит table1 и table2.
+Tables names by themselves cannot be selected. If you are trying to access a column from a table name, use a period followed by a column name. For example, write <i>table.column</i> to SELECT a column named <i>column</i> from a table named <i>table</i>.|Одно только имя таблицы выбрать нельзя. Чтобы выбрать колонку, поставь после имени таблицы точку и имя колонки. Например, <i>table.column</i> выберет колонку <i>column</i> из таблицы <i>table</i>.
+Cannot find named a column named: |Нет такой колонки: 
+ In the tables mentioned in the FROM statement. Are you sure this is the right column name?|. Её нет в таблицах из FROM. Имя колонки точно правильное?
+ In the subquery of alias named | в подзапросе с псевдонимом 
+The table named |Таблица 
+Table named |Таблица 
+ has not been specified in the FROM statement or declared as an alias of a valid table.| не указана в FROM и не является псевдонимом таблицы.
+By selecting all columns, you might be selecting columns that are not in a GROUP BY. Column results that are ungrouped and unaggregated will be unexpected and random.|Выбирая все колонки, ты можешь выбрать и те, которых нет в GROUP BY. Значения в них будут случайными.
+You should not select all columns when you have an aggregate function. Column results that are unaggregated will be unexpected and random.|Не выбирай все колонки, если есть агрегатная функция: значения в остальных будут случайными.
+You have selected less columns than the number in your GROUP BY: {0}|Ты выбрал меньше колонок, чем число в GROUP BY: {0}
+The selected column: <i>|Выбранной колонки <i>
+</i> is not in a GROUP BY or in an aggregate function. Results with this column might be unexpected and random. You might want to add <i>|</i> нет ни в GROUP BY, ни в агрегатной функции. Значения в ней могут быть случайными. Попробуй добавить <i>
+</i> to your GROUP BY or put it inside an aggregate function.|</i> в GROUP BY или в агрегатную функцию.
+</i> is not in an aggregate function. Column results that are unaggregated will be unexpected and random. To resolve this, you can put <i>|</i> нет в агрегатной функции. Значения в ней будут случайными. Чтобы исправить, помести <i>
+</i> inside an aggregate function.|</i> в агрегатную функцию.
+SELECT statements outside of the FROM statement must only result in a single column.|SELECT вне FROM должен возвращать только одну колонку.
+There is an extra parenthesis after '|Лишняя скобка после '
+ are not allowed in the GROUP BY.| нельзя использовать в GROUP BY.
+There is a trailing comma in the USING statement.|В USING лишняя запятая в конце.
+The USING clause can only contain column names.|В USING могут быть только имена колонок.
+Single line comments (lines that start with "--") are not supported. Use multi-line comments instead.|Однострочные комментарии (с "--") не поддерживаются. Используй многострочные.
+Comments must be terminated and closed with a "*/" character.|Комментарий нужно закрыть символами "*/".
+Signed exponents must be followed by an integer. |После знака степени должно идти целое число. 
+Numbers cannot have two or more exponents (e/E).|В числе не может быть двух степеней (e/E).
+Valid numeric values must have another number after the exponent ({0})|После степени ({0}) должно идти ещё одно число
+Decimals cannot be placed after exponents.|После степени нельзя ставить точку.
+Update this case on the Steam Workshop?|Обновить это дело в Мастерской Steam?
+Update Case|Обновить
+Upload Case|Загрузить
+Load Case|Открыть дело
+Load <i>|Открыть <i>
+You are not connected to Steam.|Нет подключения к Steam.
+The Los Zorangeles Private Pension Plan is responsible for managing the largest private investment fund in Calizorania, focusing entirely on domestic investment.|Частный пенсионный план Лос-Зоранхелеса управляет крупнейшим частным инвестфондом Кализорании и вкладывает только внутри страны.
+Suit & Tie Investments was founded by two genius traders, one of which only wears a suit and the other only wears a tie.|Suit & Tie Investments основали два гениальных трейдера: один носит только костюм (suit), другой - только галстук (tie).
+Owned and operated by the humble PonziScam family.|Принадлежит скромной семье PonziScam, она же ей и управляет.
+Broker Holdings is <i>broker.com</i>'s special management firm that handles company registration to <i>broker.com</i> and is responsible for distributing the first issue of company shares to the public.|Broker Holdings - особая управляющая фирма <i>broker.com</i>: она регистрирует компании на <i>broker.com</i> и впервые выпускает их акции в продажу.
+A holding company for the generous and wonderful Gert Heinrich.|Холдинговая компания щедрого и чудесного Герта Хайнриха.
+Founded by the creators of Clown Car. We transfer the skills learned from Clown School into quality investments.|Основана создателями Clown Car. Навыки из школы клоунов мы превращаем в качественные инвестиции.

@@ -1,0 +1,10 @@
+*.dll
+*.exe
+*.zip
+__pycache__/
+managed/
+out/
+site/
+img/
+siteout/
+work/

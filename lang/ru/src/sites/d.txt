@@ -1,0 +1,154 @@
+@bigball|RO|400
+big ball text|o|BIG / BALL
+biggest sporting event|fSH,b|КУПИ БИЛЕТ НА МАТЧ MOLEMEN - UNCLES УЖЕ СЕЙЧАС!!!
+bucket|o,i|КОРЗИНА
+bucket points|o|+5 ОЧКОВ
+call below|o,fLF,b|Цена зависит от места. / Билеты по телефону ниже!
+download|o,fLF,b|Скачать
+everyone loves|fSH,b|НЕ ПРОПУСТИ ГЛАВНЫЙ / СПОРТ НАШИХ КРАЁВ!!!
+finals|o|ФИНАЛ BIG BALL
+froggies description|fSH,b,r|Как и настоящие лягушки, Flushing Froggies ловкие, красивые и всеми любимые. Это самая популярная команда, лицо Big Ball: у неё множество преданных фанатов-лягушатников.
+game 1 text|fLF|МАТЧ 1
+history title|fSH,b|РАСПИСАНИЕ
+how to score|o|КАК НАБРАТЬ ОЧКИ
+molemen description|fSH,b|Midtown Molemen представляют легендарный Лос-Зоранхелес и каждый сезон изо всех сил стараются победить. По совпадению, игроков, которые не победили, больше никто не видит...
+more info|o,i,fLF,b|Билеты
+past seasons below|o,fLF,b|Прошлые сезоны - ниже.
+pierogi description|fSH,b|Талисман у них добрый, но Greenpoint Pierogi, пожалуй, самая страшная команда в истории спорта. Может, дело в том, что они часто прибегают к жестокости.
+rules title|fSH,b|ПРАВИЛА
+run#486|o,i|ПРОБЕЖКА
+run points|o|+8 ОЧКОВ
+scoring bio|o,fLF,b|Игра Big Ball строится вокруг «Большого мяча»: это огромный надувной мяч диаметром 36 дюймов.
+scoring bio 2|o,fLF,b|Команда из шести человек должна перейти на другую сторону 50-ярдового поля, чтобы набрать очки, и не дать сделать то же соперникам. Пинать Большой мяч нельзя.
+scoring bio 3|o,fLF,b|КОРЗИНА: забрось Большой мяч в корзину соперника.
+scoring bio 4|o,fLF,b|ПРОБЕЖКА: занеси Большой мяч в зачётную зону своей команды.
+scoring description|o,fLF,b|ПРАВИЛА ИГРЫ
+season 30 schedule|o,i|РАСПИСАНИЕ СЕЗОНА 36
+season 52|c,fSH,b|СЕЗОН 36 / УЖЕ ИДЁТ!
+season archive|o,i,fLF,b|Прошлые сезоны
+season schedule|fSH,b|СМОТРИ РАСПИСАНИЕ ЭТОГО СЕЗОНА!
+teams|i,fLF|Команды
+teams title|fSH,b|КОМАНДЫ
+uncles description|fSH,b,l|Upstate Uncles из верхних краёв Кализорании за Лос-Зоранхелесом славятся чередой поражений и каждой игрой позорят свою маленькую кучку фанатов.
+@clowncar|RU|900
+be driver|c,#fff|Любишь клоунаду? / Хочешь в нашу <i>КЛОУНСКУЮ БАНДУ</i>? / Звони (999) 888-777! / <span style="color:#dcd05c">МЫ ОПЛАТИМ ШКОЛУ КЛОУНОВ!</span>
+book a ride|c|(555)-CLOWN-CAR / <i>ЗВОНИ И ЗАКАЗЫВАЙ!</i>
+comical amount||в каждую машину влезает <i>СМЕШНО</i> много людей!
+fastest service|c|У нас есть водители в каждом районе, / поэтому мы <i>БЫСТРЕЕ ВСЕХ</i>!
+living in each neighborhood|c|Мы команда <i>настоящих</i> клоунов-водителей / из каждого района. Подвезём <b><u>ТЕБЯ</u></b> / в любую минуту!
+not only a ride|c|ЭТО НЕ ПРОСТО ПОЕЗДКА! / ЭТО ЦЕЛОЕ ШОУ!
+our door to yours|c|<i>Как только</i> ты позвонишь, один из клоунов / выйдет из дома, приедет <i>прямо к твоей двери</i> / и отвезёт, куда <b>ТЕБЕ</b> нужно!
+our word||НЕ ВЕРЬ НАМ НА СЛОВО!
+testimonial 1|c|«Со мной в машине ехало ещё 30 человек, / а всё равно было удобно!» / - Sarah Thompson
+testimonial 2|c|«Водитель такой забавный! / Он всё время вилял между машинами / и резко тормозил, вот умора!» / - Horus the Wise
+to you||ИЗ НАШЕЙ КВАРТИРЫ К ТЕБЕ!
+view drivers|i|СМОТРИ!
+@skyforetold|G|400
+motto|~|МЫ ЗНАЕМ БУДУЩЕЕ
+sun text|c|ПРОШЛЫЕ / ПРОГНОЗЫ ПОГОДЫ / ЗДЕСЬ!
+tech|c|С этим особым прибором наши / прогнозы погоды ещё ни разу не ошиблись!
+@delivery|RU|700
+deliveries||Я Тед, вожу заказы по округе. / Я один, так что доставка / может занять время.
+me||я
+me running||я (бегу)
+motto||ЖИВЁШЬ В ЛОС-ЗОРАНХЕЛЕСЕ? / ДОСТАВЛЮ.
+need|i|НУЖЕН УЖИН? / НУЖНЫ СНЕКИ? / НУЖНЫ ПРОДУКТЫ?
+notes||ЗАМЕТКИ
+order||ЗАКАЗ #74B8S
+order 43q7p||ЗАКАЗ #43Q7P
+order67s9b||ЗАКАЗ #67S9B
+status||СТАТУС: ДОСТАВЛЕН
+submit||ОФОРМИТЬ ЗАКАЗ
+subtitle|r|МАШИНЫ НЕТ. / <i>ЗАТО Я БЫСТРЫЙ.</i>
+title||Я ТВОЙ <i>МАЛЬЧИК НА ПОБЕГУШКАХ</i>
+your order||ТВОЙ ЗАКАЗ
+youre welcome|i|НЕ ЗА ЧТО
+@lzairlines|MO|700
+airlines motto|i|Падаем редко
+book now|i|БИЛЕТЫ: 1-800-AIRLINES!
+business class menu|n|<b><i style="color:#5a5af0">Еда</i></b> / <b style="color:#444">Курица <span style="font-size:.85em">с брокколи и рисом</span></b>
+check in not available|i|РЕЙС УЖЕ УЛЕТЕЛ
+check in title|i|Регистрация
+departures book one now|~|Билеты - в ближайшем турагентстве!
+departures dont know|~|Не знаешь номер рейса?
+departures find my flight|~|РЕГИСТРАЦИЯ
+departures know flight number|~|Уже знаешь номер рейса?
+departures no flight|~|Нет билета?
+departures title|i|Вылеты
+departures view all flights|c|ВСЕ / РЕЙСЫ
+destinations arrow|c|Красные стрелки - пути / к каждому направлению
+destinations bio|l|Из-за политической обстановки в Кализорании в её небо пускают лишь три народа. Если вы летите первым или бизнес-классом, простите за неудобства.
+destinations coney island|l|Популярное место отдыха: многие едут на Кони-Айленд ради шумных парков аттракционов, карнавалов и зоопарков.
+destinations flushing|l|Флашинг сильно изменился после независимости! Это центр новой еды, моды и спорта. В полёте не забудьте взглянуть в окно на центр Лос-Зоранхелеса и север Гринпойнта!
+destinations gpoint|l|Гринпойнт - анклав Польши, известный едой, промышленностью и архитектурой. Это один из самых коротких рейсов в мире: меньше 10 минут, и прекрасный вид на север Лос-Зоранхелеса.
+destinations title|i|Направления
+dining menu business class|i|Меню бизнес-класса
+dining menu econ|i|Меню эконома
+dining menu first class|i|Меню первого класса
+dining menu prem econ|i|Меню премиум-эконома
+dining page bio|l|Брать с собой еду и напитки на рейс запрещено законом, и это ничего! В салонах LZairlines вас ждут чудесные блюда: взгляните, что мы предлагаем!
+dining title|i|Питание
+econ class menu|n|<b><i style="color:#5a5af0">Еда</i></b> / <b style="color:#444">Запах того, как другие нюхают / курицу из бизнес-класса</b>
+econ class menu drinks|n|<b><i style="color:#5a5af0">Напитки</i></b> / <b style="color:#444">Нет</b>
+finish check in||РЕГИСТРАЦИЯ
+first class menu|n|<b><i style="color:#5a5af0">Еда (одно на выбор)</i></b> / <b style="color:#444">Стейк <span style="font-size:.85em">со спаржей и картофельным пюре</span> / Курица <span style="font-size:.85em">с брокколи и рисом</span></b>
+first class menu drinks|n|<b><i style="color:#5a5af0">Напитки (один)</i></b> / <b style="color:#444">Апельсиновая газировка / Виноградная газировка / Вода</b>
+first real class menu drinks|n|<b><i style="color:#5a5af0">Напитки (один)</i></b> / <b style="color:#444">Апельсиновая газировка / Виноградная газировка / Пиво / Вода</b>
+front page departures||Вылеты
+front page destinations||Маршруты
+front page dining||Питание
+prem econ class menu|n|<b><i style="color:#5a5af0">Еда</i></b> / <b style="color:#444">Запах курицы из бизнес-класса</b>
+prem econ class menu drinks|n|<b><i style="color:#5a5af0">Напитки</i></b> / <b style="color:#444">Вода (комнатная)</b>
+seat map text|c|КАРТА / МЕСТ
+seatmap business class text|c|БИЗНЕС- / КЛАСС
+seatmap econ class text||ЭКОНОМ
+seatmap first class text||ПЕРВЫЙ
+seatmap prem econ class text|c|ПРЕМИУМ- / ЭКОНОМ
+view seat assignments|c|КТО ГДЕ / СИДИТ
+@nimby|MO|700
+bottom panel text|i|Чего ты ждёшь? Продай свой дом!
+debbie call me now|i|КУПИТЬ? ПРОДАТЬ?
+homes are priced|i|ТАКИЕ ЦЕНЫ, ЧТОБЫ НЕ ЛЕЗЛИ НЕЖЕЛАТЕЛЬНЫЕ!
+sold||ПРОДАНО
+subtitle||КУПИ КУСОЧЕК ЛОС-ЗОРАНХЕЛЕСА
+view tenants button|i|Детали покупки
+@rent4ever|MO|400
+every neighborhood||Квартиры в каждом районе: живи без забот о собственности.
+tip|c|ЧАЕВЫЕ НЕ ВХОДЯТ В ЦЕНУ. / СОВЕТУЕМ 15% / КАЖДЫЙ МЕСЯЦ
+view listings|c|ВСЕ / ОБЪЯВЛЕНИЯ
+why buy||Зачем покупать, если можно...
+@visityarg|G|600
+book food tour||Гастротур - здесь!
+click on farm||Нажми на ферму ниже: / увидишь, что там растёт!
+coord system||Координаты даны в <i>военном формате ZDF</i>: одна единица - это 10 метров. Например, между точками (1, 0) и (2, 0) 10 метров.
+crop traits download|i|Все свойства (traits) - тут.
+crop varieties download|i|Все сорта (varieties) - тут.
+crop varities||Попробуй больше <i>175 сортов</i>... / ...на <i>7 разных фермах</i>.
+curious|i|Хочешь узнать больше?
+description|i|Чего же ты ждёшь?
+download locations||<u>СКАЧАТЬ КООРДИНАТЫ</u>
+map#254||На каждой ферме растёт своё: / ни в одном месте ты не попробуешь / того же, что в другом!
+subtitle|i|ЗДЕСЬ БЛАГОДАРЯ НАМ РАСЦВЁЛ ОСТРОВ
+variant traits||У каждого сорта <i>свои свойства</i>. / Есть сладкие, есть острые!
+yargoslavia name|c|ФЕРМЫ / ЯРГОСЛАВИИ
+@visityarg/tour|G|600
+asterix||*Цена тура не включает дорогу обратно.
+book a tour today final|c|Открой совсем новый мир вкусов: / закажи тур в ближайшем турагентстве сегодня!
+book tour||Как заказать тур
+booking a custom tour||Хочешь на несколько ферм? Закажи свой тур! Его цену считают по <i>уравнению Зорана</i> ниже: оно даёт расстояние между двумя точками.
+booking a tour||Цена тура зависит от того, сколько ехать гиду. Сейчас это десять центов за метр.
+budget||Уравнение поможет понять, какие туры тебе по карману! Допустим, после <i>Heyerdale Farm</i> денег хватит ещё на 100 метров. Тогда считаем так:
+budget 2||Теперь подставь в (x<sub>2</sub>, y<sub>2</sub>) координаты места, <i>куда хочешь попасть</i>! Если результат меньше <i>квадрата расстояния в координатах</i>, денег хватит. Увы, в 100 метрах от <i>Heyerdale Farm</i> других ферм нет: если хотел именно так, нужно больше денег!
+custom tours||Свои туры
+dest||Куда:
+distance||Расстояние:
+ferry||Паром
+ferry dropoff|i|Причал парома
+math steps|l,#fff|<i>Шаг 1: подставь числа</i> / <span style="color:#000">&nbsp; &nbsp;10<sup>2</sup> &gt;= (1344 - x<sub>2</sub>)<sup>2</sup> + (711 - y<sub>2</sub>)<sup>2</sup></span> / <i>Шаг 2: посчитай квадрат расстояния</i> / <span style="color:#000">&nbsp; &nbsp;100 &gt;= (1344 - x<sub>2</sub>)<sup>2</sup> + (711 - y<sub>2</sub>)<sup>2</sup></span>
+meters||метров
+on a budget||Мало денег?
+price||*Цена тура:
+price calculator||Калькулятор
+start||Откуда:
+why here|i|Что ты до сих пор здесь делаешь?
+zorantic equation||расстояние<sup>2</sup> = (x<sub>1</sub> - x<sub>2</sub>)<sup>2</sup> + (y<sub>1</sub> - y<sub>2</sub>)<sup>2</sup>

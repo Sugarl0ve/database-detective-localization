@@ -1,0 +1,84 @@
+clue<b>.</b>jpg|доказ<b>.</b>jpg
+clue|доказ
+Clue|Доказ
+id_card<b>.</b>jpg|картка_вчителя<b>.</b>jpg
+id_card|картка_вчителя
+Id Card|Картка вчителя
+victim<b>.</b>jpg|жертва<b>.</b>jpg
+victim|жертва
+Victim|Жертва
+suspect_17432<b>.</b>jpg|фото_17432<b>.</b>jpg
+suspect_17432|фото_17432
+Suspect 17432|Підозрюваний 17432
+suspect_17433<b>.</b>jpg|фото_17433<b>.</b>jpg
+suspect_17433|фото_17433
+Suspect 17433|Підозрюваний 17433
+suspect_17434<b>.</b>jpg|фото_17434<b>.</b>jpg
+suspect_17434|фото_17434
+Suspect 17434|Підозрюваний 17434
+suspect_17435<b>.</b>jpg|фото_17435<b>.</b>jpg
+suspect_17435|фото_17435
+Suspect 17435|Підозрюваний 17435
+security_footage<b>.</b>jpg|запис_з_камери<b>.</b>jpg
+security_footage|запис_з_камери
+Security Footage|Запис із камери
+brochure_1<b>.</b>jpg|брошура_1<b>.</b>jpg
+brochure_1|брошура_1
+Brochure 1|Брошура 1
+brochure_2<b>.</b>jpg|брошура_2<b>.</b>jpg
+brochure_2|брошура_2
+Brochure 2|Брошура 2
+brochure_3<b>.</b>jpg|брошура_3<b>.</b>jpg
+brochure_3|брошура_3
+Brochure 3|Брошура 3
+brochure_4<b>.</b>jpg|брошура_4<b>.</b>jpg
+brochure_4|брошура_4
+Brochure 4|Брошура 4
+suspect_diary<b>.</b>jpg|щоденник<b>.</b>jpg
+suspect_diary|щоденник
+Suspect Diary|Щоденник
+photo_front<b>.</b>jpg|фото_лице<b>.</b>jpg
+photo_front|фото_лице
+Photo Front|Фото, лице
+photo_back<b>.</b>jpg|фото_зворот<b>.</b>jpg
+photo_back|фото_зворот
+Photo Back|Фото, зворот
+testimony<b>.</b>mp3|свідчення<b>.</b>mp3
+testimony|свідчення
+Testimony|Свідчення
+business_card<b>.</b>jpg|візитка<b>.</b>jpg
+business_card|візитка
+Business Card|Візитка
+horrible_crime<b>.</b>jpg|моторошна_справа<b>.</b>jpg
+horrible_crime|моторошна_справа
+Horrible Crime|Моторошна справа
+post_it<b>.</b>jpg|стікер<b>.</b>jpg
+post_it|стікер
+Post It|Стікер
+screenshot<b>.</b>jpg|скриншот<b>.</b>jpg
+screenshot|скриншот
+Screenshot|Скриншот
+stolen_weapon<b>.</b>jpg|зброя<b>.</b>jpg
+stolen_weapon|зброя
+Stolen Weapon|Зброя
+texts_page_1<b>.</b>jpg|листування_1<b>.</b>jpg
+texts_page_1|листування_1
+Texts Page 1|Листування 1
+texts_page_2<b>.</b>jpg|листування_2<b>.</b>jpg
+texts_page_2|листування_2
+Texts Page 2|Листування 2
+texts_page_3<b>.</b>jpg|листування_3<b>.</b>jpg
+texts_page_3|листування_3
+Texts Page 3|Листування 3
+texts_page_4<b>.</b>jpg|листування_4<b>.</b>jpg
+texts_page_4|листування_4
+Texts Page 4|Листування 4
+news_report<b>.</b>jpg|газета<b>.</b>jpg
+news_report|газета
+News Report|Газета
+resume<b>.</b>jpg|резюме<b>.</b>jpg
+resume|резюме
+Resume|Резюме
+cv<b>.</b>jpg|анкета<b>.</b>jpg
+cv|анкета
+Cv|Анкета

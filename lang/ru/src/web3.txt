@@ -1,0 +1,205 @@
+Guides|Руководства
+- Combat|- Бой
+<i>The Legends of New Hampshire</i> box packaging.|Коробка игры <i>The Legends of New Hampshire</i>.
+- Locations|- Локации
+World|Мир
+<b>Bugs Fixed</b>|<b>Исправлено багов</b>
+- How to Not Die|- Как не умереть
+Yes we know this game wasn’t sold as advertised and is missing lots of content but we are still an active, growing community!\nIf you're new and curious about the game, take a look at the articles below to learn more.|Да, мы знаем, что игра вышла не такой, как в рекламе, и многого в ней не хватает, но наше сообщество живёт и растёт!\nЕсли ты новичок и хочешь узнать об игре побольше, загляни в статьи ниже.
+<b>Release Date</b>     December 10th, 1997|<b>Дата выхода</b>      10 декабря 1997
+The Legends of New Hampshire Wiki|Вики The Legends of New Hampshire
+Multiplayer|Мультиплеер
+Articles|Статьи
+Welcome to the unofficial wiki for <i>The Legends of New Hampshire</i> written by the community!|Добро пожаловать на неофициальную вики по <i>The Legends of New Hampshire</i>, которую пишет сообщество!
+Gameplay|Геймплей
+- Enemies|- Враги
+- Classes|- Классы
+<b>Genre</b>                     MMORPG, Fantasy|<b>Жанр</b>                      MMORPG, фэнтези
+<b>Developer(s)</b>      RB Studios|<b>Разработчик</b>      RB Studios
+- Quests|- Задания
+- Weapons|- Оружие
+<b>Mode(s)</b>|<b>Режим</b>
+<b>Bugs Reported</b>|<b>Найдено багов</b>
+<b>Publisher(s)</b>        Fantasyland Games|<b>Издатель</b>            Fantasyland Games
+- How to Trade|- Как торговать
+- Joining a Guild|- Вступление в гильдию
+The Warrior|Warrior (воин)
+Special|Special
+Class Descriptions|Описание классов
+<i>The Bard</i>|<i>Bard (бард)</i>
+The Wizard is a class that should <b>never</b> be chosen due to their weak base damage output and the lack of a special ability. Since magic was never implemented in this game, it is questionable why this class was even included in the first place.|Wizard - класс, который <b>никогда</b> не стоит выбирать: базовый урон слабый, особой способности нет. Магию в игру так и не добавили, поэтому непонятно, зачем этот класс вообще нужен.
+<i>The Wizard</i>|<i>Wizard (волшебник)</i>
+Sing|Sing (пение)
+Gameplay: Classes|Геймплей: классы
+Similar to the Wizard, The Bard is also a class that should <b>never</b> be chosen due to their weak base damage output. The Bard’s special ability, <b>Sing</b>, has no gameplay effect other than playing a song at random intervals. It is unclear whether this is intentional.|Как и Wizard, Bard - класс, который <b>никогда</b> не стоит выбирать из-за слабого базового урона. Особая способность Bard, <b>Sing</b> (пение), ни на что не влияет: просто иногда играет песня. Неясно, задумано ли так.
+Damage|Урон
+<i>The Warrior</i>|<i>Warrior (воин)</i>
+The Rogue|Rogue (разбойник)
+<i>The Rogue</i>|<i>Rogue (разбойник)</i>
+Health|Здоровье
+There are four classes in <i>The Legends of New Hampshire</i> which can <b>only</b> be chosen during character creation at the start of the game. This choice has one of the biggest impacts on gameplay as it determines how much damage your character can do. However, damage seems to be the only thing that differs between classes, meaning that there is no gameplay benefit of choosing a class that does less damage (it is unclear whether this is intentional).|В <i>The Legends of New Hampshire</i> четыре класса, выбрать класс можно <b>только</b> при создании персонажа в начале игры. Этот выбор очень важен: он определяет, сколько урона наносит персонаж. Но, похоже, классы отличаются только уроном, так что выбирать класс послабее нет никакого смысла (неясно, задумано ли так).
+The Rogue functions as an assassin class, opting for burst damage instead of consistent damage dealing. This is shown through the Rogue’s special ability, <b>First Strike</b>, which automatically attacks for double damage if striking first.|Rogue - класс-убийца: он бьёт не постоянно, а рывками. Это видно по его особой способности <b>First Strike</b> (первый удар): если он бьёт первым, урон автоматически удваивается.
+Recommended for most players, The Warrior has the highest base damage of all classes, opting for a play style that focuses on dealing damage consistently. The Warrior has no special ability, but makes up for this with overall durability and versatility.|Подходит большинству игроков. У Warrior самый высокий базовый урон из всех классов, он бьёт сильно и стабильно. Особой способности нет, зато он живучий и универсальный.
+First Strike|First Strike (первый удар)
+The Bard|Bard (бард)
+The Wizard|Wizard (волшебник)
+Final Damage Range|Итоговый урон
+Currently, the Rogue is the only class with a special ability (First Strike) that modifies combat damage. Every other class soley relies on their equipped\nweapon and base class stats for damage.|Сейчас Rogue - единственный класс, чья особая способность (First Strike) влияет на урон в бою. У всех остальных урон зависит только от оружия\nи базовых показателей класса.
+Combat Damage|Урон в бою
+Effect Damage|Урон эффекта
+Promotional image of a combat encounter in the Dark Forest of Rockingham|Рекламная картинка: бой в Dark Forest of Rockingham
+Damage log of a combat encounter in the Swamplands.|Журнал урона: бой в Swamplands.
+A character's class and equipped weapon determines their maximum and minimum damage values. When a character attacks, a random damage value from this range is dealt.|Класс и оружие персонажа определяют его минимальный и максимальный урон. При атаке наносится случайный урон из этого диапазона.
+Gameplay: Combat|Геймплей: бой
+Base Weapon Damage|Базовый урон оружия
+<i>The Legends of New Hampshire</i> utilizes a turn based combat system based around these six rules:\n    1. There can only be two combatants per combat encounter.\n    2. Player characters initiating combat always attack first.\n    3. Non player enemy characters never attack first. \n    4. Combat ends only when one of the two combatants dies.\n    5. The only time players cannot heal or equip new weapons\n        is during combat.\n    6. Entering a new location forces a non-player enemy\n        combat encounter.|Бой в <i>The Legends of New Hampshire</i> пошаговый и подчиняется шести правилам:\n    1. В бою участвуют только двое.\n    2. Игрок, начавший бой, всегда бьёт первым.\n    3. Враги, которые не игроки, никогда не бьют первыми.\n    4. Бой кончается, только когда один из двоих умирает.\n    5. Лечиться и менять оружие нельзя\n        только во время боя.\n    6. При входе в новую локацию обязательно\n        начинается бой с врагом (не игроком).
+The game's damage log displays each instance of damage taken from all characters starting from when servers first open. When an enemy character is damaged, they are added to the damage log with a unique ID next to their name.|Журнал урона показывает весь урон, полученный всеми персонажами с момента открытия серверов. Когда урон получает враг, рядом с его именем в журнале стоит уникальный номер (ID).
+Class Damage|Урон класса
+For example, the wizard to the right will deal anywhere from 7 to 10 points of damage due to their class and equipped weapon, an electrified mace.|Например, Wizard справа наносит от 7 до 10 единиц урона благодаря своему классу и оружию, Electrified Mace.
+Damage Log|Журнал урона
+These are players who did not follow step 1|Эти игроки не выполнили шаг 1
+How to Not Die|Как не умереть
+Respawn in progress|Идёт возрождение
+<b>Step 1:</b> Do not get killed.|<b>Шаг 1:</b> Не дай себя убить.
+Guides: Dying|Руководства: смерть
+Dying is generally considered to not be great.                   The same holds true in <i>The Legends of New Hampshire</i>, as dying leaves your currently equipped weapons vulnerable to being looted until you respawn the next day when the servers open at 6 A.M.|Считается, что умирать - это не очень.                   То же верно и для <i>The Legends of New Hampshire</i>: если умереть, твоё оружие могут забрать, пока ты не возродишься на следующий день, когда в 6 утра откроются серверы.
+[<i>citation needed</i>]|[<i>нужен источник</i>]
+Spawn Location|Где появляется
+Total Damage|Общий урон
+Enemy Descriptions|Описание врагов
+Slime Father|Slime Father (отец слизней)
+These skeletal remains of the warriors who were slain in the dark forest somehow retained their base stats! Attacks with the special  <b><i>Cursed Sword</b></i>.|Останки воинов, павших в тёмном лесу, как-то сохранили свои базовые показатели! Атакует особым  <b><i>Cursed Sword</b></i> (проклятый меч).
+Corrupted|Corrupted (порченый)
+World: Enemies|Мир: враги
+The unlucky victims of the Swamplands who have been taken over by slime. Regenerates slowly after combat. Attacks with their hands with a  <i><b>Slime Swipe</i></b>.|Несчастные жертвы Swamplands, которыми завладела слизь. После боя медленно восстанавливают здоровье. Бьют руками: <i><b>Slime Swipe</i></b>.
+Be on the lookout for other players when outside the city. Players with hostile intent can take any form. You will never know which other player is an enemy!|За городом остерегайся других игроков. Враждебный игрок может выглядеть как угодно. Никогда не знаешь, кто из них враг!
+When a character is damaged, the damage log is updated with the weapon used to damage the character. If the character is another player, their player name is used as the character damaged. Otherwise, the enemy (along with the enemy's unique ID) is used.|Когда персонаж получает урон, в журнал записывается оружие, которым его нанесли. Если пострадал игрок, указывается имя игрока. Если нет, указывается враг и его уникальный номер (ID).
+No one said that being an adventurer in New Hampshire was going to be easy! Entering any location outside of New Shire City triggers a non-player enemy combat encounter, making it important to familiarize yourself with the enemies of each location.|Никто не говорил, что искать приключения в New Hampshire легко! При входе в любую локацию, кроме New Shire City, начинается бой с врагом, поэтому важно знать врагов каждой локации.
+Large blobs of parasitic toxic sludge that multiply quickly and regenerate to full health after killing players. Be sure to avoid their  <i><b>Slime Spit</i></b>!|Большие комки ядовитой слизи-паразита: быстро размножаются и полностью восстанавливают здоровье, убив игрока. Берегись их <i><b>Slime Spit</i></b>!
+Sometimes, folks get lost after taking long walks away from the big city. Will never attack first. Uses a <b><i>Rusted Pitchfork</b></i> as a weapon.|Иногда люди уходят гулять далеко от города и теряются. Никогда не нападает первым. Дерётся вилами: <b><i>Rusted Pitchfork</b></i>.
+Lost Peasant|Lost Peasant (заблудший крестьянин)
+Skeletal Warrior|Skeletal Warrior (скелет-воин)
+Other Players|Другие игроки
+Very little is known about these dangerous entities. Some theorize them to be the physical manifestations of death itself. Attacks with the powerful  <b><i>Cursed Scythe</b></i>.|Об этих опасных существах известно очень мало. Говорят, это воплощение самой смерти. Атакует мощной  <b><i>Cursed Scythe</b></i> (проклятая коса).
+Slimehead|Slimehead (слизнеголовый)
+Joining a Guild|Вступление в гильдию
+The <i>Wiki Editors</i> guild banner|Знамя гильдии <i>Wiki Editors</i>
+List of Guilds|Список гильдий
+Guilds typically have requirements for new members before they can join. These requirements depend on the nature of the guild, but some examples include requiring members to be a certain class or paying a monthly fee.|Обычно у гильдий есть требования к новичкам. Они зависят от самой гильдии: например, нужен определённый класс или ежемесячный взнос.
+Guides: Guilds|Руководства: гильдии
+Although not officially a part of the game, guilds are a common way to find a community, complete quests as a team, and get a good deal on weapons. Here, you can find some of the most popular guilds in the game to join or trade from.|Официально гильдий в игре нет, но это частый способ найти компанию, выполнять задания командой и выгодно купить оружие. Здесь собраны самые популярные гильдии, куда можно вступить или где можно торговать.
+The Map of New Hampshire|Карта New Hampshire
+World: Locations|Мир: локации
+<i>The Legends of New Hampshire</i> takes place in the fictional province of New Hampshire, an epic fantasy realm with four main areas to explore. Players spawn in the heart of <i>New Shire City</i>, with the rotten  <i>Manford Swamplands</i> to the north and the vast  <i>Manchester Grasslands</i> to the south. From the grasslands, players can wander into the infamous  <i>Dark Forests of Rockingham</i>. Be warned! Entering a location outside of the city triggers an non-player enemy combat encounter.|Действие <i>The Legends of New Hampshire</i> происходит в вымышленной провинции New Hampshire, эпичном фэнтезийном краю с четырьмя главными областями. Игроки появляются в центре <i>New Shire City</i>. На севере - гнилые болота <i>Manford Swamplands</i>, на юге - бескрайние луга <i>Manchester Grasslands</i>. С лугов можно забрести в печально известный лес <i>Dark Forests of Rockingham</i>. Осторожно! При входе в локацию за городом начинается бой с врагом.
+Manford Swamplands|Manford Swamplands (болота)
+<i>Dark Forest of Rockingham </i>|<i>Dark Forest of Rockingham (лес)</i>
+Manchester Grasslands|Manchester Grasslands (луга)
+The Manchester Grasslands are confusingly not named for their grass, but for the man Chester Grass, one of the two most renowned explorers in New Hampshire. Although relatively safe, this area tends to be avoided as it leads to the mysterious dark forest.|Как ни странно, Manchester Grasslands названы не в честь травы (grass), а в честь человека (man) по имени Chester Grass, одного из двух самых известных исследователей New Hampshire. Тут довольно безопасно, но место обходят стороной: оно ведёт к таинственному тёмному лесу.
+The most dangerous location in all of the shire, the mysterious Dark Forest of Rockingham is always shrouded in darkness. Only the most brave of adventurers dare traverse these woods to seek the area's slightly increased weapon drop rate.|Самое опасное место во всём крае: таинственный Dark Forest of Rockingham всегда окутан тьмой. Лишь самые храбрые решаются войти в эти леса ради чуть большего шанса найти оружие.
+The bustling New Shire City is always full of people and commerce. As the only city in New Hampshire, peace is strictly enforced, meaning that this is the only location where players cannot attack other players.|В шумном New Shire City всегда полно людей и торговли. Это единственный город в New Hampshire, и за порядком тут следят строго: только здесь игроки не могут нападать друг на друга.
+Filled with noxious fumes, the Manford Swamplands has been decimated with magical sludge since it was first explored. Years of illegal dumping from an unscrupulous shopkeeper can be blamed for the current dismal state of the region.|Болота Manford Swamplands полны ядовитых испарений, магическая жижа губит их с тех самых пор, как их открыли. В нынешнем плачевном состоянии края виноват бессовестный торговец, который годами незаконно сливал сюда отходы.
+Does nothing.|Ничего не делает.
+- Translation:  <i>kill two Corrupted in the Dark Forest\n</i>|- Перевод:  <i>убей двух Corrupted в Dark Forest\n</i>
+Daily Quests|Ежедневные задания
+- Translation:  <i>kill five Skeletal Warriors in the Dark Forest\n</i>|- Перевод:  <i>убей пять Skeletal Warrior в Dark Forest\n</i>
+World: Quests|Мир: задания
+Shopkeeper|Торговец
++10 Health|+10 здоровья
+In New Shire City, players can accept a daily quest from the shopkeeper inside the city square. Interestingly, this shopkeeper doesn’t speak English, but instead speaks the fictional fantasy language of <i>Hamp</i>.|В New Shire City можно взять ежедневное задание у торговца на городской площади. Интересно, что торговец не знает английского и говорит на вымышленном языке <i>Hamp</i>.
+- Translation:  <i>kill six Slimeheads in the Swamplands</i>|- Перевод:  <i>убей шесть Slimehead в Swamplands</i>
+Everyday, the shopkeeper will ask you one of four things:|Каждый день торговец просит об одном из четырёх:
+- Translation:  <i>kill three Slime Fathers in the Swamplands</i>|- Перевод:  <i>убей трёх Slime Father в Swamplands</i>
+If you accept and complete the shopkeeper’s quest, he will give you 10 gold. You can use this gold to purchase <b><i>VitJuice</i></b> for 8 gold which restores health or <b><i>ManaJuice</i></b> for 5 gold which does nothing since there is no such thing as magic or mana in this game.|Если взять и выполнить задание, торговец даст 10 золотых. На них можно купить <b><i>VitJuice</i></b> за 8 золотых, он восстанавливает здоровье, или <b><i>ManaJuice</i></b> за 5 золотых, он не делает ничего, потому что ни магии, ни маны в игре нет.
+- Most players trade in-game around the city square.\n- Some guilds offer safe trading experiences. View our list of guilds \n- Look up players to trade with through their profile at|- Большинство торгует прямо в игре, у городской площади.\n- Некоторые гильдии торгуют безопасно. Список гильдий\n- Игроков для торговли можно найти по профилю на
+Payment service commonly used by traders for weapon purchases.|Платёжный сервис, которым обычно пользуются при покупке оружия.
+- Most traders link their payup account in their player profile.|- Большинство торговцев указывают свой аккаунт payup в профиле.
+How to Trade|Как торговать
+Trading for a rare axe|Обмен на редкий топор
+<b>Step 1:</b> Find someone to trade with.|<b>Шаг 1:</b> Найди, с кем торговать.
+Guides: Trading|Руководства: торговля
+- If you are selling, send the buyer a link to your payup account.|- Если продаёшь, пришли покупателю ссылку на свой аккаунт payup.
+In <i>The Legends of New Hampshire</i>, players are given the in-game option to transfer weapons to other accounts. This is how players trade, which is the most common way to obtain weapons of rarer qualities (other than killing other players).|В <i>The Legends of New Hampshire</i> оружие можно передавать на другие аккаунты. Так игроки и торгуют: это самый частый способ получить редкое оружие (кроме убийства других игроков).
+- If you are trading with a guild, you will typically go first.|- Если торгуешь с гильдией, обычно первым отдаёшь ты.
+<b>Step 3:</b> Follow through with the trade.|<b>Шаг 3:</b> Заверши сделку.
+<b>Step 2:</b> Determine who will go first with the trade.|<b>Шаг 2:</b> Решите, кто отдаёт первым.
+- If you are buying, send your payment to the seller's payup account.|- Если покупаешь, отправь деньги на аккаунт payup продавца.
+Qualities and Effects|Качество и эффекты
++2 Damage|+2 урона
++1 Damage|+1 урона
++4 Damage|+4 урона
+-2 Damage|-2 урона
+Equipable weapons|Доступное оружие
+Weapon Statistics|Характеристики оружия
+Some weapons have special effects and/or qualities that modify its appearance. While <b>weapon effects</b> alter weapon damage, <b>weapon qualities</b> are purely cosmetic and provide no gameplay benefit other than increasing a weapon’s trade value.|У некоторого оружия есть особые эффекты и качество, от которых зависит его вид. <b>Эффекты</b> меняют урон, а <b>качество</b> влияет только на внешность и пользы в игре не даёт, лишь повышает цену при торговле.
+Gameplay: Weapons|Геймплей: оружие
+Weapons are equippable items that modify the base damage dealt to enemies or other players and are obtained through either random drops or trading. Since the random drop process happens quite rarely, most players trade to obtain better weapons.|Оружие можно взять в руки, и оно меняет базовый урон по врагам и другим игрокам. Оно либо случайно выпадает, либо достаётся в обмен. Выпадает оно редко, поэтому за хорошим оружием обычно идут торговать.
+Weapon Qualities|Качество оружия
+Weapon Effects|Эффекты оружия
+Vehicle Catalog|Каталог машин
+About Us|О нас
+Slow but sturdy.|Медленно, но прочно.
+Investor Relations|Инвесторам
+Our cars may be slow, but they're reliable. This is because we always use the highest quality raw materials in each part of our cars to ensure they last a lifetime.|Наши машины медленные, зато надёжные. Для каждой детали мы берём сырьё только высшего качества, чтобы машина прослужила всю жизнь.
+Click here to view our production costs.|Посмотреть затраты на производство.
+Transparency|Открытость
+Who We Are|Кто мы
+Reliability|Надёжность
+Learn about who we are.|Узнайте, кто мы такие.
+We are a humble motor vehicle company based out of the Polish exclave of Greenpoint. Our journey began in 1989 when we first produced our now famous Powolny series of consumer automobiles. Since then, we have established a reputation for the reliability of our products and the transparency of our company.|Мы скромный автозавод из польского эксклава Гринпойнт. Наш путь начался в 1989 году, когда мы выпустили первые автомобили ныне знаменитой серии Powolny. С тех пор мы известны надёжностью машин и открытостью компании.
+Since our founding, we have been publishing the material costs of each part of our cars so you'll know you're getting a fair deal.|С самого основания мы публикуем стоимость материалов для каждой детали, чтобы вы знали: цена честная.
+Click here to view the materials we use.|Посмотреть, какие материалы мы используем.
+Click here to view prices for all models.|Посмотреть цены на все модели.
+S1 Model Sedans|Седаны S1
+For more information, head to your local dealership!|Подробности в ближайшем автосалоне!
+Our sleek, seductive S1 model sedans satisfy even the staunchest sedan skeptics with its superior safety and soft yet supportive seats.|Стильные, соблазнительные седаны S1 смягчат сердца самых стойких скептиков: супербезопасность и мягкие, но упругие сиденья.
+T1 Model Trucks|Грузовики T1
+Browse all the vehicles we have to offer.|Посмотрите все наши машины.
+C1 Model Convertibles|Кабриолеты C1
+Let our T1 model trucks do the heavy lifting for you. These vehicles can carry anything you can possibly imagine, as long as you can only imagine things that are under 250 kilograms.|Пусть всю тяжёлую работу делают грузовики T1. Они увезут всё, что вы можете себе представить, если вы можете представить только то, что легче 250 килограммов.
+Enjoy the fresh city smog passing through your lungs with our luxurious C1 model convertibles. With a maximum speed of up to 45 km/h, this is our fastest model available.|Вдохните полной грудью свежий городской смог в роскошном кабриолете C1. Максимальная скорость до 45 км/ч: это наша самая быстрая модель.
+Expense Statement|Отчёт о расходах
+- Powolny Automobile Company|- Powolny Automobile Company
+To our valued investors|Уважаемым инвесторам
+Q2 1998|2-й квартал 1998
+Information for our shareholders.|Информация для акционеров.
+Income Statement|Отчёт о доходах
+FORM GRN-ICF|ФОРМА GRN-ICF
+FORM GRN-EXF|ФОРМА GRN-EXF
+Unfortunately, you have found us in dire times yet again, as we have underestimated our material expenses for another quarter. We are reevaluating next quarter's financial projections and we apologize for these unexpected circumstances. You can view our most recent financial statements below.|К сожалению, у нас снова тяжёлые времена: уже второй квартал подряд мы недооценили расходы на материалы. Мы пересматриваем прогноз на следующий квартал и просим прощения за непредвиденные обстоятельства. Последние финансовые отчёты смотрите ниже.
+​Password...|Пароль...
+Account Name...|Имя аккаунта...
+Send Payment|Отправить
+View Transaction History|История платежей
+Request Payment|Запросить
+as a yargoslavian what happened in 1993 was our fault NOT zoran's.|как яргославец скажу: в том, что случилось в 1993-м, виноваты мы, а НЕ зоран.
+Enter your positive review of Zoran here!|Напиши здесь свой хороший отзыв о Зоране!
+RATING|ОЦЕНКА
+best dictator ever LMAO|лучший диктатор в мире ЛОЛ
+If you still think Zoran was responsible for what happened in 1993  you need to read "If I Did It" by Zoran himself. shows that it was not his fault|Если всё ещё думаешь, что в событиях 1993-го виноват Зоран, прочитай «Если бы это сделал я», написал сам Зоран. там видно, что он не виноват
+When I recieved my conscription letter I cried tears of joy. My entire life I waited for this chance to support Zoran's eternal regime and finally the time has come.|Когда пришла повестка, я плакал от радости. Всю жизнь ждал случая поддержать вечный режим Зорана, и вот он настал.
+i don't even know why saying anything bad about Zoran is illegal - no one has anything bad to say anyways. he is human beings perfected|даже не знаю, зачем запрещать плохо говорить о Зоране: всё равно плохого о нём никто не скажет. он идеал человека
+i like him he reminds me of my uncle who is a good person and donates to charity a lot|он мне нравится напоминает моего дядю он хороший человек и много жертвует на благотворительность
+I want HIGHER taxes PLZ!!! Zoran DESERVES this and our SUPPORT! \nHe will use my money better then me|Хочу налоги ПОВЫШЕ, ПЖЛСТ!!! Зоран ЗАСЛУЖИЛ это и нашу ПОДДЕРЖКУ!\nОн потратит мои деньги лучше меня
+Zoran was NOT responsible for what happened in 1993 in yargoslavia!! He was only elected five years before that so he wouldnt even have time to plan it out|Зоран НЕ виноват в том, что случилось в 1993-м в яргославии!! Его избрали всего за пять лет до этого, он бы даже не успел всё спланировать
+Submit  Review|Отправить
+The fact that Zoran gets 100% of the vote every election tells you all you need to know about him. AND IT'S THAT WE ALL LOVE AND SUPPORT HIM!!!|Зоран на каждых выборах набирает 100% голосов, и это говорит о нём всё. А ИМЕННО: МЫ ВСЕ ЕГО ЛЮБИМ И ПОДДЕРЖИВАЕМ!!!
+Zoran can do no wrong. I mean he BANNED lung cancer. LUNG CANCER!! the world's most nefarious villain (not counting Yargoslavia)|Зоран всегда прав. Он же ЗАПРЕТИЛ рак лёгких. РАК ЛЁГКИХ!! самого гнусного злодея в мире (не считая Яргославии)
+I cant believe zoran elimininated crime AND lung cancer OVERRNIGHT!! We need more leaders like him|Не верится, что зоран покончил с преступностью И раком лёгких ЗА ОДНУ НОЧЬ!! Побольше бы таких лидеров
+I never go to bed hungry, for even when there is nothing in my stomach there is still the love and passion I have for Zoran and our wonderful nation!|Я никогда не ложусь спать голодным: даже когда в животе пусто, во мне есть любовь к Зорану и нашей чудесной стране!
+DO NOT FORGET ZORAN'S CRIMES!! DO NOT FORGET YARGOSLAVIA!!!\nDO NOT FORGET WHAT HE DID TO US!!!|НЕ ЗАБЫВАЙТЕ ПРЕСТУПЛЕНИЯ ЗОРАНА!! НЕ ЗАБЫВАЙТЕ ЯРГОСЛАВИЮ!!!\nНЕ ЗАБЫВАЙТЕ, ЧТО ОН С НАМИ СДЕЛАЛ!!!
+SUBMITTED:|ОТПРАВЛЕНО:
+I wish I could have more food to feed my family. Zoran please listen!|Хотел бы я, чтобы еды хватало прокормить семью. Зоран, пожалуйста, услышь!
+[SUSPECT FOUND]|[ПОДОЗРЕВАЕМЫЙ НАЙДЕН]
+I have never seen Zoran in real life before... does someone else rule over Calizorania in his shadows???|Я никогда не видел Зорана вживую... может, Кализоранией правит кто-то другой из-за его спины???
+Zoran isn't perfect, but who is?|Зоран не идеален, а кто идеален?
+7/11 was actually an outside job.\nZoran only claimed it wasn't to gain legitimacy. NEVER FORGET|На самом деле 11/7 устроили чужие.\nЗоран отрицал это только ради легитимности. НИКОГДА НЕ ЗАБУДЕМ
+Zoran has ruled over Los Zorangeles for exactly HALF my life and exactly NOTHING has improved. Overall he is okay.|Зоран правит Лос-Зоранхелесом ровно ПОЛОВИНУ моей жизни, и ровно НИЧЕГО не улучшилось. А в целом он ничего.
+No complaints. No compliments either.|Жалоб нет. Похвалы тоже.
+[UNDER INVESTIGATION]|[ИДЁТ РАССЛЕДОВАНИЕ]
+Those darn kids and their made up words!!!|Ох уж эти дети и их выдуманные слова!!!
+If anyone has a student that no one will miss please let me know where they live|Если у кого-то есть студент, которого никто не хватится, скажите, где он живёт
+Hello? can anyone see this|Эй? меня кто-нибудь видит
+Hello everyone! I made this page so that us teachers have a place to chat about whatever is on our minds.|Всем привет! Я сделал эту страницу, чтобы мы, преподаватели, могли болтать обо всём на свете.
+Can someone please write something. I literally spent months\nmaking this.|Напишите хоть что-нибудь, пожалуйста. Я делал это\nнесколько месяцев.
+It means being lazy. You can learn what a lot of these acronyms mean on|Это значит лениться. Что значат такие сокращения, можно узнать на
+These young kids keep using "LOL". Any adults here have any tarnation what this means??|Молодёжь всё время пишет «LOL». Взрослые, кто-нибудь знает, что это, чёрт побери, значит??

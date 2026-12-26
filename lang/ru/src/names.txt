@@ -1,0 +1,84 @@
+clue<b>.</b>jpg|улика<b>.</b>jpg
+clue|улика
+Clue|Улика
+id_card<b>.</b>jpg|карта_учителя<b>.</b>jpg
+id_card|карта_учителя
+Id Card|Карта учителя
+victim<b>.</b>jpg|жертва<b>.</b>jpg
+victim|жертва
+Victim|Жертва
+suspect_17432<b>.</b>jpg|фото_17432<b>.</b>jpg
+suspect_17432|фото_17432
+Suspect 17432|Подозреваемый 17432
+suspect_17433<b>.</b>jpg|фото_17433<b>.</b>jpg
+suspect_17433|фото_17433
+Suspect 17433|Подозреваемый 17433
+suspect_17434<b>.</b>jpg|фото_17434<b>.</b>jpg
+suspect_17434|фото_17434
+Suspect 17434|Подозреваемый 17434
+suspect_17435<b>.</b>jpg|фото_17435<b>.</b>jpg
+suspect_17435|фото_17435
+Suspect 17435|Подозреваемый 17435
+security_footage<b>.</b>jpg|запись_с_камеры<b>.</b>jpg
+security_footage|запись_с_камеры
+Security Footage|Запись с камеры
+brochure_1<b>.</b>jpg|брошюра_1<b>.</b>jpg
+brochure_1|брошюра_1
+Brochure 1|Брошюра 1
+brochure_2<b>.</b>jpg|брошюра_2<b>.</b>jpg
+brochure_2|брошюра_2
+Brochure 2|Брошюра 2
+brochure_3<b>.</b>jpg|брошюра_3<b>.</b>jpg
+brochure_3|брошюра_3
+Brochure 3|Брошюра 3
+brochure_4<b>.</b>jpg|брошюра_4<b>.</b>jpg
+brochure_4|брошюра_4
+Brochure 4|Брошюра 4
+suspect_diary<b>.</b>jpg|дневник<b>.</b>jpg
+suspect_diary|дневник
+Suspect Diary|Дневник
+photo_front<b>.</b>jpg|фото_лицо<b>.</b>jpg
+photo_front|фото_лицо
+Photo Front|Фото лицо
+photo_back<b>.</b>jpg|фото_оборот<b>.</b>jpg
+photo_back|фото_оборот
+Photo Back|Фото оборот
+testimony<b>.</b>mp3|показания<b>.</b>mp3
+testimony|показания
+Testimony|Показания
+business_card<b>.</b>jpg|визитка<b>.</b>jpg
+business_card|визитка
+Business Card|Визитка
+horrible_crime<b>.</b>jpg|жуткое_дело<b>.</b>jpg
+horrible_crime|жуткое_дело
+Horrible Crime|Жуткое дело
+post_it<b>.</b>jpg|стикер<b>.</b>jpg
+post_it|стикер
+Post It|Стикер
+screenshot<b>.</b>jpg|скриншот<b>.</b>jpg
+screenshot|скриншот
+Screenshot|Скриншот
+stolen_weapon<b>.</b>jpg|оружие<b>.</b>jpg
+stolen_weapon|оружие
+Stolen Weapon|Оружие
+texts_page_1<b>.</b>jpg|переписка_1<b>.</b>jpg
+texts_page_1|переписка_1
+Texts Page 1|Переписка 1
+texts_page_2<b>.</b>jpg|переписка_2<b>.</b>jpg
+texts_page_2|переписка_2
+Texts Page 2|Переписка 2
+texts_page_3<b>.</b>jpg|переписка_3<b>.</b>jpg
+texts_page_3|переписка_3
+Texts Page 3|Переписка 3
+texts_page_4<b>.</b>jpg|переписка_4<b>.</b>jpg
+texts_page_4|переписка_4
+Texts Page 4|Переписка 4
+news_report<b>.</b>jpg|газета<b>.</b>jpg
+news_report|газета
+News Report|Газета
+resume<b>.</b>jpg|резюме<b>.</b>jpg
+resume|резюме
+Resume|Резюме
+cv<b>.</b>jpg|анкета<b>.</b>jpg
+cv|анкета
+Cv|Анкета

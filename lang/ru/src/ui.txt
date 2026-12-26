@@ -1,0 +1,141 @@
+Minor Crimes Division|Мелкие преступления
+Custom Crimes Division|Особые преступления
+View Hotkeys|Горячие клавиши
+No|Нет
+Yes|Да
+Next|Далее
+Skip|Пропустить
+Thanks!|Спасибо!
+General|Общие
+Operating System|Операционная система
+New chapters will be available after you solve more cases!|Новые главы\nжди после\nновых дел!
+Backgrounds|Обои
+Switch\nWindows|Сменить\nокно
+Enter table name...|Имя таблицы...
+Close\nWindow|Закрыть\nокно
+Sound Effect Volume|Эффекты
+Reset Progress|Сбросить прогресс
+Redo|Повторить
+Undo|Отменить
+Indent\nSelection|Добавить\nотступ
+Unindent\nSelection|Убрать\nотступ
+Text Selection|Выделенный текст
+web browser|браузер
+exit|выход
+search|поиск
+manual|учебник
+arrest|арест
+notepad|блокнот
+music player|музыка
+clues|улики
+custom cases|особые дела
+messages|почта
+settings|настройки
+Copy Text|Копировать
+Cut Text|Вырезать
+Paste Text|Вставить
+bad|плоха
+good|хороша
+Strong|Сильно
+Medium|Средне
+Light|Слабо
+None|Нет
+There's no queries in your history! Why don't you submit some queries to see them here?|История пуста! Отправь пару запросов, и они появятся здесь.
+Windowed Mode|В окне
+Fullscreen|Весь экран
+Save Table|Сохранить
+Search Tables|Поиск по таблицам
+Search Tables & Notepad|Поиск и блокнот
+From the moleman department!|Из отдела людей-кротов!
+ENTER FULL NAME HERE...|ИМЯ И ФАМИЛИЯ (ENG)...
+Submit Query|Отправить\nзапрос
+Submit|Выполнить
+View History|История
+Apply|Применить
+Scan Line Intensity|Строки развёртки
+Disable Assistant|Без помощника
+Enable CRT Filter|Включить
+CRT Filter|ЭЛТ-фильтр
+Chromatic Aberration|Цветовые искажения
+Log Off|В меню
+Shut Down|Выход
+Enter query...|Введи запрос...
+Master Volume|Общая
+HOLY MOLEY!\nYou unlocked\nall chapters!!!|СВЯТОЙ КРОТ!\nОткрыты\nвсе главы!!!
+Display|Экран
+Audio|Звук
+If you need any help,\njust click on my face!|Нужна помощь?\nЩёлкни по мне!
+Settings|Настройки
+Chapter Select|Выбор главы
+Cover|Обложка
+Reload Level|Перезапустить дело
+Clue Explorer|Проводник улик
+Hotkeys|Горячие клавиши
+Royalty Free Music Player|Бесплатная музыка
+Submit Arrest|Оформить арест
+Instruction Manual|Учебник
+Notepad|Блокнот
+Incoming Messages|Входящие сообщения
+Custom Cases|Особые дела
+Query History|История запросов
+Transcript|Текст
+Exit|Выход
+You just provided someone a\nlifetime of food and shelter!|Теперь у кого-то есть еда\nи крыша на всю жизнь!
+Thank You!|Спасибо!
+Cancel|Отмена
+What would you like to do?\nYour progress is saved automatically.|Что хочешь сделать?\nПрогресс сохраняется сам.
+You don't have any cases! You can head to the Steam Workshop to assign yourself new cases.|У тебя нет дел! Новые дела можно взять в Мастерской Steam.
+Search Database|Поиск по базе данных
+Delete From History|Удалить
+Restore Query|Вернуть
+You haven't\nvisited any\nwebsites yet!|Ты ещё не\nзаходил ни на\nодин сайт!
+Destroying everything...|Уничтожаем всё...
+Are you sure this is who you want to arrest?\nThis will end the current case.|Точно арестовать этого человека?\nТекущее дело будет закрыто.
+You have one new voice message.|Новое голосовое сообщение.
+Remembering where we put the suspect...|Вспоминаем, куда его дели...
+Reported By:|Заявитель:
+Update Case|Обновить
+enter website...|адрес сайта...
+Web Browser|Браузер
+Resetting Progress|Сброс прогресса
+Confirm Arrest|Подтверди арест
+New Message...|Новое сообщение...
+Error|Ошибка
+Estimated time left:|Осталось:
+Arrest|Арестовать
+Open|Открыть
+Close|Закрыть
+Uploading to Steam Workshop|Загрузка в Steam
+Arresting Suspect...|Арест подозреваемого...
+Difficulty:|Уровень:
+Concepts:|Темы:
+[LIVE] EVIL CRIMINAL CAPTURED|[ЭФИР] ЗЛОДЕЙ ПОЙМАН
+Upload Case|Загрузить
+Load Case|Открыть дело
+Audio Player|Аудиоплеер
+Important Message|Важное сообщение
+My memories no\nlonger contain\nyour past.|В моей памяти\nбольше нет\nтвоего прошлого.
+Want me to forget\nyour internet history? Just click on my face!|Хочешь, я забуду\nтвою историю браузера? Щёлкни меня по лицу!
+There was nothing to forget.|Забывать было нечего.
+start browsing here!|начни отсюда!
+Chapter 1|Глава 1
+Page 1|Стр. 1
+Chapter 2|Глава 2
+Page 2|Стр. 2
+Chapter 3|Глава 3
+Page 3|Стр. 3
+Chapter 4|Глава 4
+Page 4|Стр. 4
+Chapter 5|Глава 5
+Page 5|Стр. 5
+Chapter 6|Глава 6
+Page 6|Стр. 6
+Chapter 7|Глава 7
+Page 7|Стр. 7
+Chapter 8|Глава 8
+Page 8|Стр. 8
+Tab 1|№ 1
+Tab 2|№ 2
+Tab 3|№ 3
+Tab 4|№ 4
+Tab 5|№ 5

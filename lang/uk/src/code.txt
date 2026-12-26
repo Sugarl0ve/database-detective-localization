@@ -1,0 +1,245 @@
+Yes|Так
+No|Ні
+No...|Ні...
+Okay|Добре
+Cancel|Скасувати
+Skip|Пропустити
+Next|Далі
+Thanks|Дякую
+Error|Помилка
+Warning|Увага
+Success|Успіх
+Open|Відкрити
+Transcript|Текст
+ Transcript|: текст
+Query History|Історія запитів
+Hotkeys|Гарячі клавіші
+Internet History|Історія браузера
+Today's Paper|Свіжа газета
+Welcome recruit!|Привіт, новобранцю!
+Catching a litterbug|Ловимо гада, що смітить
+TOP SECRET MESSAGE|СЕКРЕТНЕ ПОВІДОМЛЕННЯ
+a landlord needs us!|ми потрібні орендодавцю!
+WAR CRIMINAL ON THE LOOSE|ВОЄННИЙ ЗЛОЧИНЕЦЬ!
+Our country needs you|Ти потрібен країні
+A MURDER!!!|УБИВСТВО!!!
+trouble in LZU|проблеми в LZU
+a last case if you want|остання справа, якщо хочеш
+Here's the plan|План такий
+Thank you.|Дякую.
+HORRIBLE JOB|ЖАХЛИВА РОБОТА
+Welcome again!|З поверненням!
+This is not a joke|Це не жарт
+WHAT ARE YOU DOING|ТИ ЩО ТВОРИШ
+Leaving early|Ідеш раніше
+Very funny|Дуже смішно
+Goodbye|Прощавай
+Goodbye Again|Знову прощавай
+Good game|Гарна гра
+Bad game|Погана гра
+Publish the truth|Опублікуй правду
+WE NEED TO TALK|ТРЕБА ПОГОВОРИТИ
+Fail|Провал
+I need their REAL name|Мені потрібне СПРАВЖНЄ ім’я
+Case #1 (Vandalism)|Справа №1 (Вандалізм)
+Case #2 (Littering)|Справа №2 (Сміття)
+Case #3 (Petty Theft)|Справа №3 (Дрібна крадіжка)
+Case #4 (Trespassing)|Справа №4 (Вторгнення)
+Case #5 (War Crimes)|Справа №5 (Воєнний злочинець)
+Case #6 (Libel)|Справа №6 (Наклеп)
+Case #7 (Virtual Murder)|Справа №7 (Убивство в грі)
+Case #8 (Public Disturbance)|Справа №8 (Дебош)
+Case #9 (Financial Fraud)|Справа №9 (Афера)
+Case #10 (Final Case)|Справа №10 (Остання)
+Are you sure you want to skip the tour? This is the only time I'll show you around!|Точно пропустити екскурсію? Удруге я її проводити не буду!
+Here's a quick tip!\nIf you want to save your tables for later, make sure to hit the <b>Save Table</b> checkbox in the <i>Search Tables</i> window!|Невелика порада!\nЯкщо хочеш зберегти таблицю на потім, постав галочку <b>Зберегти</b> у вікні <i>Пошук по таблицях</i>!
+Hello detective!|Привіт, детективе!
+I haven't seen you around before!\nI'm an intern from the moleman department, here to help out!|Раніше я тебе тут не бачив!\nЯ стажер із відділу людей-кротів, прийшов допомагати!
+Want me to show you around?|Хочеш, усе тобі покажу?
+Awesome! You should start by checking your messages if you haven't already. It's always a good idea to listen to authority figures!|Супер! Для початку перевір повідомлення, якщо ще не перевіряв. Слухати начальство завжди корисно!
+Once you got the debrief, you should go through the pieces of evidence we've collected for you.|Коли отримаєш вступне завдання, вивчи докази, які ми для тебе зібрали.
+Most of the time, you should also be provided some data related to your case. Think of this data as another important piece of evidence!|Зазвичай до справи додаються ще й дані. Вважай їх таким самим важливим доказом!
+There's usually a lot of data to go through. Use this application to write a <i>SQL query</i> to fetch the specific data you want! You probably won't need this for your current case though.|Даних зазвичай дуже багато. У цій програмі можна написати <i>SQL-запит</i> і дістати лише те, що потрібно! Щоправда, для поточної справи вона навряд чи знадобиться.
+Not sure what a <i>SQL query</i> is? No worries! Just read through this helpful textbook to learn more!|Не знаєш, що таке <i>SQL-запит</i>? Не біда! Прочитай цей корисний підручник!
+Once you're confident about who the perpetrator is, just fill out the arrest warrant using this icon to finish the case!|Коли будеш певен, хто злочинець, відкрий цей значок і заповни ордер на арешт, щоб закрити справу!
+That's all for now!\nIf you need any help, don't hesitate to ask!|Поки що все!\nЯкщо знадобиться допомога, не соромся питати!
+Hello again, detective!\nWelcome to the <i>Custom Crimes Division!</i>|І знову привіт, детективе!\nЛаскаво просимо до <i>Відділу особливих злочинів!</i>
+Here you'll be able to solve cases submitted by citizens across the city.|Тут можна розкривати справи, які надсилають мешканці з усього міста.
+Just click on this icon to get started!|Щоб почати, клацни на цей значок!
+Let me think...|Дай подумати...
+Hmm...|Хм...
+Are you sure you want to travel in time to this case? Don't worry, your tables for this case will be saved!|Точно перенестися в часі до цієї справи? Не хвилюйся, твої таблиці до неї збережуться!
+My personal problems.|Мої особисті проблеми.
+Writing SQL queries.|Із SQL-запитами.
+Figuring out the case.|З розслідуванням.
+Time travel.|Подорож у часі.
+Nothing.|Нічого.
+Nevermind.|Забудь.
+Hey there detective!\nWhat do you need help with?|Привіт, детективе!\nЧим тобі допомогти?
+Which case would like to go to?|До якої справи хочеш перенестися?
+Feeling a lack of purpose.|Не бачу сенсу.
+Are you not working hard enough? Lazy bums who don't work hard tend to feel this way!|Може, ти мало працюєш? Ледарі, які не напружуються, часто так почуваються!
+Heartbreak.|Розбите серце.
+Couldn't be me!|Зі мною такого не буває!
+Health problems.|Проблеми зі здоров’ям.
+The most important part of your health is your mental health! Did you know the best way to improve mental health is spending more time at work?|Найважливіше у здоров’ї - психіка! А знаєш, як її найкраще зміцнити? Проводити більше часу на роботі!
+Financial problems.|Проблеми з грошима.
+You should work harder! That way, you'll get more experience, which is more valuable than money!|Працюй старанніше! Так ти здобудеш більше досвіду, а він цінніший за гроші!
+I'm ugly.|Я негарний.
+You should spend more time at work so less people see your ugly face!|Проводь більше часу на роботі, тоді твоє обличчя побачить менше людей!
+I'm bad at video games.|Я погано граю в ігри.
+That's not a problem at all! You should spend more time here at work instead of playing games anyways!|Це взагалі не проблема! Усе одно краще сидіти на роботі, а не грати!
+What personal problems are you struggling with?|І що в тебе за особисті проблеми?
+That's the spirit! That wasn't the real icon you should click on though, it should be somewhere else on your desktop.|Оце завзяття! Тільки це був не справжній значок: справжній десь на твоєму робочому столі.
+Did you not hear me? That was just an example of what the icon looks like. The real icon should be somewhere else on your desktop.|Ти мене не чув? Це просто приклад, як виглядає значок. Справжній десь на твоєму робочому столі.
+If you need more help\njust let me know!|Якщо потрібна\nдопомога, клич!
+I brought you back in time\nso you can try again!|Я повернув тебе назад.\nСпробуй ще раз!
+Want to try again?|Спробуєш ще?
+I got nothin'!|У мене нічого немає!
+Have you read the new chapter available in the instructions manual? There's some useful information there!|Ти вже прочитав новий розділ у підручнику? Там є корисна інформація!
+Have you tried writing a query yourself first? If you want some examples, there are some in the instructions manual!|А сам уже пробував написати запит? Якщо потрібні приклади, вони є в підручнику!
+Have you tried looking at the evidence first?|А докази ти вже подивився?
+What do you need help with?|Чим тобі допомогти?
+ is not in our list of suspects being considered for the current case. Are you sure you wrote down the right person?| - такої людини немає в списку підозрюваних у цій справі. Ти точно правильно написав ім’я?
+ has already been arrested!| уже під арештом!
+You got the correct culprit!|Ти спіймав справжнього злочинця!
+Try Again|Спробуй ще раз
+That wasn't the correct culprit!|Це була не та людина!
+Temporary Leave|Тимчасова відпустка
+Enjoying time off|Насолоджуємось відпочинком
+Relaxing in the pool|Відпочиваємо в басейні
+Thinking about nothing|Ні про що не думаємо
+Please Hold|Зачекай
+Coming up with a plan|Вигадуємо план
+Remembering where we put the suspect|Згадуємо, куди його поділи
+Walking toward suspect|Йдемо до підозрюваного
+Apprehending suspect|Затримуємо підозрюваного
+Finding handcuffs|Шукаємо кайданки
+Speeding toward suspect location|Мчимо до підозрюваного
+Violently tackling suspect|Жорстко валимо підозрюваного
+Finishing our coffee|Допиваємо каву
+Scoping out the office kitchen|Оглядаємо офісну кухню
+Running toward traitor|Біжимо до зрадника
+Identifying suspect|Встановлюємо особу
+Locating suspect|Шукаємо підозрюваного
+Approaching suspect location|Наближаємося до підозрюваного
+{0} {1}s{2}|{0} {1}{2}
+second|с
+day|дн
+Less than 1 |Менше 1 
+Are you sure you would like to reload the current case?|Точно почати поточну справу заново?
+Reload Level|Почати справу заново
+Cases are randomized and suspect details might change.|Справи генеруються випадково, дані підозрюваного можуть змінитися.
+Are you sure you would like to delete your current save and restart your progress?|Точно видалити збереження й почати все заново?
+Reset Progress|Скинути прогрес
+Reloading current case|Починаємо справу заново
+Reloading Case|Справа заново
+Destroying everything|Знищуємо все
+Are you sure?|Точно?
+Like, really really sure?|Прямо точно-точно?
+You know you can't undo this right? I'll give you one more chance to back out.|Ти ж знаєш, що це не скасувати? Даю ще один шанс передумати.
+Two more chances to back out.|Ще два шанси передумати.
+Ok, fine. I wasn't honest with you previously but I <b>WILL</b> delete your save this time!|Гаразд. Раніше я тобі брехав, але цього разу я <b>ТОЧНО</b> видалю збереження!
+WAIT!|СТІЙ!
+Rename table|Перейменувати
+Restore query|Повернути запит
+Delete table|Видалити таблицю
+Delete tables|Видалити таблиці
+Refresh cases|Оновити справи
+Minimize all|Згорнути все
+Close window|Закрити вікно
+Your taskbar is full.\nPlease close some windows.|Панель завдань заповнена.\nЗакрий кілька вікон.
+Having more than {0} web browsers\nat once is against the law!|Тримати відкритими понад {0} браузерів\nзаконом заборонено!
+</b> cannot be used as a table name. Please choose another.|</b> не можна використовувати як ім’я таблиці. Вибери інше.
+Table name already used. Please choose another.|Така таблиця вже є. Вибери інше ім’я.
+Table names cannot start with a number.|Ім’я таблиці не може починатися з цифри.
+Search results cannot fit in your window. Please select less columns or shorten the length of column names.|Результат не вміщується у вікно. Вибери менше колонок або скороти їхні назви.
+Too many rows selected. Try to limit the amount of query results.|Вибрано забагато рядків. Спробуй обмежити результат запиту.
+Nothing was found in the database using your query.|За твоїм запитом у базі нічого не знайшлося.
+No Results Found|Нічого не знайдено
+There are too many tables. Please delete {0} {1}.|Забагато таблиць. Видали зайві: {0}.
+Illegal word detected! The word |Виявлено заборонене слово! Слово 
+ cannot be used in your query.| не можна використовувати в запиті.
+There are too many icons on your desktop. Please clean up your icons before adding more tables.|На робочому столі забагато значків. Прибери зайві, перш ніж додавати таблиці.
+Search results timed out. Try to limit results in the WHERE or FROM clause.|Запит виконувався занадто довго. Спробуй обмежити результат у WHERE або FROM.
+All queries must start with SELECT|Будь-який запит має починатися з SELECT
+You must specify something to SELECT.|Після SELECT треба щось указати.
+ORDER BY cannot appear in the SELECT statement <b>before</b> the |ORDER BY не може стояти в SELECT <b>перед</b> оператором 
+LIMIT cannot appear in the SELECT statement <b>before</b> the |LIMIT не може стояти в SELECT <b>перед</b> оператором 
+When using the special character '*' to select everything from a table, you must specify the table names using the FROM keyword.|Якщо вибираєш усе через '*', укажи ім’я таблиці за допомогою FROM.
+When using the special character '*' to select everything from a table, you must specify the table names using the FROM keyword directly after the SELECT statement.|Якщо вибираєш усе через '*', одразу після SELECT укажи ім’я таблиці за допомогою FROM.
+The special character: "*" cannot be given an alias.|Символу "*" не можна дати псевдонім.
+<b>{0}</b> cannot be placed right next to the special character '*'. |<b>{0}</b> не може стояти одразу поруч із символом '*'. 
+If you would like to add <b>{0}</b> as a seperate column, add a comma after '*'.|Якщо <b>{0}</b> - окрема колонка, постав кому після '*'.
+An alias must be given after the AS keyword.|Після AS треба вказати псевдонім.
+Column alias |Псевдонім колонки 
+Table alias |Псевдонім таблиці 
+ already exists. There cannot be two conflicting alias names.| вже існує. Двох однакових псевдонімів бути не може.
+'{0}' cannot be placed right next to a column name. |'{0}' не може стояти одразу після імені колонки. 
+'{0}' cannot be placed right next to a table name. |'{0}' не може стояти одразу після імені таблиці. 
+Column aliases cannot start with numbers or special characters.|Псевдоніми колонок не можуть починатися з цифр або спецсимволів.
+Table aliases cannot start with numbers or special characters.|Псевдоніми таблиць не можуть починатися з цифр або спецсимволів.
+All queries that are selecting columns must have the FROM statement directly after the SELECT statement containing the tables to select from.|Якщо вибираєш колонки, одразу після SELECT має йти FROM з ім’ям таблиці.
+The FROM statement cannot be empty.|Після FROM треба вказати таблицю.
+The WHERE statement cannot be empty.|Після WHERE треба вказати умову.
+There should not be a comma in the beginning of the WHERE statement|На початку WHERE не має бути коми
+The WHERE statement should not contain commas. If you want to combine multiple conditions, use the AND or OR operators instead.|У WHERE не має бути ком. Щоб об’єднати умови, використовуй AND або OR.
+Aggregate functions such as |Агрегатні функції на кшталт 
+ cannot appear in the WHERE statement. Aggregate functions should only appear in the SELECT and HAVING statements.| не можна використовувати у WHERE. Вони працюють лише в SELECT і HAVING.
+The GROUP keyword must be followed by the BY keyword|Після GROUP має йти BY
+The GROUP BY statement cannot be empty.|Після GROUP BY треба вказати колонку.
+HAVING statements require a GROUP BY statement beforehand.|Перед HAVING має йти GROUP BY.
+The HAVING statement cannot be empty.|Після HAVING треба вказати умову.
+The ORDER keyword must be followed by the BY keyword|Після ORDER має йти BY
+The ORDER BY statement cannot be empty.|Після ORDER BY треба вказати колонку.
+The LIMIT keyword must be followed by a number or an expression.|Після LIMIT має йти число або вираз.
+FULL OUTER JOINS are not supported in CopOS.|FULL OUTER JOIN у CopOS не підтримується.
+A table must be specified after the JOIN keyword.|Після JOIN треба вказати таблицю.
+A table name must be provided in the JOIN statement before the ON keyword.|У JOIN перед ON має стояти ім’я таблиці.
+A JOIN condition must be provided after the ON keyword.|Після ON треба вказати умову з’єднання.
+Empty parentheses are not allowed.|Порожні дужки використовувати не можна.
+All expressions that start with an opening parenthesis must be closed with a closing parenthesis.|Кожну відкриту дужку треба закрити.
+ cannot be selected. Table names cannot start with numbers or special characters.| не можна вибрати. Імена таблиць не можуть починатися з цифр або спецсимволів.
+The keyword: |Ключове слово 
+ cannot be placed directly after | не може стояти одразу після: 
+The binary operators: <b>{0}</b> and <b>{1}</b> cannot be used next to each other.|Оператори <b>{0}</b> і <b>{1}</b> не можуть стояти поруч.
+Cannot use the binary operator: <b>{0}</b> on <b>{1}</b>|Не можна застосувати оператор <b>{0}</b> до <b>{1}</b>
+The operator: {0} must be followed by a value.|Після оператора {0} має йти значення.
+The CASE keyword is not supported.|CASE не підтримується.
+The CAST keyword is not supported.|CAST не підтримується.
+Aggregate functions must be followed by parentheses.|Після агрегатної функції мають іти дужки.
+SQL functions must be followed by parentheses.|Після функції SQL мають іти дужки.
+Queries cannot end with a period (".") character.|Запит не може закінчуватися крапкою (".").
+Queries cannot end with a comma (",").|Запит не може закінчуватися комою (",").
+The list of columns in the query cannot end with a comma.|Список колонок не може закінчуватися комою.
+The SELECT statement cannot be empty.|Після SELECT треба щось указати.
+Expressions between the AND or OR operators cannot solely contain bare numbers, strings, or identifiers. For example, instead of this condition:\n<i>c1 = 1 AND 2 AND 3</i>\nwrite this instead:\n<i>c1 = 1 AND c1 = 2 AND c1 = 3</i>|Між AND і OR не можуть стояти просто числа, рядки чи імена. Наприклад, замість:\n<i>c1 = 1 AND 2 AND 3</i>\nнапиши:\n<i>c1 = 1 AND c1 = 2 AND c1 = 3</i>
+The WHERE statement must be placed directly after the FROM statement and before the GROUP BY and HAVING statements.|WHERE має стояти одразу після FROM і перед GROUP BY та HAVING.
+The WHERE statement cannot be placed before the FROM and JOIN statements.|WHERE не може стояти перед FROM і JOIN.
+The JOIN statement must be placed directly after the FROM statement.|JOIN має стояти одразу після FROM.
+There is an extra opening parenthesis somewhere in your query.|Десь у запиті зайва відкривальна дужка.
+There is an extra closing parenthesis somewhere in your query.|Десь у запиті зайва закривальна дужка.
+Cannot find table named: |Немає такої таблиці: 
+. Are you sure this is the right table name?|. Ім’я таблиці точно правильне?
+ Are you sure this is the right table name?|. Ім’я таблиці точно правильне?
+Cannot find a column named: |Немає такої колонки: 
+ in the tables mentioned in the FROM statement. Are you sure this is the right column name?|. Її немає в таблицях із FROM. Ім’я колонки точно правильне?
+Column named: |Колонка 
+ exists in multiple tables. Please specify which table this column is from by adding the table name/alias and a period before the column name.| є в кількох таблицях. Уточни, з якої вона: постав перед нею ім’я таблиці (або псевдонім) і крапку.
+Cannot find column named: |Немає такої колонки: 
+ in the table | у таблиці 
+. Are you sure this is the right column name?|. Ім’я колонки точно правильне?
+Unexpected keyword '|Неочікуване слово '
+' spotted right after '|' одразу після '
+' - is this keyword in the right place?|'. Воно точно на своєму місці?
+The end of the SELECT query was expected, but found '|Запит мав закінчитися, але далі стоїть '
+' instead.|'.
+String that starts with: {0} is not closed.|Текст, що починається з {0}, не закрито лапкою.
+Column identifier that starts with: {0} is not closed.|Ім’я колонки, що починається з {0}, не закрито.
+Invalid character not supported: |Неприпустимий символ: 
+The '!' character must be followed by a '=' sign to create a NOT EQUALS operator.|Після '!' має йти знак '=', щоб вийшло «не дорівнює».
+The '{0}' character is not supported. Do you mean to use the 'AND' operator?|Символ '{0}' не підтримується. Може, ти мав на увазі AND?
+Numbers can only have one decimal character.|У числі може бути лише одна крапка.
+Numerical values cannot contain the '{0}' character.|У числі не може бути символу '{0}'.
+Finished downloading <i>|Завантажено таблицю <i>
+</i> has already been downloaded.|</i> уже завантажено.

@@ -1,0 +1,214 @@
+WEBSITE|САЙТ
+<i>None provided</i>|<i>Не вказано</i>
+Enter trader...|Ім’я трейдера...
+<i>No description provided.</i>|<i>Опису немає.</i>
+NO RESULTS FOUND.|НІЧОГО НЕ ЗНАЙДЕНО.
+TRADER\nNAME|ІМ’Я\nТРЕЙДЕРА
+Enter your name here!|Введи своє ім’я!
+Enter any notes you have...|Коментар до замовлення...
+Enter address...|Адреса...
+Enter credit card number...|Номер картки...
+Enter what you want...|Що привезти...
+Every minute you take I'm taking out one dollar from your tip (starting at 2 dollars)|За кожну хвилину віднімаю долар із твоїх чайових (починаємо з 2 доларів)
+Listen bud im pretty hungry so if you could hurry it up just a bit.|Слухай, друже, я дуже голодний, тож давай трохи швидше.
+please be fast i need this all for my monthly smoothie!!! you can find all of these ingredients at the local grocery store I think|будь ласка швидше мені все це треба для щомісячного смузі!!! усі ці продукти наче є в місцевому магазині
+there are so many types of amphibians! click below on each group to learn more about these fascinating ectothermic vertebrates :)|амфібій так багато! вибери групу нижче й дізнайся більше про цих дивовижних холоднокровних хребетних :)
+frogs|жаби
+salamanders|саламандри
+caecilians|червуги
+password|пароль
+username|ім’я
+You must be a FROG BLOG member to leave a comment.|Коментарі можуть залишати лише учасники FROG BLOG.
+is this OC?|це твій персонаж?
+Comment|Надіслати
+aww their kinda cute actually their eyes are so small :)|оу, а вони навіть милі, у них такі маленькі оченята :)
+THEYRE SHY LIKE ME!!!!!|ВОНИ СОРОМ’ЯЗЛИВІ ЯК Я!!!!!
+another one of god's beautiful animals!!!|ще одне прекрасне боже створіння!!!
+haha these guys look so funny!|ха-ха, які вони кумедні!
+i didnt know frogs had feelings. I will never eat animals again|не знала що в жаб є почуття. Більше ніколи не їстиму тварин
+where to find???? never seen them before|де їх знайти???? ніколи таких не бачив
+how do these exist|як вони взагалі існують
+Write your application here.|Напиши тут свою заявку.
+wtf are these facts even real|чо, ці факти взагалі справжні
+THEY'RE CANIBALLS??!?!|ВОНИ КАНЕБАЛИ??!?!
+animals can follow categorial imperative?? wow.... another reason to not eat meat|тварини здатні на категоричний імператив?? ого.... ще одна причина не їсти м’ясо
+Woah I saw cinco before! didn't know she was still alive|Ого, я бачив Сінко! не знав що вона ще жива
+they look like lizards :0|вони схожі на ящірок :0
+Moderators|Модератори
+Creator|Автор
+Replies|Відповіді
+Date Posted|Дата
+Topic|Тема
+Login|Увійти
+MONEY MAKING TIPS [OFFICIAL] [REAL]|ЯК ЗАРОБИТИ [ОФІЦІЙНО] [РЕАЛЬНО]
+Rarest weapon???|Найрідкісніша зброя???
+GUILD RULES [MUST READ]|ПРАВИЛА ГІЛЬДІЇ [ЧИТАТИ ВСІМ]
+Selling guild passwords|Продаю паролі гільдій
+SELLING RUSTED DAGGERS (i have a lot)|ПРОДАЮ RUSTED DAGGER (у мене їх багато)
+Premium member access|Доступ для преміум-учасників
+missed monthly payment|пропустив щомісячний платіж
+Best place to kill and loot?|Де краще вбивати й грабувати?
+is there only one rare rusted dagger?|rare rusted dagger лише один?
+BUYING BURNING AXES AND SWORDS|КУПЛЮ BURNING AXE І BURNING SWORD
+Meetup at Dark Forest next afternoon|Збір у Dark Forest завтра вдень
+Selling special mace, uncommon burning sword|Продаю special mace, uncommon burning sword
+Here's why you should vote for me!|Ось чому треба голосувати за мене!
+Your next president is...|Ваш новий президент...
+PREMIUM GUILD INVENTORY|ПРЕМІУМ-СКЛАД ГІЛЬДІЇ
+Buying RARE weapons for CASH!!!|Куплю РІДКІСНУ зброю за ГРОШІ!!!
+What's the math behind weapon drop rarities|Які шанси випадання зброї
+Does anyone play for fun?|Хтось грає заради задоволення?
+Admin no trade with me???|Адмін не торгувати зі мною???
+Passing on the mantle|Передаю кермо влади
+Premium membership question|Питання про преміум-участь
+VOTE GRINCH!!!!|ГОЛОСУЙ ЗА GRINCH!!!!
+Members who pay $250 or more to this guild in membership fees or donations\nwill become PREMIUM MEMBERS, who will be granted these additional benefits:\n   - Borrow items from our exclusive guild inventory\n      - More details about this will be provided in a following thread\n   -  Access to the guild's payup account and permission to trade on behalf of the guild.|Хто заплатить гільдії від $250 внесками або пожертвами,\nстає ПРЕМІУМ-УЧАСНИКОМ і отримує ще й це:\n   - Можна брати речі з особливого складу гільдії\n      - Подробиці будуть в окремій темі\n   - Доступ до акаунта payup гільдії і право торгувати від її імені.
+In order for us to keep track of membership fees and donations, make sure these transactions are labeled appropriately:\n   - membership fees should contain the word "member" in the notes.\n   - donations should contain "donation" in the notes.\nPlease note that entrance fees do not count for premium membership.|Щоб ми могли враховувати внески й пожертви, правильно їх підписуйте:\n   - у внесків у примітці має бути слово "member".\n   - у пожертв у примітці має бути "donation".\nЗважте: плата за вступ (entrance fee) у преміум не зараховується.
+Welcome to CA$H BOY$, a trading guild that will make you TONS of money.\nAs a member, you must pay at least $25 during the first week of each month to\nrecieve these following benefits:\n   - 20% discount on weapons sold through the guild store.\n   - Monthly trading advice from your guild president|Ласкаво просимо до CA$H BOY$, торгової гільдії, з якою ти заробиш КУПУ грошей.\nУчасник має платити щонайменше $25 у перший тиждень кожного місяця\nі за це отримує:\n   - Знижку 20% на зброю в магазині гільдії.\n   - Щомісячні поради з торгівлі від президента гільдії
+As promised, I will be providing members of this guild EXCLUSIVE special money making advice every month! Bookmark this thread for some great advice :)|Як обіцяв, щомісяця даватиму учасникам гільдії ЕКСКЛЮЗИВНІ поради, як заробити! Додай тему в закладки, поради будуть чудові :)
+MAY\nCan't think of anything this month|ТРАВЕНЬ\nЦього місяця нічого не придумав
+JUNE\nStill can't think of anything this month|ЧЕРВЕНЬ\nІ цього місяця нічого не придумав
+MARCH\nSell a weapon for a higher price you paid for to make money|БЕРЕЗЕНЬ\nПродавай зброю дорожче, ніж купив, і заробиш
+APRIL\nDon't sell a weapon for a lower price you paid for or you will lose money|КВІТЕНЬ\nНе продавай зброю дешевше, ніж купив, бо втратиш гроші
+HERE.|ТУТ.
+HERE|ТУТ
+here|тут
+Using this thread to keep track of what we have in our guild inventory for premium members. Weapons must be returned after AT MOST one week or you will be banned.\n\nThis is a TRUST BASED SYSTEM.\nYou can view what we have in our current inventory|У цій темі веду облік складу гільдії для преміум-учасників. Повернути зброю треба МАКСИМУМ за тиждень, інакше бан.\n\nУСЕ ТРИМАЄТЬСЯ НА ДОВІРІ.\nЩо зараз є на складі, можна дізнатися
+Also please send me a private message when you borrow an item so I can update\nthe inventory table and change the availability status.|І напиши мені в особисті, коли щось береш, щоб я оновив\nтаблицю складу і статус речі.
+Hello CA$H BOY$.\nI come with sad news. I have recently become employed, and am no longer able to moderate this guild. I will allow all of you to decide who you want the next guild president to be, but be warned - it is a tough yet rewarding position.|Привіт, CA$H BOY$.\nУ мене сумні новини. Нещодавно я влаштувався на роботу і більше не можу керувати гільдією. Вирішуйте самі, хто стане новим президентом, але попереджаю: це важка, хоч і вдячна посада.
+As the president, you must enforce our rules but you also have the power to change them.\nThe election will be held on June 30th, and votes will be weighted based on inventory value (those with higher inventory values will be affected by the election results more)|Президент стежить за дотриманням правил, але може їх і змінювати.\nВибори пройдуть 30 червня, вага голосу залежить від вартості інвентарю (на тих, у кого інвентар дорожчий, вибори вплинуть сильніше)
+Thank you all for the support! The future of this guild is shining so bright it's hurting my eyes!|Усім дякую за підтримку! Майбутнє гільдії сяє так яскраво, що очам боляче!
+Votes have been casted, and you have elected grinch as the next guild president.\nThanks for everyone who has voted, I'll miss you guys\n\nSee the election results|Голоси підраховано, новим президентом гільдії став grinch.\nДякую всім, хто голосував, сумуватиму\n\nРезультати виборів
+YOU THINK HE SOLD IT WHEN THE ELECTION WAS TWO DAYS AWAY???|ДУМАЄШ, ВІН ЙОГО ПРОДАВ ЗА ДВА ДНІ ДО ВИБОРІВ???
+BOOOOOOOOOOOOOOOOOOOOOOOO|БУУУУУУУУУУУУУУУУУУУУУУУ
+As the new guild president I am locking this thread|Як новий президент гільдії закриваю цю тему
+thecashboy what are you talking about? xCalibur literally had it before the vote|thecashboy, ти про що? у xCalibur він був просто перед голосуванням
+Yes!! Here's to another wonderful year!!!|Так!! За ще один чудовий рік!!!
+you're telling me that xCalibur just happened to lose it before the election???\nlike that?? no way|тобто xCalibur просто взяв і загубив його перед виборами???\nотак?? не вірю
+Huh?? Why wasn't xCalibur's rare burning sword calculated in his vote???|Га?? Чому rare burning sword xCalibur'а не врахували в його голосі???
+One of the collectors in the Rare Weapon Club has it now. Might have sold it|Зараз він в одного колекціонера з Rare Weapon Club. Мабуть, продав
+rigged|підлаштовано
+@bobert as far as I know, he doesn't have the sword anymore|@bobert наскільки я знаю, меча в нього більше немає
+Goodness and democracy prevail!|Добро і демократія перемагають!
+Sell to me instead I will pay $25 more!!!|Продавай краще мені, дам на $25 більше!!!
+I am buying ANY and ALL RARE WEAPONS!!! I do not care about effects. \n- Buying Rare Swords for $200\n- Buying Rare Axes for $150\n- Buying Rare Maces for $125\n- Buying Rare Daggers for $50|Куплю БУДЬ-ЯКУ РІДКІСНУ ЗБРОЮ!!! На ефекти начхати.\n- Rare Sword за $200\n- Rare Axe за $150\n- Rare Mace за $125\n- Rare Dagger за $50
+These are really bad prices|Ціни просто жах
+I can do $100 for a rare dagger?|Можу дати $100 за rare dagger?
+I got a new RARE BURNING SWORD!!! Going to test this sweet thing out at Dark Forests next afternoon if anyone wants to see it in action!!|У мене новий RARE BURNING SWORD!!! Завтра вдень випробую цю красу в Dark Forest, якщо хтось хоче подивитися!!
+YOU GOT WHAT???? i need to see that thing in action|ЩО В ТЕБЕ???? я мушу побачити його в дії
+Oh sweet!!! I'll be there|О, круто!!! Прийду
+Not selling :)|Не продаю :)
+$800 for rare burning sword?|$800 за rare burning sword?
+yes fine|так, гаразд
+Special mace - $100\nUncommon burning sword - $250|Special mace - $100\nUncommon burning sword - $250
+$75 for the special mace?|$75 за special mace?
+Never seen an uncommon item go above $200\nCan you do $150? Buying both if you agree|Не бачив, щоб uncommon коштував понад $200\nВіддаси за $150? Тоді беру обидва
+Swamplands isnt bad. Neither is the Dark Forests honestly, you can just hide in a corner somewhere|Swamplands непогано. Та й Dark Forest теж, можна просто сховатися в кутку
+I think Grasslands. Dark Forests enemies are tough so its harder to mug people with low HP|Як на мене, Grasslands. У Dark Forest вороги сильні, важче грабувати тих, у кого мало HP
+What locations with the best success of killing and taking their stuff?|У яких місцях найкраще вбивати й забирати речі?
+Grasslands maybe? You can pick off those coming back from the Dark Forest|Може, Grasslands? Можна ловити тих, хто повертається з Dark Forest
+THIS USER IS BANNED|КОРИСТУВАЧА ЗАБАНЕНО
+I won't be able to make the monthly payment this month due to a recent medical emergency. Would it be okay if I can make this payment at the end of the month instead?|Цього місяця не зможу внести платіж: терміново потрапив до лікарні. Можна заплатити наприкінці місяця?
+No. Banned.|Ні. Бан.
+shut up fatcat. With bobert we can go from CASH BOYS to CASH MEN|замовкни, fatcat. З bobert ми станемо не CASH BOYS, а CASH MEN
+I think this might actually bring more people in to this guild. Bobert, you have my support|Як на мене, це справді приведе в гільдію людей. Bobert, я за тебе
+So everyone who already contributed $250 or more to the guild can just get screwed then? You also trust EVERYONE to have access to our payup account and our shared inventory for premium members?? You're going to destroy this guild|Тобто ті, хто вже вніс $250 і більше, можуть іти лісом? І ти готовий дати ВСІМ доступ до нашого payup і до преміум-складу?? Ти занапастиш гільдію
+I am bobert and  I will change the rules so that this guild works for ALL OF US\n- Monthly fees will be reduced to $10 per month!\n- All members will be PREMIUM MEMBERS and access the guild's premium inventory\n   which WE SHOULD ALREADY HAVE ACCESS TO \nVote for me, and let's give POWER to the PLAYERS!!|Я bobert, і я зміню правила, щоб гільдія працювала для ВСІХ НАС\n- Внесок знизимо до $10 на місяць!\n- УСІ стануть ПРЕМІУМ-УЧАСНИКАМИ з доступом до преміум-складу,\n   який І ТАК МАЄ БУТИ НАШИМ\nГолосуй за мене, ВЛАДА - ГРАВЦЯМ!!
+Even though we dont have as high of inventory values, with enough people we can win!!! Power to the people!|Інвентар у нас дешевший, але якщо нас багато, ми переможемо!!! Влада народу!
+finally!! hate how they're hording all the good weapons|нарешті!! бісить, що вони гребуть під себе всю гарну зброю
+yeah lets just give away everything this guild to has to nobodies. great idea|ага, роздаймо все добро гільдії кому попало. чудова ідея
+YES!!! VOTE FOR BOBERT|ТАК!!! ГОЛОСУЙ ЗА BOBERT
+You are the future of this guild!!!|Ти - майбутнє цієї гільдії!!!
+Dont listen to moneyman. Vote for bobert everyone!!|Не слухайте moneyman. Усі голосуємо за bobert!!
+Building up my inventory value so that you have a better chance of winning!|Підвищую вартість інвентарю, щоб у тебе було більше шансів!
+Finally someone saying something about the monthly fees|Нарешті хтось сказав про внески
+You have my vote!|Мій голос твій!
+Hey all! I'm grinch, and I know a thing or two about trading. I've been in this guild since day one, and I'll make this an even better community to buy, sell, and get trading advice!\n\nTo accomplish this, we need stronger moderation and make premium membership more exclusive so that our guild's financial security is in safer hands. Vote for me on June 30th!|Усім привіт! Я grinch і дещо тямлю в торгівлі. Я в гільдії з першого дня і зроблю її ще кращою: тут буде зручно купувати, продавати й отримувати поради!\n\nДля цього потрібна сувора модерація, а преміум має стати доступним не всім, щоб гроші гільдії були в надійних руках. Голосуй за мене 30 червня!
+I know you wont let us down|Знаю, ти нас не підведеш
+I can attest that grinch is a responsible individual and is worth trusting with your money|Ручаюся: grinch - людина відповідальна, гроші йому довірити можна
+Hi, I gave enough to be a premium member yesterday but nobody has given me access to the guild inventory? theres some weapons I want to borrow|Привіт, учора я вніс достатньо для преміуму, але доступу до складу мені так і не дали? хочу взяти деяку зброю
+Thanks so much!|Величезне дякую!
+Ah, I can send you the account info|А, зараз надішлю дані акаунта
+Is the rare rusted dagger in the guild inventory a 1/1?\nI have never seen it before|Rare rusted dagger на складі гільдії єдиний у грі?\nНіколи таких не бачив
+I think so, we got it a while ago. pretty funny item|Думаю, так, він у нас давно. кумедна річ
+I think there's a 1 percent chance per day, but being in the Dark Forests long enough can bring that up to 2 percent.|Начебто шанс 1 відсоток на день, але якщо довго сидіти в Dark Forest, буде до 2 відсотків.
+There's a reason why we give guild members 20% off to the weapons in our inventory!|Недарма ж ми даємо учасникам знижку 20% на зброю зі складу!
+I have to play for 100 days just to get a weapon drop???|Мені грати 100 днів, щоб випала хоч якась зброя???
+I still haven't gotten any drops yet and I've been playing for a few weeks now. Does anyone have the same experience?|Граю вже кілька тижнів, і досі нічого не випало. У когось так само?
+Its very rare but I've gotten a couple weapon drops before. Do you go to the Dark Forests at all? Weapon drops are higher there|Це дуже рідко, але кілька разів мені випадало. Ти в Dark Forest узагалі ходиш? Там шанс вищий
+Admins arent responding to my offer to buy a electric dagger. What going on?|Адміни не відповідають на мою пропозицію купити electric dagger. Що відбувається?
+We have a few rusted daggers if you're interested|Є кілька rusted dagger, якщо цікаво
+Someone wanted us to hold that weapon for them.|Цю зброю попросили притримати.
+nope|нє
+um. okay. anything I can buy then|ем. гаразд. а що тоді можна купити
+no|ні
+BUYING ALL BURNING AXES AND SWORDS\nBURNING SWORDS FOR $200\nBURNING AXES FOR $150\nNOT BUYING RARES OR SPECIALS|КУПЛЮ ВСІ BURNING AXE І SWORD\nBURNING SWORD ЗА $200\nBURNING AXE ЗА $150\nRARE І SPECIAL НЕ БЕРУ
+Willing to do this, but its a dagger instead of an axe or a sword and it is rusted instead of burning. Is that okay?|Готовий продати, тільки це dagger, а не axe чи sword, і він rusted, а не burning. Піде?
+if we purchase an item how come that doesn't count toward the $250 needed for premium membership? we are supporting the guild that way too|чому покупки не зараховуються в $250 для преміуму? ми ж так теж підтримуємо гільдію
+We don't make a lot from weapon purchases so it's less sustainable for our guild. Membership payments and donations keep us afloat so it's what we prioritize.|На продажу зброї ми заробляємо мало. На плаву нас тримають внески й пожертви, тому вони для нас важливіші.
+ok thank you|ок, дякую
+My rule is to only buy weapons I plan actually using! My poor wallet would be destroyed otherwise|Моє правило: купувати лише ту зброю, якою користуватимуся! Інакше гаманець не витримає
+From the looks of things so far people here are more interested in trading than actually playing the game. Does anyone here actually plan on using the weapons they buy?|Схоже, тут усім цікавіше торгувати, ніж грати. Хтось узагалі збирається користуватися купленою зброєю?
+I'm here to have better weapons and stop dying in the dark forest|Я тут, щоб знайти кращу зброю і перестати помирати в Dark Forest
+Theres a game???|А є ще й гра???
+Im curious of the rarest weapon in this game is and how much someone would pay for it?|Цікаво, яка зброя в грі найрідкісніша і скільки за неї готові віддати?
+It's a collectors item at this point|Це вже річ для колекціонерів
+I think all the weapons have an equal chance to drop, and the effects seem to be equal also. So a rare rusted sword is just a rare as a rare poison dagger|Як на мене, у всієї зброї однаковий шанс випасти, в ефектів теж. Тож rare rusted sword такий самий рідкісний, як rare poison dagger
+I know some people who would pay more than $2000 for a rare burning sword|Знаю людей, які дали б понад $2000 за rare burning sword
+Why would you pay that much for the worst weapon in the game?|Навіщо стільки платити за найгіршу зброю в грі?
+Probably much higher, I paid $200 for a rare rusted dagger and the rare burning\nsword is at least 10 times better|Мабуть, набагато більше: я віддав $200 за rare rusted dagger, а rare burning\nsword кращий щонайменше разів у 10
+I'll buy one if you still selling|Куплю один, якщо ще продаєш
+I have a LOT of rusted daggers if anyone is interested.\n\n$5 each! Let me know|У мене КУПА rusted dagger, якщо комусь треба.\n\nПо $5! Пишіть
+I'll buy a few for the guild|Візьму кілька для гільдії
+How about one dollar|А за долар
+THE TRAITOR AMONG US HAS BEEN FOUND|ЗРАДНИКА СЕРЕД НАС ЗНАЙДЕНО
+Our official mission.|Наша офіційна місія.
+Password leaked?|Пароль витік?
+Heretic guilds|Гільдії єретиків
+Proud of this Knightly order!|Пишаюся нашим лицарським орденом!
+Our world and New Hampshire|Наш світ і New Hampshire
+A tiring journey of goodness|Виснажливий шлях добра
+The darkness disgusts me|Темрява мені огидна
+Armory access|Доступ до зброярні
+Most honorable slogan?|Найшляхетніший девіз?
+Welcome, Knights, to the most important guild in New Hampshire.\nOur mission is one of goodness and honor, fighting against the overwhelming forces of evil and darkness swarming the last bastions of humanity.\n\nEveryday, we will take our Knightly quest and slaughter our enemies from dusk til' dawn.|Ласкаво просимо, лицарі, до головної гільдії New Hampshire.\nНаша місія - добро і честь, боротьба з полчищами зла й темряви, що облягають останні твердині людства.\n\nЩодня ми вирушаємо в лицарський похід і разимо ворогів від заходу до світанку.
+On Wednesdays however, we shall meet for a crusade in the Dark Forests of Rockingham right when the server opens at 7:00 and then move on to the Manford Swamplands at 12:00.\n\nDo not take these words lightly, and we shall exterminate these dastardly forces through the might of our blood and steel!|Щосереди ми вирушаємо в хрестовий похід: о 7:00, щойно відкриється сервер, до Dark Forest of Rockingham, а о 12:00 йдемо в Manford Swamplands.\n\nПоставтеся до цих слів серйозно, і ми винищимо ці підлі сили міццю нашої крові та сталі!
+If you need help vanquishing darkness, we have plenty of weapons in our armory.\nWe humbly ask for a small tithe in exchange.\n\npayup.com/pay/kad|Якщо потрібна допомога в боротьбі з темрявою, у нашій зброярні повно зброї.\nНавзаєм смиренно просимо невелику десятину.\n\npayup.com/pay/kad
+Perhaps a more difficult initiation process is in order to weed out the less dedicated.|Мабуть, варто ускладнити посвяту, щоб відсіяти недостатньо відданих.
+It is settled then. xCalibur32 shall be banned from this guild henceforth. Any encounter with him should result in a swift execution brought upon by the KNIGHTS AGAINST DARKNESS|Вирішено. Віднині xCalibur32 вигнаний із гільдії. При зустрічі з ним на нього чекає швидка страта від руки KNIGHTS AGAINST DARKNESS
+Brothers and sisters, I have discovered the possible traitor in our midst.\nAfter looking up the scoundrels who have ambushed us in the Swamplands, I have discovered that these are members of the "Cash Boys."\nDo you know who else is a member of the "Cash Boys"? \nxCalibur32. Our most recent recruit. Do you have anything to say for yourself?|Брати й сестри, здається, я знайшов зрадника серед нас.\nЯ розвідав про негідників, що напали на нас у Swamplands: вони з "Cash Boys".\nА знаєте, хто ще є в "Cash Boys"?\nxCalibur32. Наш новобранець. Маєш що сказати на своє виправдання?
+Death is what traitors deserve!!!|Зрадники заслуговують на смерть!!!
+We will have our revenge, for goodness always prevails|Ми помстимося, бо добро завжди перемагає
+To think I trusted him... Unbelievable|А я йому довіряв... Неймовірно
+I was there. Such an ambushed must have been planned, the timing was too precise.\nThis was no mere coincidence.|Я там був. Таку засідку явно спланували, надто вже точно вгадали час.\nЦе не збіг.
+As many of you know, at our weekly crusades to the Swamplands we were ambushed by a group of bandits and heretics. The question is then, how did they know where we would be? Could it be our guild password was leaked?|Як багато хто знає, під час щотижневого походу в Swamplands на нас напала із засідки банда розбійників і єретиків. Питання: звідки вони знали, де ми будемо? Невже пароль гільдії витік?
+Stay safe everyone.|Бережіть себе.
+We should stay vigilant in finding the suspect. I hope no traitorous act has taken place, and my trust between my brothers and sisters of this guild can still remain strong.|Будьмо пильні й знайдімо винного. Сподіваюся, зради не було і довіра між братами й сестрами гільдії лишиться міцною.
+Perhaps someone in this guild revealed our schedule, not the password itself. Perhaps there are also spies in our midst, agents of darkness watching our every move.|Може, хтось видав не пароль, а наш розклад. А може, серед нас шпигуни, агенти темряви, що стежать за кожним нашим кроком.
+We have done great things. We will continue to do great things.|Ми звершили велике. І звершимо ще більше.
+Together, brothers and sisters, we have purged the many evils of New Hampshire! It has almost been two months yet through our sheer persistence we have cleared out the countless shadows that lurk in the Dark Forests and Swamplands. I am proud of us, for our accomplishments, for our mission!|Брати й сестри, разом ми очистили New Hampshire від багатьох лих! Не минуло й двох місяців, а ми завдяки завзяттю винищили незліченні тіні в Dark Forest і Swamplands. Пишаюся нами, нашими справами і нашою місією!
+Hear hear!|Правильно, правильно!
+Of course brother, but don't let long term visions rob the joy that is currently present.|Звісно, брате, але хай думки про майбутнє не вкрадуть у нас сьогоднішню радість.
+Yes! But let not pride hamper our mission. Our journey is not a short one.|Так! Але хай гординя не заважає місії. Наш шлях неблизький.
+I'm not sure what I would do without all of you brave knights. I love you all so much.|Не знаю, що б я робив без вас, хоробрі лицарі. Я вас усіх так люблю.
+Just know that the forces of evil are feeling the inverse of the joy we feel this very moment cherishing our accomplishments. And that just makes me feel that much better.|Знайте: поки ми радіємо своїм перемогам, сили зла відчувають рівно протилежне. І від цього мені ще краще.
+It appears that we are among the only guilds fighting for honor and justice. Looking at most guilds today they exist soley to praise the false idols of luxury weapons and money and those that seek to cause murder and destruction.|Схоже, ми одна з небагатьох гільдій, що б’ються за честь і справедливість. Більшість нинішніх або молиться фальшивим ідолам, дорогій зброї та грошам, або жадає вбивств і руйнувань.
+Indeed. It was my hope that other guilds and communities of New Hampshire would follow our lead and be a force of good, but it seems that fate has not come to pass.|Воістину. Я сподівався, що інші гільдії New Hampshire підуть за нашим прикладом і стануть силою добра, але, видно, не судилося.
+With god by our side, anything is possible. You should know this, xCalibur.|З нами бог, а отже, можливо все. Тобі слід це знати, xCalibur.
+Alas, the darkness never ends. To be good is a never ending journey it seems, taxing in both sweat and blood. It seems as much as we fight, the enemy still rebirths like a never ending horde.|На жаль, темряві немає кінця. Шлях добра, видно, нескінченний і вимагає поту й крові. Скільки не бийся, ворог відроджується, наче вічна орда.
+Did you think you could actually stop enemies from respawning?|Ти думав, що вороги справді перестануть відроджуватися?
+Indeed my brother. To be on the army of shining light is not without its sacrifices, but is also not without its positives. Remember that you are on the side of good.|Воістину, брате. В армії сяйного світла не обійтися без жертв, але є й свої плюси. Пам’ятай: ти на боці добра.
+Wait... we also have forests and swamps too. Perhaps these are also filled with villainous creatures?|Чекай... у нас же теж є ліси й болота. Раптом і там повно лиходійських створінь?
+After months of playing this game and vanquishing darkness, I have noticed parallels between the world we live in and the world of New Hampshire. For example, the Skeleton Warriors in the Dark Forest resemble the very skeletons that we have in our bodies! The evil being reflected in this game is just a reflection of reality...|Після місяців гри й битв із темрявою я помітив схожість нашого світу зі світом New Hampshire. Наприклад, скелети-воїни з Dark Forest схожі на ті самі скелети, що всередині нас! Зло в цій грі - лише відображення реальності...
+Thank you for the enlightening conversation, these are things that I have never considered. Perhaps we should meet up one day and vanquish the evil that persist in the real life as well.|Дякую за повчальну бесіду, я про таке ніколи не думав. Може, нам варто зустрітися й перемогти зло і в реальному житті.
+I would love nothing more!|З превеликою радістю!
+Another one: dying is something that happens to characters in New Hampshire, which reflects the fact that we die in real life as well. Insidious.|І ще: персонажі в New Hampshire помирають, і це відображає те, що ми помираємо й у житті. Підступно.
+Wow, so true.|Ого, як влучно.
+Amen!|Амінь!
+Throughout New Hampshire there are malicious, corrupted souls whose existence defy god.\nThey lurk in the dark recesses in the forests and swamps, and must be purged for their putrid existence is the very sign of a damned world. How the developers of this game created such monstrosities bewilders me, and I am proud of our duty to exterminate these creatures.|По всьому New Hampshire блукають злісні, зіпсуті душі, саме існування яких противне богу.\nВони таяться в темних закутках лісів і боліт, і їх треба винищити, бо їхнє гниле існування - знак проклятого світу. Як розробники створили таких чудовиськ, розуму не прикладу, але я пишаюся нашим обов’язком їх знищувати.
+Bro, you okay?|Бро, з тобою все гаразд?
+Could not have said it better.|Краще й не скажеш.
+Woah. I love that. Literally shivers down my spine|Ого. Обожнюю. Аж мурашки по спині
+Which sounds cooler\nDarkness will be vanquished through our light\nor \nOur light is the hope in the darkness|Що звучить крутіше?\nСвітло наше переможе темряву\nчи\nСвітло наше - надія в темряві
+We are the flickering light in the shadows, the flaming stars in the night|Ми мерехтливе світло в тінях, палаючі зорі в ночі
+How about "There will be no more darkness through our light of hope"|А може, «Світло нашої надії покладе край темряві»?
