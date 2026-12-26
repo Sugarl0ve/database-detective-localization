@@ -1,5 +1,6 @@
 // BepInEx preloader patcher: while the game starts, makes its DLLs call RuLoc.dll. The files on disk stay as they are.
-// Lives in BepInEx/patchers/DatabaseDetectiveLoc next to RuLoc.dll (BepInEx finds it there for the game), language.txt and one folder per language.
+// Lives in BepInEx/patchers/DatabaseDetectiveLoc next to RuLoc.dll (BepInEx finds it there for the game) and one folder per language.
+// The patch is the same for every language, RuLoc chooses it while the game runs.
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -25,7 +26,7 @@ public static class Patcher
         "Internet History", "This is not a joke", "WHAT ARE YOU DOING", "Leaving early", "Very funny", "Goodbye", "Goodbye Again", "Good game", "Bad game",
         "Publish the truth", "WE NEED TO TALK", "Fail", "I need their REAL name" };
     // Every hook must be found this many times; fewer means that the game was updated and part of it would stay English.
-    static readonly Dictionary<string, int> Expected = new Dictionary<string, int> { { "ASSET", 4 }, { "TITLE", 1 }, { "MESSAGE", 1 }, { "CLUE", 4 }, { "SUBTITLE", 1 } };
+    static readonly Dictionary<string, int> Expected = new Dictionary<string, int> { { "ASSET", 4 }, { "TITLE", 1 }, { "MESSAGE", 1 }, { "CLUE", 4 }, { "SUBTITLE", 1 }, { "STATIC", 4 }, { "SETTINGS", 1 } };
     static readonly Dictionary<string, int> found = new Dictionary<string, int>();
 
     static readonly string folder = Path.GetDirectoryName(typeof(Patcher).Assembly.Location);
@@ -34,7 +35,7 @@ public static class Patcher
     // BepInEx calls TargetDLLs, Initialize, Patch for every DLL, then Finish.
     public static IEnumerable<string> TargetDLLs
     {
-        get { return Language() == "en" ? new string[0] : new[] { "Scripts.dll", "Assembly-CSharp.dll", "Unity.TextMeshPro.dll", "UnityEngine.UI.dll" }; }
+        get { return new[] { "Scripts.dll", "Assembly-CSharp.dll", "Unity.TextMeshPro.dll", "UnityEngine.UI.dll" }; }
     }
 
     public static void Initialize()
@@ -49,7 +50,7 @@ public static class Patcher
             throw new Exception(assembly.Name.Name + " already has an older version of the translation in it: check the game files in Steam first");
         switch (assembly.Name.Name)
         {
-            case "Scripts": PatchScripts(module); break;
+            case "Scripts": PatchScripts(module); PatchSettings(module); break;
             case "Assembly-CSharp": PatchSubtitles(module); break;
             case "Unity.TextMeshPro": PatchTextMeshPro(module); break;
             case "UnityEngine.UI": PatchUi(module); break;
@@ -64,19 +65,11 @@ public static class Patcher
     // What an update of the game has changed; the rest of the translation still works.
     public static IEnumerable<string> Problems()
     {
-        if (Language() == "en") return new string[0];
         return missing.Select(key => "not in the game any more: " + key.Replace("\n", "\\n"))
             .Concat(Expected.Where(e => Count(e.Key) != e.Value).Select(e => e.Key + " hooks: found " + Count(e.Key) + ", expected " + e.Value));
     }
 
     static List<string> missing = new List<string>();
-
-    // Also read by RuLoc.Init.
-    static string Language()
-    {
-        var file = Path.Combine(folder, "language.txt");
-        return File.Exists(file) ? File.ReadAllText(file).Trim() : "uk";
-    }
 
     static int Count(string hook) { int n; return found.TryGetValue(hook, out n) ? n : 0; }
 
@@ -120,6 +113,16 @@ public static class Patcher
     }
 
     // this.field = hook(this.field)
+    static void Append(MethodDefinition method, params Instruction[] added)
+    {
+        var il = method.Body.GetILProcessor();
+        var end = method.Body.Instructions.Last();
+        if (end.OpCode != OpCodes.Ret) throw new Exception(method.FullName + " does not end with ret");
+        end.OpCode = OpCodes.Nop; // keeps the jumps to the end of the method
+        foreach (var i in added) il.Append(i);
+        il.Append(il.Create(OpCodes.Ret));
+    }
+
     static void ReplaceField(MethodDefinition method, FieldReference field, MethodReference hook)
     {
         var il = method.Body.GetILProcessor();
@@ -138,7 +141,7 @@ public static class Patcher
 
     static void PatchScripts(ModuleDefinition module)
     {
-        var keys = new HashSet<string>(File.ReadAllLines(Path.Combine(Path.Combine(folder, Language()), "code.tsv"))
+        var keys = new HashSet<string>(Directory.GetFiles(folder, "code.tsv", SearchOption.AllDirectories).SelectMany(File.ReadAllLines)
             .Where(l => l.Contains('\t')).Select(l => Unescape(l.Substring(0, l.IndexOf('\t')))));
         MethodReference t = Hook(module, "T"), asset = Hook(module, "Asset");
         var used = new HashSet<string>();
@@ -149,18 +152,54 @@ public static class Patcher
             if (outer.Name == "InternetHistoryManager" || outer.Name == "Save") continue;
             foreach (var method in type.Methods.Where(m => m.HasBody && !FileNameMethods.Contains(m.Name)))
             {
+                var remembers = method.Name == ".cctor" && type.Name == "HintManager"; // reads a translated file
                 method.Body.SimplifyMacros();
                 foreach (var i in method.Body.Instructions.ToArray())
                     if (i.OpCode == OpCodes.Ldstr && keys.Contains((string)i.Operand) && IsCaption(outer.Name, i))
                     {
                         used.Add((string)i.Operand);
                         CallAfter(method, i, t);
+                        remembers |= method.Name == ".cctor";
                     }
+                if (remembers) PatchStatic(type, method);
                 PatchSpecial(outer.Name, method, t, asset);
                 method.Body.OptimizeMacros();
             }
         }
         missing = keys.Except(used).Except(NotInCode).ToList();
+    }
+
+    // Static fields with translated text: RuLoc fills them again after a change of the language.
+    static void PatchStatic(TypeDefinition type, MethodDefinition constructor)
+    {
+        foreach (var field in type.Fields) field.IsInitOnly = false; // compiled code keeps the first value of a read-only field
+        var il = constructor.Body.GetILProcessor();
+        Prepend(constructor, il.Create(OpCodes.Ldtoken, type), il.Create(OpCodes.Call, Hook(type.Module, "Remember")));
+        Found("STATIC");
+    }
+
+    // The language list in the settings window. Changing it leaves for the main menu the way the game's own "Log Off" does.
+    static void PatchSettings(ModuleDefinition module)
+    {
+        var settings = module.GetType("Settings");
+        if (settings == null) return;
+        Func<string, MethodDefinition> method = name => settings.Methods.FirstOrDefault(m => m.Name == name);
+        Func<string, FieldDefinition> field = name => settings.Fields.FirstOrDefault(f => f.Name == name);
+        MethodDefinition awake = method("Awake"), changed = method("SetApplyInteractable"), apply = method("ApplySettingsChanges"), fade = method("FadeOut");
+        FieldDefinition button = field("applySettingsButton"), switcher = field("sceneSwitcher"), canvas = field("canvas");
+        var leave = switcher == null ? null : switcher.FieldType.Resolve().Methods.FirstOrDefault(m => m.Name == "SwitchScene" && m.Parameters.Count == 1);
+        if (new object[] { awake, changed, apply, fade, button, canvas, leave }.Contains(null)) return;
+
+        var il = awake.Body.GetILProcessor();
+        Append(awake, il.Create(OpCodes.Ldarg_0), il.Create(OpCodes.Ldarg_0), il.Create(OpCodes.Ldfld, button), il.Create(OpCodes.Call, Hook(module, "AddLanguages")));
+        il = changed.Body.GetILProcessor();
+        Append(changed, il.Create(OpCodes.Call, Hook(module, "LanguageApply")));
+        il = apply.Body.GetILProcessor();
+        var stay = il.Create(OpCodes.Nop);
+        Append(apply, il.Create(OpCodes.Call, Hook(module, "ChangeLanguage")), il.Create(OpCodes.Brfalse, stay),
+            il.Create(OpCodes.Ldarg_0), il.Create(OpCodes.Ldfld, switcher), il.Create(OpCodes.Ldc_R4, 3f), il.Create(OpCodes.Callvirt, leave),
+            il.Create(OpCodes.Ldarg_0), il.Create(OpCodes.Ldarg_0), il.Create(OpCodes.Ldfld, canvas), il.Create(OpCodes.Call, fade), stay);
+        Found("SETTINGS");
     }
 
     static bool IsCaption(string type, Instruction i)
@@ -215,11 +254,7 @@ public static class Patcher
             var awake = Method(module, type, "Awake");
             var il = awake.Body.GetILProcessor();
             ReplaceField(awake, text, Hook(module, "Caption"));
-            var end = awake.Body.Instructions.Last();
-            if (end.OpCode != OpCodes.Ret) throw new Exception(type + ".Awake does not end with ret");
-            end.OpCode = OpCodes.Ldarg_0; // keeps the jumps to the end of the method
-            il.Append(il.Create(OpCodes.Call, Hook(module, "Fit")));
-            il.Append(il.Create(OpCodes.Ret));
+            Append(awake, il.Create(OpCodes.Ldarg_0), il.Create(OpCodes.Call, Hook(module, "Fit")));
         }
         var setText = Method(module, "TMPro.TMP_Text", "set_text");
         var set = setText.Body.GetILProcessor();

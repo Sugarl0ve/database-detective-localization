@@ -105,7 +105,6 @@ def dll(language):
     compile_cs("tests/PatchTest.cs", MOD / "PatchTest.exe", [CECIL[0], MOD / "Patcher.dll"])
     (MOD / language).mkdir(exist_ok=True)
     shutil.copy(ROOT / "lang" / language / "data/code.tsv", MOD / language)
-    (MOD / "language.txt").write_text(language)
     run_exe(MOD / "PatchTest.exe", MANAGED, PATCHED)
 
 

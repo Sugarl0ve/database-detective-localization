@@ -1,5 +1,6 @@
 // Runtime half of the translation mod. Patch.cs makes the game's DLLs call these methods:
 // T (strings in code), Ui (captions in scenes), Opts (drop-downs), Asset (text files), Spr (pictures), Fit and Set (caption size).
+// AddLanguages, LanguageApply and ChangeLanguage (the list in the settings), Remember (static fields to fill again).
 // The names RuLoc, T, Ui, ... are looked up by Patch.cs. Data: the language folder next to this DLL.
 using System;
 using System.Collections.Generic;
@@ -10,6 +11,7 @@ using System.Text;
 using TMPro;
 using UnityEngine;
 using UnityEngine.TextCore.LowLevel;
+using UnityEngine.UI;
 
 public static class RuLoc
 {
@@ -18,6 +20,8 @@ public static class RuLoc
     static readonly Dictionary<string, string> fit = new Dictionary<string, string>();
     static string root;
     static bool ready;
+    static string language;
+    static readonly string Folder = Path.GetDirectoryName(typeof(RuLoc).Assembly.Location), LanguageFile = Path.Combine(Folder, "language.txt");
 
     static void Init()
     {
@@ -25,9 +29,8 @@ public static class RuLoc
         ready = true;
         try
         {
-            root = Path.GetDirectoryName(typeof(RuLoc).Assembly.Location);
-            var chosen = Path.Combine(root, "language.txt"); // the same rule as Patcher.Language
-            root = Path.Combine(root, File.Exists(chosen) ? File.ReadAllText(chosen).Trim() : "uk");
+            if (language == null) language = File.Exists(LanguageFile) ? File.ReadAllText(LanguageFile).Trim() : "uk";
+            root = Path.Combine(Folder, language); // "en" has no folder: nothing is found and everything stays as it is in the game
             Load("code.tsv", code);
             Load("names.tsv", code);
             Load("ui.tsv", ui);
@@ -68,6 +71,114 @@ public static class RuLoc
             b.Append(s[i] == 'n' ? '\n' : s[i] == 't' ? '\t' : s[i]);
         }
         return b.ToString();
+    }
+
+    // ---- the language list in the settings window
+
+    // Folder, name, what the player reads next to the list.
+    static readonly string[,] Languages = {
+        { "uk", "Українська", "Після зміни мови гра\nвийде в головне меню" },
+        { "ru", "Русский", "После смены языка игра\nвыйдет в главное меню" },
+        { "en", "English", "Changing the language returns\nyou to the main menu" } };
+    static string chosen; // another language, not applied yet
+    static Button apply;
+    static readonly HashSet<RuntimeTypeHandle> remembering = new HashSet<RuntimeTypeHandle>();
+
+    public static void Remember(RuntimeTypeHandle type) { remembering.Add(type); }
+
+    // The end of Settings.Awake: the window grows and gets one more frame, made of copies of the "Display" one.
+    public static void AddLanguages(Component settings, Button applyButton)
+    {
+        try
+        {
+            Init();
+            chosen = null;
+            apply = applyButton;
+            const float Added = 82;
+            var window = (RectTransform)settings.transform;
+            var tops = new List<float>();
+            foreach (Transform child in window) tops.Add(window.rect.yMax - child.localPosition.y);
+            float bottom = window.rect.height;
+            window.sizeDelta += new Vector2(0, Added);
+            window.anchoredPosition -= new Vector2(0, Added / 2);
+            for (int i = 0; i < tops.Count; i++)
+            {
+                var child = window.GetChild(i);
+                child.localPosition = new Vector3(child.localPosition.x, window.rect.yMax - tops[i], child.localPosition.z);
+            }
+
+            var display = window.Find("Display");
+            Copy(display, "Display Panel", window, 15, bottom + 8, window.rect.width - 30, 62);
+            var title = Copy(display, "Display Title", window, 27, bottom - 4, 300, 22).GetComponent<TMP_Text>();
+            title.text = "Мова / Язык / Language";
+            title.textWrappingMode = TextWrappingModes.NoWrap;
+            var note = Copy(display, "Display Title", window, 290, bottom + 20, 220, 40).GetComponent<TMP_Text>();
+            note.fontSize = 16;
+
+            var list = Copy(display, "Dropdown", window, 55, bottom + 16, 163, 35).GetComponent<TMP_Dropdown>();
+            list.onValueChanged = new TMP_Dropdown.DropdownEvent(); // the copy would change the resolution
+            var folders = new List<string>();
+            var names = new List<string>();
+            var notes = new List<string>();
+            for (int i = 0; i < Languages.GetLength(0); i++)
+            {
+                if (Languages[i, 0] != "en" && !Directory.Exists(Path.Combine(Folder, Languages[i, 0]))) continue;
+                folders.Add(Languages[i, 0]);
+                names.Add(Languages[i, 1]);
+                notes.Add(Languages[i, 2]);
+            }
+            list.ClearOptions();
+            list.AddOptions(names);
+            int current = Math.Max(0, folders.IndexOf(language));
+            list.SetValueWithoutNotify(current);
+            list.RefreshShownValue();
+            note.text = notes[current];
+            list.onValueChanged.AddListener(i =>
+            {
+                chosen = folders[i] == language ? null : folders[i];
+                note.text = notes[i];
+                settings.SendMessage("SetApplyInteractable");
+            });
+        }
+        catch (Exception e) { Debug.Log("[RuLoc] languages: " + e); }
+    }
+
+    // x and y: the top left corner, counted from the top left corner of the window
+    static RectTransform Copy(Transform from, string name, RectTransform window, float x, float y, float width, float height)
+    {
+        var copy = (RectTransform)UnityEngine.Object.Instantiate(from.Find(name), window, false);
+        copy.name = "Language " + name;
+        copy.anchorMin = copy.anchorMax = copy.pivot = new Vector2(0, 1);
+        copy.sizeDelta = new Vector2(width, height);
+        copy.anchoredPosition = new Vector2(x, -y);
+        return copy;
+    }
+
+    // The end of Settings.SetApplyInteractable
+    public static void LanguageApply() { if (chosen != null && apply != null) apply.interactable = true; }
+
+    // The end of Settings.ApplySettingsChanges; true: the game goes to the main menu, where every caption is made anew
+    public static bool ChangeLanguage()
+    {
+        if (chosen == null) return false;
+        language = chosen;
+        chosen = null;
+        try { File.WriteAllText(LanguageFile, language); }
+        catch (Exception e) { Debug.Log("[RuLoc] language: " + e); }
+        code.Clear();
+        ui.Clear();
+        fit.Clear();
+        images.Clear();
+        lookalikes.Clear();
+        sprites.Clear(); // the old pictures stay in memory: they are on the screen until the menu opens
+        ready = false;
+        Init();
+        foreach (var type in new List<RuntimeTypeHandle>(remembering))
+        {
+            try { Type.GetTypeFromHandle(type).TypeInitializer.Invoke(null, null); }
+            catch (Exception e) { Debug.Log("[RuLoc] language: " + e); }
+        }
+        return true;
     }
 
     // ---- text
