@@ -24,7 +24,7 @@ def original(name):
 
 
 def put(name, translated):
-    (OUT / f"{fnv(original(name))}.txt").write_text(translated, encoding="utf8")
+    (OUT / f"{fnv(original(name))}.txt").write_text(translated, encoding="utf8", newline="\n")
 
 
 def rows(name, translations):

@@ -45,5 +45,5 @@ for name, textures in groups.items():
     if len(textures) > 1:
         dups += [f"{name}\t{file if ok else '-'}\t{fingerprint(texture)}"
                  for texture, file, ok in zip(textures, files, translated)]
-(DATA / "dups.tsv").write_text("\n".join(dups) + "\n", encoding="utf8")
+(DATA / "dups.tsv").write_text("\n".join(dups) + "\n", encoding="utf8", newline="\n")
 print(copied, "pictures copied,", len(dups), "rows in dups.tsv")

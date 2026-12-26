@@ -9,7 +9,13 @@ A = f"{ART}/"
 OUT = f"{IMAGES}/"
 os.makedirs(OUT, exist_ok=True)
 
-css="""<style>
+# Windows has no Liberation fonts
+LIBERATION = "".join(
+    f"@font-face{{font-family:'Liberation {family}';font-weight:{weight};font-style:{style};src:url(Liberation{family}-{file}.ttf)}}"
+    for family, weight, style, file in (("Serif", 400, "normal", "Regular"), ("Serif", 400, "italic", "Italic"), ("Serif", 700, "normal", "Bold"),
+                                        ("Serif", 700, "italic", "BoldItalic"), ("Mono", 700, "normal", "Bold")))
+
+css="<style>"+LIBERATION+"""
 @font-face{font-family:G;src:url(eb-garamond-cyrillic-400-normal.woff2);unicode-range:U+0400-04FF,U+2116}@font-face{font-family:G;src:url(eb-garamond-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
 @font-face{font-family:G;font-style:italic;src:url(eb-garamond-cyrillic-400-italic.woff2);unicode-range:U+0400-04FF}@font-face{font-family:G;font-style:italic;src:url(eb-garamond-latin-400-italic.woff2);unicode-range:U+0000-00FF,U+2000-206F}
 @font-face{font-family:G;font-weight:600;src:url(eb-garamond-cyrillic-600-normal.woff2);unicode-range:U+0400-04FF,U+2116}@font-face{font-family:G;font-weight:600;src:url(eb-garamond-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
@@ -17,7 +23,7 @@ css="""<style>
 @font-face{font-family:N;src:url(neucha-cyrillic-400-normal.woff2);unicode-range:U+0400-04FF}@font-face{font-family:N;src:url(neucha-latin-400-normal.woff2);unicode-range:U+0000-00FF}
 @font-face{font-family:R;font-weight:500;src:url(roboto-cyrillic-500-normal.woff2);unicode-range:U+0400-04FF}@font-face{font-family:R;font-weight:500;src:url(roboto-latin-500-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
 @font-face{font-family:R;font-weight:700;src:url(roboto-cyrillic-700-normal.woff2);unicode-range:U+0400-04FF}@font-face{font-family:R;font-weight:700;src:url(roboto-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
-@font-face{font-family:W;src:url(W95FA.ttf)}
+@font-face{font-family:W;src:url(W95FA.ttf)}@font-face{font-family:WC;src:url(game/W95FA-Cyrillic.ttf)}
 *{margin:0;padding:0;box-sizing:border-box}body{position:relative;overflow:hidden}
 .a{position:absolute;white-space:nowrap}
 .p{background:#fff;font:27px/31px G;width:1000px;height:1269px;color:#000}
@@ -82,7 +88,7 @@ def bgd(f,w,h,inner): return f'<div style="width:{w}px;height:{h}px;position:rel
 
 
 def fonts_from_repo(html):
-    return re.sub(r"url\(([\w-]+\.(?:woff2|ttf))\)", lambda m: f"url(file://{FONTS}/{m[1]})", html)
+    return re.sub(r"url\(([\w/-]+\.(?:woff2|ttf))\)", lambda m: f"url({(FONTS / m[1]).as_uri()})", html)
 
 
 def render(jobs, css, transparent=()):
@@ -94,7 +100,7 @@ def render(jobs, css, transparent=()):
             page = browser.new_page(viewport={"width": w, "height": h}, device_scale_factor=scale)
             with open(A + "_.html", "w", encoding="utf8") as f:
                 f.write("<!doctype html><meta charset=utf8>" + fonts_from_repo(css) + "<body>" + html)
-            page.goto("file://" + A + "_.html")
+            page.goto((ART / "_.html").as_uri())
             page.evaluate("document.fonts.ready")
             page.screenshot(path=OUT + name + ".png", omit_background=name in transparent)
             page.close()

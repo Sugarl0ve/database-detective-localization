@@ -1,0 +1,8 @@
+UnityPy==1.25.4
+TypeTreeGeneratorAPI==0.0.10
+opencv-python-headless==5.0.0.93
+numpy
+pillow
+playwright
+fonttools[woff]
+skia-pathops

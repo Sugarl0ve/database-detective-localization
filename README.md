@@ -31,7 +31,7 @@
 | Украинский | `lang/uk` | переведено всё, в игре ещё не проверен |
 
 ## Папки
-- `build.sh` – сборка одного языка одной командой
+- `build.py` – вся сборка: данные из игры, один язык, архив для игроков
 - `common/` – код, общий для всех языков: `RuLoc.cs` (подставляет перевод в игре), `Patch.cs` (загружается через BepInEx и подключает `RuLoc` к игре при запуске), остальное собирает таблицы и рисует картинки
 - `lang/<язык>/src/` – всё, что меняет переводчик: тексты, `sites/` (надписи на сайтах), `book.py` (учебник), `evidence.py` (улики и ордера), `docs.py`, `bios.py`
 - `lang/<язык>/data/` – результат сборки, попадает в мод
@@ -39,27 +39,32 @@
 - `release/` – файлы для игрока, которые кладутся в архив
 - `tests/` – проверка патчера на DLL игры
 - `licenses/` – лицензии загрузчика и шрифтов
-- `tools/` – `release.sh` собирает архив, `extract.py` достаёт из игры всё нужное, `cmp.py` показывает картинки «было – стало»
+- `tools/` – `extract.py` и `strs.cs` достают из игры всё нужное, `cmp.py` показывает картинки «было – стало»
 
 ## Чего здесь нет
-DLL игры и исходных картинок. Их достаёт из твоей копии `tools/extract.py`.
+DLL игры и исходных картинок. Их достаёт из твоей копии `python build.py game`.
 
 ## Сборка
-Нужны Linux, .NET SDK 8+, mono, Python 3.12+ с пакетами `UnityPy TypeTreeGeneratorAPI opencv-python-headless pillow playwright fonttools skia-pathops`, шрифты Liberation.
+Работает на Windows и Linux. Нужны [Python 3.12+](https://www.python.org/downloads/) и [.NET SDK 8+](https://dotnet.microsoft.com/download).
+
+Windows (PowerShell), путь к игре указать свой:
 
 ```
-export DD_GAME="/путь/к/Database Detective/copOS_Data" DD_WORK=/рабочая/папка
-python3 tools/extract.py        # файлы игры -> DD_WORK (перевод перед этим выключить)
-# строки из кода: собрать tools/strs.cs с Mono.Cecil и запустить на Scripts.dll > DD_WORK/out/strs.tsv
-./build.sh ru                   # всё; или шаги: ./build.sh ru text pictures dll
-./build.sh uk
-tools/release.sh                # архив для игроков
+pip install -r requirements.txt
+playwright install chromium
+$env:DD_GAME = "C:\Program Files (x86)\Steam\steamapps\common\Database Detective\copOS_Data"
+python build.py game       # достать всё нужное из игры
+python build.py ru         # всё; или шаги: python build.py ru text pictures dll
+python build.py uk
+python build.py release    # архив для игроков
 ```
+
+В cmd вместо строки с `$env:` – `set DD_GAME=C:\...\copOS_Data`, в Linux – `export DD_GAME="/путь/copOS_Data"`, а команда может называться `python3`. Результат лежит в папке `work`, другую можно указать в `DD_WORK`. На Windows в путях к проекту и к `work` должны быть только латинские буквы.
 
 Если игра обновилась и часть перевода перестала находиться, сборка завершится ошибкой и напишет, что именно пропало.
 
 ## Новый язык
-Скопировать `lang/ru` в `lang/<язык>`, перевести `src/`, запустить `./build.sh <язык>`, добавить язык в `release/Язык - Language.bat`. В текстовых файлах слева от `|` английский оригинал, его менять нельзя.
+Скопировать `lang/ru` в `lang/<язык>`, перевести `src/`, запустить `python build.py <язык>`, добавить язык в `release/Язык - Language.bat`. В текстовых файлах слева от `|` английский оригинал, его менять нельзя.
 
 ## Права
 Перевод сделан фанатами и не связан с разработчиком игры. Нужна купленная копия. Игра, её тексты и графика принадлежат их авторам.

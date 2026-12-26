@@ -33,6 +33,6 @@ for table, files in TABLES.items():
                 print("TAGS DIFFER", name, english[:60])
                 problems += 1
             out.append(f"{english}\t{translated}")
-    (DATA / f"{table}.tsv").write_text("\n".join(out) + "\n", encoding="utf8")
+    (DATA / f"{table}.tsv").write_text("\n".join(out) + "\n", encoding="utf8", newline="\n")
     print(table, len(out))
 sys.exit(problems > 0)

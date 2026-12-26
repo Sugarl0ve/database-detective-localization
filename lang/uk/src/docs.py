@@ -27,8 +27,8 @@ with sync_playwright() as p:
     def shot(texture,w,h,html):
         """w x h: size the html is laid out for; the picture comes out 1.5 times larger."""
         page=browser.new_page(viewport={"width":w,"height":h},device_scale_factor=1.5)
-        (ART/"_d.html").write_text(f"<!doctype html><meta charset=utf8>{css}<body style=\"background:url('{SITE}/{texture}.png') 0 0/{w}px {h}px no-repeat\">"+html,encoding="utf8")
-        page.goto(f"file://{ART}/_d.html"); page.evaluate("document.fonts.ready")
+        (ART/"_d.html").write_text(f"<!doctype html><meta charset=utf8>{css}<body style=\"background:url('{(SITE/f"{texture}.png").as_uri()}') 0 0/{w}px {h}px no-repeat\">"+html,encoding="utf8")
+        page.goto((ART/"_d.html").as_uri()); page.evaluate("document.fonts.ready")
         page.screenshot(path=DRAWN/f"{texture}.png",omit_background=True); page.close()
     for texture,html in D.items(): shot(texture,760,870,html)
     for texture,html in C.items(): shot(texture,400,421,html)

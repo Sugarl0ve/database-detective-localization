@@ -1,6 +1,6 @@
 """Takes everything the scripts need out of the game: DD_GAME (copOS_Data) -> DD_WORK. Run it again after a game update.
 
-Needs UnityPy, TypeTreeGeneratorAPI and Pillow. strs.tsv (strings in the code) comes from tools/strs.cs.
+Needs UnityPy, TypeTreeGeneratorAPI and Pillow. build.py runs it, then tools/strs.cs.
 """
 import json, pickle, shutil, sys
 from pathlib import Path
@@ -60,7 +60,7 @@ def resources():
         if o.assets_file.name != "resources.assets":
             continue
         if o.type.name == "TextAsset" and path:
-            with open(DUMP / "ta" / f"{path.replace('/', '__')}.txt", "w", encoding="utf8", errors="surrogateescape") as f:
+            with open(DUMP / "ta" / f"{path.replace('/', '__')}.txt", "w", encoding="utf8", errors="surrogateescape", newline="\n") as f:
                 f.write(o.read().m_Script)
         elif o.type.name == "Texture2D" and path.startswith(("images/book/", "images/evidence/", "images/arrest warrants/")):
             o.read().image.save(ART / f"{path[len('images/'):].replace('/', '__')}.png")

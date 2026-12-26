@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LANG = os.environ.get("DD_LANG", "ru")
+LANG = os.environ.get("DD_LANG", "uk")
 WORK = Path(os.environ.get("DD_WORK", ROOT / "work"))
 GAME = Path(os.environ.get("DD_GAME", WORK / "copOS_Data"))  # the game's data folder
 

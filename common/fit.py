@@ -13,7 +13,7 @@ def measure(path, units):
 
 W95FA = 118  # path id of the game's main font
 width_w95 = measure(FONTS / "game/W95FA-Cyrillic.ttf", 1000)
-width_other = measure("/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf", 2048)  # about as wide as the other fonts
+width_other = measure(FONTS / "LiberationSans-Regular.ttf", 2048)  # about as wide as the other fonts
 width_old = measure(FONTS / "W95FA.ttf", 1000)
 unescape = lambda s: s.replace("\\n", "\n")
 ui = {}
@@ -101,7 +101,7 @@ if (SRC / "fit.txt").exists():  # sizes corrected by eye: English|factor
         english, factor = line.split("|")
         fit[ui[english]][0] = float(factor)
 
-with (DATA / "fit.tsv").open("w", encoding="utf8") as f:
+with (DATA / "fit.tsv").open("w", encoding="utf8", newline="\n") as f:
     for text, (factor, one, where) in fit.items():
         factor = round(factor - .004, 2) if factor < 1 else 1
         if factor < 1 or one:

@@ -14,7 +14,7 @@ import collections, re, sys
 import cv2, numpy as np
 from playwright.sync_api import sync_playwright
 import bios
-from draw import fonts_from_repo
+from draw import LIBERATION, fonts_from_repo
 from paths import ART, DRAWN, FONTS, SITE, SRC
 
 PICTURES = collections.defaultdict(list)  # folder/name -> [(texture, (width, height))]
@@ -29,7 +29,7 @@ faces = "".join(
     for family, base in FAMILIES.items() for weight in (400, 500, 600, 700, 800, 900) for style in ("normal", "italic")
     for script, letters in (("cyrillic", "U+0400-04FF,U+2116"), ("latin", "U+0000-00FF,U+2000-206F,U+2122"))
     if (FONTS / (file := f"{base}-{script}-{weight}-{style}.woff2")).exists())
-css = fonts_from_repo("<style>" + faces + "*{margin:0;box-sizing:border-box}html,body{background:transparent}u{text-underline-offset:.12em;text-decoration-thickness:.06em}.L{font-family:'Liberation Serif'}h4{font-size:1.18em;font-weight:700}ul{padding-left:1em;list-style:none}li{position:relative}li:before{content:'•';position:absolute;left:-.8em}</style>")
+css = fonts_from_repo("<style>" + LIBERATION + faces + "*{margin:0;box-sizing:border-box}html,body{background:transparent}u{text-underline-offset:.12em;text-decoration-thickness:.06em}.L{font-family:'Liberation Serif'}h4{font-size:1.18em;font-weight:700}ul{padding-left:1em;list-style:none}li{position:relative}li:before{content:'•';position:absolute;left:-.8em}</style>")
 BOLD = "<b style='font-weight:%d'>"
 ARROW = ("<svg viewBox='0 0 90 54' style='height:.62em;vertical-align:-.02em'>"
          "<path d='M0 27L40 0V14H90V40H40V54Z' fill='currentColor'/></svg>")
@@ -302,7 +302,7 @@ def main(folders):
     with sync_playwright() as p:
         page = p.chromium.launch().new_page(viewport={"width": SHEET, "height": SHEET})
         (ART / "_s.html").write_text("<!doctype html><meta charset=utf8>" + css + "<body></body>", encoding="utf8")
-        page.goto(f"file://{ART}/_s.html")
+        page.goto((ART / "_s.html").as_uri())
         for name in FAMILIES:
             page.evaluate("f=>Promise.all([400,500,600,700,800,900].flatMap(w=>['','italic '].map(i=>document.fonts.load(i+w+' 20px '+f,'Жa'))))", name)
         for name, texture, size, defaults, flags, text in jobs:

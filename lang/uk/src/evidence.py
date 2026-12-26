@@ -181,7 +181,7 @@ render(J,EVIDENCE_CSS,transparent=("submit button@512x58","id_card@700x460"))
 # YOU DIED : drawn under the finger
 for nm in("screenshot","screenshot - copy"):
     im=cv2.imread(A+E2%(6,nm))[:,:,:3]; f=im.astype(int); r,g_,b=f[:,:,2],f[:,:,1],f[:,:,0]; reg=np.zeros(r.shape,bool); y0,y1=(270,385) if nm=="screenshot" else (180,330); reg[y0:y1,250:]=1
-    red=(g_<40)&(b<40)&reg; im[red]=0; lay=Image.new("RGB",(797,558),0); ft=ImageFont.truetype("/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",88); ys,xs=np.where((r>90)&(g_<30)&(b<30)&reg)
+    red=(g_<40)&(b<40)&reg; im[red]=0; lay=Image.new("RGB",(797,558),0); ft=ImageFont.truetype(FONTS/"LiberationSerif-Regular.ttf",88); ys,xs=np.where((r>90)&(g_<30)&(b<30)&reg)
     ImageDraw.Draw(lay).text(((xs.min()+xs.max())//2,(ys.min()+ys.max())//2),"ТИ ПОМЕР",font=ft,fill=(139,0,0),anchor="mm"); L=np.array(lay)[:,:,::-1]; ok=red; im[ok]=np.maximum(im[ok],L[ok]); cv2.imwrite(OUT+nm+"@797x558.png",im)
 
 # thumbnails

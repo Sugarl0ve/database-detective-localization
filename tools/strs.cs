@@ -1,6 +1,27 @@
-using Mono.Cecil;using Mono.Cecil.Cil;using System;
-class P{static void V(TypeDefinition t){foreach(var m in t.Methods)if(m.HasBody)foreach(var i in m.Body.Instructions)if(i.OpCode==OpCodes.Ldstr){
- var n=i.Next; string c=n!=null&&n.Operand is MethodReference?((MethodReference)n.Operand).Name:"";
- Console.WriteLine(t.FullName+"::"+m.Name+"\t"+c+"\t"+((string)i.Operand).Replace("\\","\\\\").Replace("\n","\\n").Replace("\r","\\r").Replace("\t","\\t"));}
- foreach(var x in t.NestedTypes)V(x);}
-static void Main(string[] a){foreach(var t in ModuleDefinition.ReadModule(a[0]).Types)V(t);}}
+// strs <Scripts.dll> <strs.tsv>: every string in the game's code: method, what it is passed to, text
+using System.IO;
+using Mono.Cecil;
+using Mono.Cecil.Cil;
+
+class Strings
+{
+    static void Write(TypeDefinition type, StreamWriter output)
+    {
+        foreach (var method in type.Methods)
+            if (method.HasBody)
+                foreach (var i in method.Body.Instructions)
+                {
+                    if (i.OpCode != OpCodes.Ldstr) continue;
+                    var next = i.Next == null ? null : i.Next.Operand as MethodReference;
+                    var text = ((string)i.Operand).Replace("\\", "\\\\").Replace("\n", "\\n").Replace("\r", "\\r").Replace("\t", "\\t");
+                    output.Write(type.FullName + "::" + method.Name + "\t" + (next == null ? "" : next.Name) + "\t" + text + "\n");
+                }
+        foreach (var nested in type.NestedTypes) Write(nested, output);
+    }
+
+    static void Main(string[] args)
+    {
+        using (var output = new StreamWriter(args[1]))
+            foreach (var type in ModuleDefinition.ReadModule(args[0]).Types) Write(type, output);
+    }
+}
