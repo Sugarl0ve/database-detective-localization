@@ -26,7 +26,7 @@ for table, files in TABLES.items():
             if not line:
                 continue
             english, translated = line.split("|", 1)
-            if table in ORIGINALS and english not in ORIGINALS[table] and english.split("@")[0] not in ORIGINALS[table]:  # caption@parent object, see RuLoc.Caption
+            if table in ORIGINALS and english not in ORIGINALS[table] and "@" not in english[1:]:  # caption@parent object: fit.py checks it
                 print("NOT IN THE GAME", name, repr(english))
                 problems += 1
             if tags(english) != tags(translated):

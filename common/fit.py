@@ -1,5 +1,5 @@
 """How much each caption must shrink to fit its field: writes fit.tsv (caption, factor, keep on one line)."""
-import pickle, re
+import pickle, re, sys
 import UnityPy
 from fontTools.ttLib import TTFont
 from paths import DATA, DUMP, FONTS, GAME, SRC
@@ -41,6 +41,7 @@ def lines(text, size, width, room):
     return n, too_wide
 
 
+seen = set()  # captions of the game, also as caption@parent object (RuLoc.Caption)
 fit = {}  # translated caption -> [factor, one line, where the tightest field is]
 for file in ["level0", "level1", "level2", "sharedassets0.assets", "sharedassets1.assets", "resources.assets"]:
     names, rects, rect_of = {}, {}, {}
@@ -68,6 +69,9 @@ for file in ["level0", "level1", "level2", "sharedassets0.assets", "sharedassets
 
     for (where, _), (kind, t) in scenes.items():
         english = t["m_text"].replace("\r", "").strip() if where == file and kind == "TextMeshProUGUI" else None
+        if english is not None:
+            parent = rects.get(rects[rect_of[t["m_GameObject"]["m_PathID"]]]["m_Father"]["m_PathID"])
+            seen |= {english, f"{english}@{names[parent['m_GameObject']['m_PathID']]}" if parent else english}
         if english not in ui:
             continue
         text, size, rect = ui[english], t["m_fontSize"], rect_of[t["m_GameObject"]["m_PathID"]]
@@ -95,6 +99,9 @@ for file in ["level0", "level1", "level2", "sharedassets0.assets", "sharedassets
         if factor < best[0]:
             best[0], best[2] = factor, "%s w%d h%d f%g" % (path_of(rect), w, h, size)
         best[1] = best[1] and one
+
+if gone := [key for key in ui if "@" in key[1:] and key not in seen]:
+    sys.exit(f"NOT IN THE GAME {gone}")
 
 if (SRC / "fit.txt").exists():  # sizes corrected by eye: English|factor
     for line in (SRC / "fit.txt").read_text("utf8").splitlines():
