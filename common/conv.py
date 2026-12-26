@@ -9,7 +9,7 @@ TABLES = {
 }
 ORIGINALS = {
     "code": {line.rstrip("\n").split("\t", 2)[2] for line in (DUMP / "strs.tsv").open(encoding="utf8")},
-    "ui": {s.replace("\r", "").strip().replace("\n", "\\n") for s in json.loads((DUMP / "ui.json").read_text("utf8"))}
+    "ui": {t.replace("\r", "").replace("\n", "\\n") for s in json.loads((DUMP / "ui.json").read_text("utf8")) for t in (s, s.strip())}
     | {"good", "bad", "Strong", "Medium", "None", "Log Off"},  # drop-down options
 }
 

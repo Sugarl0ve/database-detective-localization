@@ -1,2 +1,4 @@
 Save Table|.92
 Submit|.96
+Submit Query|.87
+Unindent\nSelection|.93

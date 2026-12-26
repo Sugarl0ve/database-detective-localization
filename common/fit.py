@@ -99,7 +99,7 @@ for file in ["level0", "level1", "level2", "sharedassets0.assets", "sharedassets
 if (SRC / "fit.txt").exists():  # sizes corrected by eye: English|factor
     for line in (SRC / "fit.txt").read_text("utf8").splitlines():
         english, factor = line.split("|")
-        fit[ui[english]][0] = float(factor)
+        fit[ui[unescape(english)]][0] = float(factor)
 
 with (DATA / "fit.tsv").open("w", encoding="utf8", newline="\n") as f:
     for text, (factor, one, where) in fit.items():

@@ -85,7 +85,9 @@ public static class RuLoc
         AddFallbackFont();
         if (string.IsNullOrEmpty(s)) return s;
         string translated;
-        return ui.TryGetValue(s.Replace("\r", "").Trim(), out translated) ? translated : s;
+        var key = s.Replace("\r", "");
+        // exact first: "Enter" is a key, "Enter\n" a log in button
+        return ui.TryGetValue(key, out translated) || ui.TryGetValue(key.Trim(), out translated) ? translated : s;
     }
 
     public static void Opts(TMP_Dropdown dropdown)

@@ -86,7 +86,7 @@ Where do most people have the best luck in getting sales? Been going around diff
 New Shire City is a probably the best due to safety and the amount of players there.|Найкраще, мабуть, New Shire City: там безпечно й багато гравців.
 NEW HAMPSHIRE RP CLUB FORUMS|ФОРУМ RP-КЛУБУ NEW HAMPSHIRE
 Guild Passcode...|Пароль гільдії...
-Enter|Увійти
+Enter\n|Увійти
 VISIT FORUM|НА ФОРУМ
 Visit Forum|На форум
 You's a wizard? Speak to <i>WiseWizardMan</i>, he will tell you more about our initiation process.|Ти є чарівник? Поговори з <i>WiseWizardMan</i>, він розкаже, як до нас вступити.
