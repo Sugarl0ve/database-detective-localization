@@ -29,13 +29,19 @@ def run(*command, **env):
         sys.exit(f"failed: {Path(command[1]).name}")
 
 
+def remove(folder):
+    """A file that is open in another program stops the build: old results must not stay."""
+    if folder.exists():
+        shutil.rmtree(folder)
+
+
 def python(script, language=""):
     run(sys.executable, script, DD_LANG=language, DD_WORK=str(WORK), DD_GAME=str(GAME), PYTHONUTF8="1", PYTHONDONTWRITEBYTECODE="1",
         PYTHONPATH=os.pathsep.join(str(ROOT / folder) for folder in ("common", f"lang/{language}/src")))
 
 
 def compile_cs(source, target, references):
-    sdk = subprocess.run(["dotnet", "--list-sdks"], capture_output=True, text=True, check=True).stdout.strip().splitlines()
+    sdk = shutil.which("dotnet") and subprocess.run(["dotnet", "--list-sdks"], capture_output=True, text=True, check=True).stdout.strip().splitlines()
     if not sdk:
         sys.exit("the .NET SDK is not installed")
     version, folder = sdk[-1].split(" ", 1)
@@ -58,7 +64,7 @@ def bepinex():
     mark = BEPINEX / ".version"
     if mark.exists() and mark.read_text().strip() == BEPINEX_VERSION:
         return
-    shutil.rmtree(BEPINEX, ignore_errors=True)
+    remove(BEPINEX)
     data = urllib.request.urlopen(f"https://github.com/BepInEx/BepInEx/releases/download/v{BEPINEX_VERSION}/BepInEx_win_x64_{BEPINEX_VERSION}.zip").read()
     if hashlib.sha256(data).hexdigest() != BEPINEX_SHA256:
         sys.exit("BepInEx: wrong checksum")
@@ -76,15 +82,15 @@ def game():
 
 # old results go first: a caption or picture that is gone must not stay in the mod
 def text(language):
-    shutil.rmtree(ROOT / "lang" / language / "data/texts", ignore_errors=True)
+    remove(ROOT / "lang" / language / "data/texts")
     for script in ("conv", "texts", "fit"):
         python(f"common/{script}.py", language)
 
 
 def pictures(language):
     source = f"lang/{language}/src"
-    shutil.rmtree(ROOT / "lang" / language / "data/images", ignore_errors=True)
-    shutil.rmtree(WORK / "siteout" / language, ignore_errors=True)
+    remove(ROOT / "lang" / language / "data/images")
+    remove(WORK / "siteout" / language)
     for script in (f"{source}/book.py", f"{source}/evidence.py", "common/sites.py", f"{source}/docs.py", "common/pack.py"):
         python(script, language)
 
@@ -106,7 +112,7 @@ def dll(language):
 def release():
     root = WORK / "release"
     mod = root / "BepInEx/patchers/DatabaseDetectiveLoc"
-    shutil.rmtree(root, ignore_errors=True)
+    remove(root)
     shutil.copytree(BEPINEX, root, ignore=shutil.ignore_patterns(".version", "changelog.txt", "*.xml"))
     shutil.copytree(FONTS / "game", mod / "fonts")
     shutil.copytree(ROOT / "licenses", mod / "licenses")

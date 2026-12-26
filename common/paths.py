@@ -4,8 +4,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LANG = os.environ.get("DD_LANG", "uk")
-WORK = Path(os.environ.get("DD_WORK", ROOT / "work"))
-GAME = Path(os.environ.get("DD_GAME", WORK / "copOS_Data"))  # the game's data folder
+WORK = Path(os.environ.get("DD_WORK", ROOT / "work")).resolve()
+GAME = Path(os.environ.get("DD_GAME", WORK / "copOS_Data")).resolve()  # the game's data folder
+
+CHROMIUM = {"args": ["--disable-lcd-text"]}  # Windows would give letters coloured edges
 
 SRC = ROOT / "lang" / LANG / "src"
 DATA = ROOT / "lang" / LANG / "data"

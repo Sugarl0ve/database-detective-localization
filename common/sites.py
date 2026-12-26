@@ -15,7 +15,7 @@ import cv2, numpy as np
 from playwright.sync_api import sync_playwright
 import bios
 from draw import LIBERATION, fonts_from_repo
-from paths import ART, DRAWN, FONTS, SITE, SRC
+from paths import ART, CHROMIUM, DRAWN, FONTS, SITE, SRC
 
 PICTURES = collections.defaultdict(list)  # folder/name -> [(texture, (width, height))]
 for line in (SITE / "index.txt").read_text("utf8").splitlines():
@@ -300,7 +300,7 @@ def main(folders):
     DRAWN.mkdir(parents=True, exist_ok=True)
     jobs = [j for j in read_jobs() if not folders or j[0].startswith(tuple(folders))]
     with sync_playwright() as p:
-        page = p.chromium.launch().new_page(viewport={"width": SHEET, "height": SHEET})
+        page = p.chromium.launch(**CHROMIUM).new_page(viewport={"width": SHEET, "height": SHEET})
         (ART / "_s.html").write_text("<!doctype html><meta charset=utf8>" + css + "<body></body>", encoding="utf8")
         page.goto((ART / "_s.html").as_uri())
         for name in FAMILIES:

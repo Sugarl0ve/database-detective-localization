@@ -50,14 +50,16 @@ DLL игры и исходных картинок. Их достаёт из тв
 Windows (PowerShell), путь к игре указать свой:
 
 ```
-pip install -r requirements.txt
-playwright install chromium
+python -m pip install -r requirements.txt
+python -m playwright install chromium
 $env:DD_GAME = "C:\Program Files (x86)\Steam\steamapps\common\Database Detective\copOS_Data"
-python build.py game       # достать всё нужное из игры
-python build.py ru         # всё; или шаги: python build.py ru text pictures dll
+python build.py game
+python build.py ru
 python build.py uk
-python build.py release    # архив для игроков
+python build.py release
 ```
+
+`game` достаёт всё нужное из игры, `ru` и `uk` собирают языки (можно по шагам: `python build.py uk text pictures dll`), `release` делает архив для игроков.
 
 В cmd вместо строки с `$env:` – `set DD_GAME=C:\...\copOS_Data`, в Linux – `export DD_GAME="/путь/copOS_Data"`, а команда может называться `python3`. Результат лежит в папке `work`, другую можно указать в `DD_WORK`. На Windows в путях к проекту и к `work` должны быть только латинские буквы.
 

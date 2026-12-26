@@ -3,7 +3,7 @@ import glob, os, re
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from playwright.sync_api import sync_playwright
-from paths import ART, FONTS, IMAGES
+from paths import ART, CHROMIUM, FONTS, IMAGES
 
 A = f"{ART}/"
 OUT = f"{IMAGES}/"
@@ -94,7 +94,7 @@ def fonts_from_repo(html):
 def render(jobs, css, transparent=()):
     """jobs: (sprite name@WxH, html, page width, page height); the picture is drawn at sprite size."""
     with sync_playwright() as p:
-        browser = p.chromium.launch()
+        browser = p.chromium.launch(**CHROMIUM)
         for name, html, w, h in jobs:
             scale = int(name.split("@")[1].split("x")[0]) / w
             page = browser.new_page(viewport={"width": w, "height": h}, device_scale_factor=scale)

@@ -1,6 +1,6 @@
 # Secret documents and parlay cards: text laid over the original web site pictures
 from playwright.sync_api import sync_playwright
-from paths import ART, DRAWN, SITE
+from paths import ART, CHROMIUM, DRAWN, SITE
 from sites import css
 
 b=lambda n:f'<span style="background:#000;display:inline-block;height:1.05em;vertical-align:-.18em;width:{n}px"></span>'
@@ -23,7 +23,7 @@ C={"809":card(1),"480":card(0)}
 
 DRAWN.mkdir(parents=True,exist_ok=True)
 with sync_playwright() as p:
-    browser=p.chromium.launch()
+    browser=p.chromium.launch(**CHROMIUM)
     def shot(texture,w,h,html):
         """w x h: size the html is laid out for; the picture comes out 1.5 times larger."""
         page=browser.new_page(viewport={"width":w,"height":h},device_scale_factor=1.5)
