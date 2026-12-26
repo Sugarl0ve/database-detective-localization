@@ -123,7 +123,11 @@ public static class Patcher
     static void ReplaceField(MethodDefinition method, FieldReference field, MethodReference hook)
     {
         var il = method.Body.GetILProcessor();
-        Prepend(method, il.Create(OpCodes.Ldarg_0), il.Create(OpCodes.Ldarg_0), il.Create(OpCodes.Ldfld, field), il.Create(OpCodes.Call, hook), il.Create(OpCodes.Stfld, field));
+        var code = new List<Instruction> { il.Create(OpCodes.Ldarg_0), il.Create(OpCodes.Ldarg_0), il.Create(OpCodes.Ldfld, field) };
+        if (hook.Parameters.Count == 2) code.Add(il.Create(OpCodes.Ldarg_0)); // the hook also wants the object
+        code.Add(il.Create(OpCodes.Call, hook));
+        code.Add(il.Create(OpCodes.Stfld, field));
+        Prepend(method, code.ToArray());
     }
 
     static bool Calls(Instruction i, string name, string type = null)
@@ -210,7 +214,7 @@ public static class Patcher
         {
             var awake = Method(module, type, "Awake");
             var il = awake.Body.GetILProcessor();
-            ReplaceField(awake, text, Hook(module, "Ui"));
+            ReplaceField(awake, text, Hook(module, "Caption"));
             var end = awake.Body.Instructions.Last();
             if (end.OpCode != OpCodes.Ret) throw new Exception(type + ".Awake does not end with ret");
             end.OpCode = OpCodes.Ldarg_0; // keeps the jumps to the end of the method

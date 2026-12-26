@@ -110,7 +110,7 @@ Arresting Suspect...|Арест подозреваемого...
 Difficulty:|Уровень:
 Concepts:|Темы:
 [LIVE] EVIL CRIMINAL CAPTURED|[ЭФИР] ЗЛОДЕЙ ПОЙМАН
-Upload Case|Загрузить
+Upload Case|Выложить
 Load Case|Открыть дело
 Audio Player|Аудиоплеер
 Important Message|Важное сообщение

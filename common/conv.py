@@ -9,7 +9,7 @@ TABLES = {
 }
 ORIGINALS = {
     "code": {line.rstrip("\n").split("\t", 2)[2] for line in (DUMP / "strs.tsv").open(encoding="utf8")},
-    "ui": {t.replace("\r", "").replace("\n", "\\n") for s in json.loads((DUMP / "ui.json").read_text("utf8")) for t in (s, s.strip())}
+    "ui": {s.replace("\r", "").strip().replace("\n", "\\n") for s in json.loads((DUMP / "ui.json").read_text("utf8"))}
     | {"good", "bad", "Strong", "Medium", "None", "Log Off"},  # drop-down options
 }
 
@@ -26,7 +26,7 @@ for table, files in TABLES.items():
             if not line:
                 continue
             english, translated = line.split("|", 1)
-            if table in ORIGINALS and english not in ORIGINALS[table]:
+            if table in ORIGINALS and english not in ORIGINALS[table] and english.split("@")[0] not in ORIGINALS[table]:  # caption@parent object, see RuLoc.Caption
                 print("NOT IN THE GAME", name, repr(english))
                 problems += 1
             if tags(english) != tags(translated):

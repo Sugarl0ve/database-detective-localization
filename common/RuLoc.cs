@@ -85,9 +85,21 @@ public static class RuLoc
         AddFallbackFont();
         if (string.IsNullOrEmpty(s)) return s;
         string translated;
-        var key = s.Replace("\r", "");
-        // exact first: "Enter" is a key, "Enter\n" a log in button
-        return ui.TryGetValue(key, out translated) || ui.TryGetValue(key.Trim(), out translated) ? translated : s;
+        return ui.TryGetValue(s.Replace("\r", "").Trim(), out translated) ? translated : s;
+    }
+
+    // Captions stored in scenes. "Submit@Submit Button" is "Submit" inside the object "Submit Button": the same word can need another translation there.
+    public static string Caption(string s, TMP_Text field)
+    {
+        var plain = Ui(s);
+        try
+        {
+            string translated;
+            var parent = field.transform.parent;
+            if (s != null && parent != null && ui.TryGetValue(s.Replace("\r", "").Trim() + "@" + parent.name, out translated)) return translated;
+        }
+        catch (Exception e) { Debug.Log("[RuLoc] caption: " + e); }
+        return plain;
     }
 
     public static void Opts(TMP_Dropdown dropdown)

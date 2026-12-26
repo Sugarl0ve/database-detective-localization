@@ -39,7 +39,7 @@ good|гарна
 Strong|Сильно
 Medium|Середньо
 Light|Слабко
-None|Ні
+None|Немає
 There's no queries in your history! Why don't you submit some queries to see them here?|Історія порожня! Надішли кілька запитів, і вони з’являться тут.
 Windowed Mode|У вікні
 Fullscreen|На весь екран
@@ -110,7 +110,7 @@ Arresting Suspect...|Арешт підозрюваного...
 Difficulty:|Рівень:
 Concepts:|Теми:
 [LIVE] EVIL CRIMINAL CAPTURED|[ЕФІР] ЛИХОДІЯ СПІЙМАНО
-Upload Case|Завантажити
+Upload Case|Викласти
 Load Case|Відкрити справу
 Audio Player|Аудіоплеєр
 Important Message|Важливе повідомлення

@@ -39,7 +39,7 @@ good	гарна
 Strong	Сильно
 Medium	Середньо
 Light	Слабко
-None	Ні
+None	Немає
 There's no queries in your history! Why don't you submit some queries to see them here?	Історія порожня! Надішли кілька запитів, і вони з’являться тут.
 Windowed Mode	У вікні
 Fullscreen	На весь екран
@@ -110,7 +110,7 @@ Arresting Suspect...	Арешт підозрюваного...
 Difficulty:	Рівень:
 Concepts:	Теми:
 [LIVE] EVIL CRIMINAL CAPTURED	[ЕФІР] ЛИХОДІЯ СПІЙМАНО
-Upload Case	Завантажити
+Upload Case	Викласти
 Load Case	Відкрити справу
 Audio Player	Аудіоплеєр
 Important Message	Важливе повідомлення
@@ -268,7 +268,7 @@ Hey all! I'm grinch, and I know a thing or two about trading. I've been in this 
 I know you wont let us down	Знаю, ти нас не підведеш
 I can attest that grinch is a responsible individual and is worth trusting with your money	Ручаюся: grinch - людина відповідальна, гроші йому довірити можна
 Hi, I gave enough to be a premium member yesterday but nobody has given me access to the guild inventory? theres some weapons I want to borrow	Привіт, учора я вніс достатньо для преміуму, але доступу до складу мені так і не дали? хочу взяти деяку зброю
-Thanks so much!	Величезне дякую!
+Thanks so much!	Щиро дякую!
 Ah, I can send you the account info	А, зараз надішлю дані акаунта
 Is the rare rusted dagger in the guild inventory a 1/1?\nI have never seen it before	Rare rusted dagger на складі гільдії єдиний у грі?\nНіколи таких не бачив
 I think so, we got it a while ago. pretty funny item	Думаю, так, він у нас давно. кумедна річ
@@ -441,7 +441,7 @@ Where do most people have the best luck in getting sales? Been going around diff
 New Shire City is a probably the best due to safety and the amount of players there.	Найкраще, мабуть, New Shire City: там безпечно й багато гравців.
 NEW HAMPSHIRE RP CLUB FORUMS	ФОРУМ RP-КЛУБУ NEW HAMPSHIRE
 Guild Passcode...	Пароль гільдії...
-Enter\n	Увійти
+Enter@Login Button	Увійти
 VISIT FORUM	НА ФОРУМ
 Visit Forum	На форум
 You's a wizard? Speak to <i>WiseWizardMan</i>, he will tell you more about our initiation process.	Ти є чарівник? Поговори з <i>WiseWizardMan</i>, він розкаже, як до нас вступити.
@@ -727,6 +727,8 @@ i like him he reminds me of my uncle who is a good person and donates to charity
 I want HIGHER taxes PLZ!!! Zoran DESERVES this and our SUPPORT! \nHe will use my money better then me	Хочу податки ВИЩІ, ПРШУ!!! Зоран ЗАСЛУЖИВ на це і на нашу ПІДТРИМКУ!\nВін витратить мої гроші краще за мене
 Zoran was NOT responsible for what happened in 1993 in yargoslavia!! He was only elected five years before that so he wouldnt even have time to plan it out	Зоран НЕ винен у тому, що сталося 1993-го в яргославії!! Його обрали лише за п’ять років до цього, він би навіть не встиг усе спланувати
 Submit  Review	Надіслати
+Submit@Submit review button	Надіслати
+Submit@Submit Button	Надіслати
 The fact that Zoran gets 100% of the vote every election tells you all you need to know about him. AND IT'S THAT WE ALL LOVE AND SUPPORT HIM!!!	Зоран на кожних виборах набирає 100% голосів, і це каже про нього все. А САМЕ: МИ ВСІ ЙОГО ЛЮБИМО І ПІДТРИМУЄМО!!!
 Zoran can do no wrong. I mean he BANNED lung cancer. LUNG CANCER!! the world's most nefarious villain (not counting Yargoslavia)	Зоран завжди правий. Він же ЗАБОРОНИВ рак легенів. РАК ЛЕГЕНІВ!! наймерзеннішого лиходія у світі (не рахуючи Яргославії)
 I cant believe zoran elimininated crime AND lung cancer OVERRNIGHT!! We need more leaders like him	Не віриться, що зоран покінчив зі злочинністю ТА раком легенів ЗА ОДНУ НІЧ!! Побільше б таких лідерів

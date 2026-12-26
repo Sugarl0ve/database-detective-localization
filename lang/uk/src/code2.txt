@@ -193,7 +193,7 @@ Valid numeric values must have another number after the exponent ({0})|Післ�
 Decimals cannot be placed after exponents.|Після степеня не можна ставити крапку.
 Update this case on the Steam Workshop?|Оновити цю справу в Майстерні Steam?
 Update Case|Оновити
-Upload Case|Завантажити
+Upload Case|Викласти
 Load Case|Відкрити справу
 Load <i>|Відкрити <i>
 You are not connected to Steam.|Немає з’єднання зі Steam.

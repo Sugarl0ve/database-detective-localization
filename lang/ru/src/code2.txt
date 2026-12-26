@@ -193,7 +193,7 @@ Valid numeric values must have another number after the exponent ({0})|Посл�
 Decimals cannot be placed after exponents.|После степени нельзя ставить точку.
 Update this case on the Steam Workshop?|Обновить это дело в Мастерской Steam?
 Update Case|Обновить
-Upload Case|Загрузить
+Upload Case|Выложить
 Load Case|Открыть дело
 Load <i>|Открыть <i>
 You are not connected to Steam.|Нет подключения к Steam.
